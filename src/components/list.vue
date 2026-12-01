@@ -1,6 +1,7 @@
 
 <script setup>
 import { ref, markRaw } from 'vue'
+import KnowledgeList from './KnowledgeList.vue'
 
 import DiseaseDetail from './details/diseaseDetail.vue'
 import BreathDetail from './details/breathDetail.vue'
@@ -72,6 +73,7 @@ function goBack() {
 // 动画结束后清除详情
 function onNavigationTransitionEnd(event) {
   if (
+    event.target === event.currentTarget &&
     event.propertyName === 'transform' &&
     !isExpanded.value
   ) {
@@ -157,14 +159,15 @@ function navigationPosition() {
     ========================= -->
     <Transition name="detail">
       <div
-        v-if="currentDetail"
+        v-if="currentDetail && selectedSector"
         class="detail-layer"
       >
-        <component
-          :is="currentDetail"
-          :title="selectedSector?.label"
-          :entitle="selectedSector?.en"
-          :sector-id="selectedSector?.id"
+        <KnowledgeList
+          :key="selectedSector.id"
+          :overview="currentDetail"
+          :title="selectedSector.label"
+          :entitle="selectedSector.en"
+          :category-id="selectedSector.id"
         />
       </div>
     </Transition>
