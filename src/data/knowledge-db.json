@@ -163,6 +163,108 @@
       "publisher": "AHA / American Red Cross",
       "title": "急救指南",
       "url": "https://cpr.heart.org/en/resuscitation-science/2024-first-aid-guidelines"
+    },
+    {
+      "id": "s18",
+      "publisher": "NHS",
+      "title": "普通感冒",
+      "url": "https://www.nhs.uk/conditions/common-cold/"
+    },
+    {
+      "id": "s19",
+      "publisher": "NHS",
+      "title": "诺如病毒感染",
+      "url": "https://www.nhs.uk/conditions/norovirus/"
+    },
+    {
+      "id": "s20",
+      "publisher": "NHS",
+      "title": "便秘",
+      "url": "https://www.nhs.uk/conditions/constipation/"
+    },
+    {
+      "id": "s21",
+      "publisher": "NHS",
+      "title": "胃食管反流",
+      "url": "https://www.nhs.uk/conditions/heartburn-and-acid-reflux/"
+    },
+    {
+      "id": "s22",
+      "publisher": "NHS",
+      "title": "冠心病",
+      "url": "https://www.nhs.uk/conditions/Coronary-heart-disease/"
+    },
+    {
+      "id": "s23",
+      "publisher": "NHS",
+      "title": "心力衰竭",
+      "url": "https://www.nhs.uk/conditions/heart-failure/"
+    },
+    {
+      "id": "s24",
+      "publisher": "NHS",
+      "title": "心肌梗死",
+      "url": "https://www.nhs.uk/conditions/heart-attack/"
+    },
+    {
+      "id": "s25",
+      "publisher": "NHS",
+      "title": "癫痫",
+      "url": "https://www.nhs.uk/conditions/Epilepsy/"
+    },
+    {
+      "id": "s26",
+      "publisher": "NHS",
+      "title": "帕金森病",
+      "url": "https://www.nhs.uk/conditions/parkinsons-disease/"
+    },
+    {
+      "id": "s27",
+      "publisher": "NHS",
+      "title": "麻疹",
+      "url": "https://www.nhs.uk/conditions/measles/"
+    },
+    {
+      "id": "s28",
+      "publisher": "NHS",
+      "title": "水痘",
+      "url": "https://www.nhs.uk/conditions/chickenpox/"
+    },
+    {
+      "id": "s29",
+      "publisher": "NHS",
+      "title": "严重过敏反应",
+      "url": "https://www.nhs.uk/conditions/anaphylaxis/?ContensisTextOnly=true"
+    },
+    {
+      "id": "s30",
+      "publisher": "WHO",
+      "title": "身体活动",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/physical-activity"
+    },
+    {
+      "id": "s31",
+      "publisher": "WHO",
+      "title": "疫苗接种",
+      "url": "https://www.who.int/news-room/questions-and-answers/item/vaccines-and-immunization-what-is-vaccination"
+    },
+    {
+      "id": "s32",
+      "publisher": "WHO",
+      "title": "减少钠摄入",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/sodium-reduction"
+    },
+    {
+      "id": "s33",
+      "publisher": "NHS",
+      "title": "卒中康复",
+      "url": "https://www.nhs.uk/conditions/stroke/recovery/"
+    },
+    {
+      "id": "s34",
+      "publisher": "American Red Cross",
+      "title": "危及生命的外出血",
+      "url": "https://www.redcross.org/take-a-class/resources/learn-first-aid/bleeding-life-threatening-external"
     }
   ],
   "knowledge": [
@@ -277,6 +379,174 @@
       "kind": "topic",
       "description": "及时发现危及生命的状况并启动急救响应。",
       "source_id": "s17"
+    },
+    {
+      "id": "common-cold",
+      "name": "普通感冒",
+      "english": "Common Cold",
+      "kind": "disease",
+      "description": "常见的病毒性上呼吸道感染。",
+      "source_id": "s18"
+    },
+    {
+      "id": "norovirus",
+      "name": "诺如病毒感染",
+      "english": "Norovirus Infection",
+      "kind": "disease",
+      "description": "可引起急性胃肠炎的病毒感染，容易在人群中传播。",
+      "source_id": "s19"
+    },
+    {
+      "id": "constipation",
+      "name": "便秘",
+      "english": "Constipation",
+      "kind": "disease",
+      "description": "排便次数减少或排便困难的常见健康问题。",
+      "source_id": "s20"
+    },
+    {
+      "id": "gerd",
+      "name": "胃食管反流病",
+      "english": "Gastro-oesophageal Reflux Disease",
+      "kind": "disease",
+      "description": "胃内容物反复向食管反流并引起不适的疾病。",
+      "source_id": "s21"
+    },
+    {
+      "id": "coronary-disease",
+      "name": "冠心病",
+      "english": "Coronary Heart Disease",
+      "kind": "disease",
+      "description": "冠状动脉狭窄可影响心肌的血液供应。",
+      "source_id": "s22"
+    },
+    {
+      "id": "heart-failure",
+      "name": "心力衰竭",
+      "english": "Heart Failure",
+      "kind": "disease",
+      "description": "心脏泵血功能不足，难以满足身体需要的综合征。",
+      "source_id": "s23"
+    },
+    {
+      "id": "heart-attack",
+      "name": "心肌梗死",
+      "english": "Heart Attack",
+      "kind": "disease",
+      "description": "心肌供血突然中断而造成的医疗急症。",
+      "source_id": "s24"
+    },
+    {
+      "id": "epilepsy",
+      "name": "癫痫",
+      "english": "Epilepsy",
+      "kind": "disease",
+      "description": "可引起反复癫痫发作的脑部疾病。",
+      "source_id": "s25"
+    },
+    {
+      "id": "parkinsons",
+      "name": "帕金森病",
+      "english": "Parkinson's Disease",
+      "kind": "disease",
+      "description": "影响运动及其他身体功能的进行性神经系统疾病。",
+      "source_id": "s26"
+    },
+    {
+      "id": "measles",
+      "name": "麻疹",
+      "english": "Measles",
+      "kind": "disease",
+      "description": "传染性较强的病毒感染，可出现严重并发症。",
+      "source_id": "s27"
+    },
+    {
+      "id": "chickenpox",
+      "name": "水痘",
+      "english": "Chickenpox",
+      "kind": "disease",
+      "description": "由水痘带状疱疹病毒引起的传染病。",
+      "source_id": "s28"
+    },
+    {
+      "id": "anaphylaxis",
+      "name": "严重过敏反应",
+      "english": "Anaphylaxis",
+      "kind": "disease",
+      "description": "可能迅速累及呼吸与循环的严重全身过敏反应。",
+      "source_id": "s29"
+    },
+    {
+      "id": "physical-activity",
+      "name": "规律身体活动",
+      "english": "Physical Activity",
+      "kind": "topic",
+      "description": "适量身体活动有助于维护身体与心理健康。",
+      "source_id": "s30"
+    },
+    {
+      "id": "vaccination",
+      "name": "疫苗接种常识",
+      "english": "Vaccination",
+      "kind": "topic",
+      "description": "疫苗帮助免疫系统识别特定病原体并降低相应疾病风险。",
+      "source_id": "s31"
+    },
+    {
+      "id": "salt-reduction",
+      "name": "科学减盐",
+      "english": "Sodium Reduction",
+      "kind": "topic",
+      "description": "减少过多钠摄入有助于降低血压及心血管风险。",
+      "source_id": "s32"
+    },
+    {
+      "id": "free-sugar",
+      "name": "减少游离糖摄入",
+      "english": "Free Sugar Reduction",
+      "kind": "topic",
+      "description": "控制游离糖是健康膳食的一部分。",
+      "source_id": "s13"
+    },
+    {
+      "id": "dietary-fibre",
+      "name": "膳食纤维",
+      "english": "Dietary Fibre",
+      "kind": "topic",
+      "description": "全谷物、豆类、蔬菜和水果等是天然膳食纤维的来源。",
+      "source_id": "s13"
+    },
+    {
+      "id": "stroke-rehab",
+      "name": "卒中后康复",
+      "english": "Stroke Rehabilitation",
+      "kind": "topic",
+      "description": "根据卒中后的功能变化制定康复计划。",
+      "source_id": "s33"
+    },
+    {
+      "id": "movement-rehab",
+      "name": "运动功能康复",
+      "english": "Movement Rehabilitation",
+      "kind": "topic",
+      "description": "通过专业物理治疗帮助改善活动能力。",
+      "source_id": "s33"
+    },
+    {
+      "id": "communication-rehab",
+      "name": "语言与沟通康复",
+      "english": "Speech and Communication Rehabilitation",
+      "kind": "topic",
+      "description": "针对疾病后语言及沟通困难提供专业训练。",
+      "source_id": "s33"
+    },
+    {
+      "id": "bleeding-first-aid",
+      "name": "严重外出血急救",
+      "english": "Severe External Bleeding First Aid",
+      "kind": "topic",
+      "description": "严重外出血需要及时启动急救响应并控制出血。",
+      "source_id": "s34"
     }
   ],
   "knowledge_category": [
@@ -378,6 +648,118 @@
     },
     {
       "knowledge_id": "emergency-recognition",
+      "category_id": "d12"
+    },
+    {
+      "knowledge_id": "common-cold",
+      "category_id": "d1"
+    },
+    {
+      "knowledge_id": "common-cold",
+      "category_id": "d2"
+    },
+    {
+      "knowledge_id": "norovirus",
+      "category_id": "d3"
+    },
+    {
+      "knowledge_id": "norovirus",
+      "category_id": "d6"
+    },
+    {
+      "knowledge_id": "constipation",
+      "category_id": "d3"
+    },
+    {
+      "knowledge_id": "gerd",
+      "category_id": "d3"
+    },
+    {
+      "knowledge_id": "coronary-disease",
+      "category_id": "d4"
+    },
+    {
+      "knowledge_id": "coronary-disease",
+      "category_id": "d7"
+    },
+    {
+      "knowledge_id": "heart-failure",
+      "category_id": "d4"
+    },
+    {
+      "knowledge_id": "heart-failure",
+      "category_id": "d7"
+    },
+    {
+      "knowledge_id": "heart-attack",
+      "category_id": "d4"
+    },
+    {
+      "knowledge_id": "heart-attack",
+      "category_id": "d8"
+    },
+    {
+      "knowledge_id": "epilepsy",
+      "category_id": "d5"
+    },
+    {
+      "knowledge_id": "epilepsy",
+      "category_id": "d7"
+    },
+    {
+      "knowledge_id": "parkinsons",
+      "category_id": "d5"
+    },
+    {
+      "knowledge_id": "parkinsons",
+      "category_id": "d7"
+    },
+    {
+      "knowledge_id": "measles",
+      "category_id": "d6"
+    },
+    {
+      "knowledge_id": "chickenpox",
+      "category_id": "d6"
+    },
+    {
+      "knowledge_id": "anaphylaxis",
+      "category_id": "d8"
+    },
+    {
+      "knowledge_id": "physical-activity",
+      "category_id": "d9"
+    },
+    {
+      "knowledge_id": "vaccination",
+      "category_id": "d9"
+    },
+    {
+      "knowledge_id": "salt-reduction",
+      "category_id": "d10"
+    },
+    {
+      "knowledge_id": "free-sugar",
+      "category_id": "d10"
+    },
+    {
+      "knowledge_id": "dietary-fibre",
+      "category_id": "d10"
+    },
+    {
+      "knowledge_id": "stroke-rehab",
+      "category_id": "d11"
+    },
+    {
+      "knowledge_id": "movement-rehab",
+      "category_id": "d11"
+    },
+    {
+      "knowledge_id": "communication-rehab",
+      "category_id": "d11"
+    },
+    {
+      "knowledge_id": "bleeding-first-aid",
       "category_id": "d12"
     }
   ],
@@ -796,6 +1178,401 @@
       "id": "f083",
       "type": "caution",
       "label": "遵循急救调度指导，避免危及施救者安全"
+    },
+    {
+      "id": "f084",
+      "type": "symptom",
+      "label": "鼻塞"
+    },
+    {
+      "id": "f085",
+      "type": "symptom",
+      "label": "流涕"
+    },
+    {
+      "id": "f086",
+      "type": "prevention",
+      "label": "避免共用杯具"
+    },
+    {
+      "id": "f087",
+      "type": "alert",
+      "label": "症状持续加重或出现呼吸困难时就医"
+    },
+    {
+      "id": "f088",
+      "type": "prevention",
+      "label": "使用肥皂和流动水洗手"
+    },
+    {
+      "id": "f089",
+      "type": "prevention",
+      "label": "患病时避免为他人准备食物"
+    },
+    {
+      "id": "f090",
+      "type": "alert",
+      "label": "无法补充液体或出现脱水迹象时及时就医"
+    },
+    {
+      "id": "f091",
+      "type": "symptom",
+      "label": "排便困难"
+    },
+    {
+      "id": "f092",
+      "type": "symptom",
+      "label": "大便干硬"
+    },
+    {
+      "id": "f093",
+      "type": "symptom",
+      "label": "腹胀"
+    },
+    {
+      "id": "f094",
+      "type": "risk",
+      "label": "膳食纤维不足"
+    },
+    {
+      "id": "f095",
+      "type": "risk",
+      "label": "饮水不足"
+    },
+    {
+      "id": "f096",
+      "type": "prevention",
+      "label": "逐步增加膳食纤维"
+    },
+    {
+      "id": "f097",
+      "type": "prevention",
+      "label": "适量饮水"
+    },
+    {
+      "id": "f098",
+      "type": "alert",
+      "label": "便秘持续不缓解或伴便血时就医"
+    },
+    {
+      "id": "f099",
+      "type": "symptom",
+      "label": "烧心"
+    },
+    {
+      "id": "f100",
+      "type": "symptom",
+      "label": "反酸"
+    },
+    {
+      "id": "f101",
+      "type": "prevention",
+      "label": "避免诱发反流的食物"
+    },
+    {
+      "id": "f102",
+      "type": "prevention",
+      "label": "睡前避免进食"
+    },
+    {
+      "id": "f103",
+      "type": "alert",
+      "label": "吞咽困难或不明原因体重下降时及时就医"
+    },
+    {
+      "id": "f104",
+      "type": "prevention",
+      "label": "管理血压和血脂"
+    },
+    {
+      "id": "f105",
+      "type": "alert",
+      "label": "持续或新发严重胸痛时立即联系急救"
+    },
+    {
+      "id": "f106",
+      "type": "symptom",
+      "label": "下肢水肿"
+    },
+    {
+      "id": "f107",
+      "type": "risk",
+      "label": "冠心病"
+    },
+    {
+      "id": "f108",
+      "type": "prevention",
+      "label": "遵循医生制定的管理计划"
+    },
+    {
+      "id": "f109",
+      "type": "alert",
+      "label": "突然发生严重呼吸困难时立即联系急救"
+    },
+    {
+      "id": "f110",
+      "type": "symptom",
+      "label": "冷汗"
+    },
+    {
+      "id": "f111",
+      "type": "prevention",
+      "label": "管理心血管危险因素"
+    },
+    {
+      "id": "f112",
+      "type": "alert",
+      "label": "疑似心肌梗死时立即联系当地急救服务"
+    },
+    {
+      "id": "f113",
+      "type": "symptom",
+      "label": "抽搐"
+    },
+    {
+      "id": "f114",
+      "type": "symptom",
+      "label": "意识异常"
+    },
+    {
+      "id": "f115",
+      "type": "risk",
+      "label": "睡眠不足"
+    },
+    {
+      "id": "f116",
+      "type": "prevention",
+      "label": "遵医嘱管理"
+    },
+    {
+      "id": "f117",
+      "type": "alert",
+      "label": "首次发作或发作超过5分钟时呼叫急救"
+    },
+    {
+      "id": "f118",
+      "type": "symptom",
+      "label": "震颤"
+    },
+    {
+      "id": "f119",
+      "type": "symptom",
+      "label": "动作迟缓"
+    },
+    {
+      "id": "f120",
+      "type": "symptom",
+      "label": "肌肉僵硬"
+    },
+    {
+      "id": "f121",
+      "type": "alert",
+      "label": "出现持续的震颤或动作迟缓时咨询医生"
+    },
+    {
+      "id": "f122",
+      "type": "symptom",
+      "label": "皮疹"
+    },
+    {
+      "id": "f123",
+      "type": "risk",
+      "label": "未获得相应疫苗保护"
+    },
+    {
+      "id": "f124",
+      "type": "prevention",
+      "label": "按当地建议接种麻疹相关疫苗"
+    },
+    {
+      "id": "f125",
+      "type": "alert",
+      "label": "疑似麻疹时先电话联系医疗机构以减少传播"
+    },
+    {
+      "id": "f126",
+      "type": "symptom",
+      "label": "瘙痒"
+    },
+    {
+      "id": "f127",
+      "type": "prevention",
+      "label": "按当地建议接种水痘疫苗"
+    },
+    {
+      "id": "f128",
+      "type": "prevention",
+      "label": "患病时避免接触易感人群"
+    },
+    {
+      "id": "f129",
+      "type": "alert",
+      "label": "孕妇或免疫功能低下者暴露后及时咨询医生"
+    },
+    {
+      "id": "f130",
+      "type": "symptom",
+      "label": "喉舌肿胀"
+    },
+    {
+      "id": "f131",
+      "type": "symptom",
+      "label": "头晕"
+    },
+    {
+      "id": "f132",
+      "type": "risk",
+      "label": "接触已知过敏原"
+    },
+    {
+      "id": "f133",
+      "type": "prevention",
+      "label": "避免已知过敏原"
+    },
+    {
+      "id": "f134",
+      "type": "prevention",
+      "label": "遵循医生制定的应急计划"
+    },
+    {
+      "id": "f135",
+      "type": "alert",
+      "label": "疑似严重过敏反应时立即呼叫急救"
+    },
+    {
+      "id": "f136",
+      "type": "point",
+      "label": "减少久坐时间"
+    },
+    {
+      "id": "f137",
+      "type": "point",
+      "label": "循序渐进增加日常活动"
+    },
+    {
+      "id": "f138",
+      "type": "caution",
+      "label": "根据年龄、健康状态和能力调整运动"
+    },
+    {
+      "id": "f139",
+      "type": "point",
+      "label": "了解当地接种计划"
+    },
+    {
+      "id": "f140",
+      "type": "point",
+      "label": "按建议完成接种"
+    },
+    {
+      "id": "f141",
+      "type": "caution",
+      "label": "有特殊健康情况时向医务人员确认接种安排"
+    },
+    {
+      "id": "f142",
+      "type": "point",
+      "label": "减少高盐调味品"
+    },
+    {
+      "id": "f143",
+      "type": "point",
+      "label": "阅读食品营养标签"
+    },
+    {
+      "id": "f144",
+      "type": "caution",
+      "label": "特殊疾病患者遵循个体化饮食建议"
+    },
+    {
+      "id": "f145",
+      "type": "point",
+      "label": "少喝含糖饮料"
+    },
+    {
+      "id": "f146",
+      "type": "point",
+      "label": "优先选择完整水果"
+    },
+    {
+      "id": "f147",
+      "type": "caution",
+      "label": "注意果汁和蜂蜜也含游离糖"
+    },
+    {
+      "id": "f148",
+      "type": "point",
+      "label": "选择多样植物性食物"
+    },
+    {
+      "id": "f149",
+      "type": "point",
+      "label": "将全谷物纳入日常饮食"
+    },
+    {
+      "id": "f150",
+      "type": "caution",
+      "label": "根据个人消化情况逐步调整摄入"
+    },
+    {
+      "id": "f151",
+      "type": "point",
+      "label": "由康复团队评估功能"
+    },
+    {
+      "id": "f152",
+      "type": "point",
+      "label": "结合日常活动制定目标"
+    },
+    {
+      "id": "f153",
+      "type": "caution",
+      "label": "康复内容与强度应由专业团队评估"
+    },
+    {
+      "id": "f154",
+      "type": "point",
+      "label": "评估行走和平衡能力"
+    },
+    {
+      "id": "f155",
+      "type": "point",
+      "label": "按专业指导训练"
+    },
+    {
+      "id": "f156",
+      "type": "caution",
+      "label": "注意跌倒风险，不自行增加训练强度"
+    },
+    {
+      "id": "f157",
+      "type": "point",
+      "label": "由言语语言治疗人员评估"
+    },
+    {
+      "id": "f158",
+      "type": "point",
+      "label": "结合个人能力练习沟通"
+    },
+    {
+      "id": "f159",
+      "type": "caution",
+      "label": "吞咽困难应接受专业评估"
+    },
+    {
+      "id": "f160",
+      "type": "point",
+      "label": "确认现场安全并呼叫急救"
+    },
+    {
+      "id": "f161",
+      "type": "point",
+      "label": "使用适当敷料直接按压出血部位"
+    },
+    {
+      "id": "f162",
+      "type": "caution",
+      "label": "遵循急救调度指导并注意自我防护"
     }
   ],
   "knowledge_feature": [
@@ -1519,6 +2296,853 @@
       "source_id": "s17",
       "context": "",
       "sort_order": 4
+    },
+    {
+      "knowledge_id": "common-cold",
+      "feature_id": "f084",
+      "source_id": "s18",
+      "context": "",
+      "sort_order": 1
+    },
+    {
+      "knowledge_id": "common-cold",
+      "feature_id": "f085",
+      "source_id": "s18",
+      "context": "",
+      "sort_order": 2
+    },
+    {
+      "knowledge_id": "common-cold",
+      "feature_id": "f004",
+      "source_id": "s18",
+      "context": "",
+      "sort_order": 3
+    },
+    {
+      "knowledge_id": "common-cold",
+      "feature_id": "f002",
+      "source_id": "s18",
+      "context": "",
+      "sort_order": 4
+    },
+    {
+      "knowledge_id": "common-cold",
+      "feature_id": "f005",
+      "source_id": "s18",
+      "context": "",
+      "sort_order": 5
+    },
+    {
+      "knowledge_id": "common-cold",
+      "feature_id": "f006",
+      "source_id": "s18",
+      "context": "",
+      "sort_order": 6
+    },
+    {
+      "knowledge_id": "common-cold",
+      "feature_id": "f086",
+      "source_id": "s18",
+      "context": "",
+      "sort_order": 7
+    },
+    {
+      "knowledge_id": "common-cold",
+      "feature_id": "f087",
+      "source_id": "s18",
+      "context": "",
+      "sort_order": 8
+    },
+    {
+      "knowledge_id": "norovirus",
+      "feature_id": "f042",
+      "source_id": "s19",
+      "context": "",
+      "sort_order": 1
+    },
+    {
+      "knowledge_id": "norovirus",
+      "feature_id": "f041",
+      "source_id": "s19",
+      "context": "",
+      "sort_order": 2
+    },
+    {
+      "knowledge_id": "norovirus",
+      "feature_id": "f047",
+      "source_id": "s19",
+      "context": "",
+      "sort_order": 3
+    },
+    {
+      "knowledge_id": "norovirus",
+      "feature_id": "f005",
+      "source_id": "s19",
+      "context": "",
+      "sort_order": 4
+    },
+    {
+      "knowledge_id": "norovirus",
+      "feature_id": "f043",
+      "source_id": "s19",
+      "context": "",
+      "sort_order": 5
+    },
+    {
+      "knowledge_id": "norovirus",
+      "feature_id": "f088",
+      "source_id": "s19",
+      "context": "",
+      "sort_order": 6
+    },
+    {
+      "knowledge_id": "norovirus",
+      "feature_id": "f089",
+      "source_id": "s19",
+      "context": "",
+      "sort_order": 7
+    },
+    {
+      "knowledge_id": "norovirus",
+      "feature_id": "f090",
+      "source_id": "s19",
+      "context": "",
+      "sort_order": 8
+    },
+    {
+      "knowledge_id": "constipation",
+      "feature_id": "f091",
+      "source_id": "s20",
+      "context": "",
+      "sort_order": 1
+    },
+    {
+      "knowledge_id": "constipation",
+      "feature_id": "f092",
+      "source_id": "s20",
+      "context": "",
+      "sort_order": 2
+    },
+    {
+      "knowledge_id": "constipation",
+      "feature_id": "f093",
+      "source_id": "s20",
+      "context": "",
+      "sort_order": 3
+    },
+    {
+      "knowledge_id": "constipation",
+      "feature_id": "f094",
+      "source_id": "s20",
+      "context": "",
+      "sort_order": 4
+    },
+    {
+      "knowledge_id": "constipation",
+      "feature_id": "f095",
+      "source_id": "s20",
+      "context": "",
+      "sort_order": 5
+    },
+    {
+      "knowledge_id": "constipation",
+      "feature_id": "f027",
+      "source_id": "s20",
+      "context": "",
+      "sort_order": 6
+    },
+    {
+      "knowledge_id": "constipation",
+      "feature_id": "f096",
+      "source_id": "s20",
+      "context": "",
+      "sort_order": 7
+    },
+    {
+      "knowledge_id": "constipation",
+      "feature_id": "f097",
+      "source_id": "s20",
+      "context": "",
+      "sort_order": 8
+    },
+    {
+      "knowledge_id": "constipation",
+      "feature_id": "f030",
+      "source_id": "s20",
+      "context": "",
+      "sort_order": 9
+    },
+    {
+      "knowledge_id": "constipation",
+      "feature_id": "f098",
+      "source_id": "s20",
+      "context": "",
+      "sort_order": 10
+    },
+    {
+      "knowledge_id": "gerd",
+      "feature_id": "f099",
+      "source_id": "s21",
+      "context": "",
+      "sort_order": 1
+    },
+    {
+      "knowledge_id": "gerd",
+      "feature_id": "f100",
+      "source_id": "s21",
+      "context": "",
+      "sort_order": 2
+    },
+    {
+      "knowledge_id": "gerd",
+      "feature_id": "f028",
+      "source_id": "s21",
+      "context": "",
+      "sort_order": 3
+    },
+    {
+      "knowledge_id": "gerd",
+      "feature_id": "f017",
+      "source_id": "s21",
+      "context": "",
+      "sort_order": 4
+    },
+    {
+      "knowledge_id": "gerd",
+      "feature_id": "f101",
+      "source_id": "s21",
+      "context": "",
+      "sort_order": 5
+    },
+    {
+      "knowledge_id": "gerd",
+      "feature_id": "f102",
+      "source_id": "s21",
+      "context": "",
+      "sort_order": 6
+    },
+    {
+      "knowledge_id": "gerd",
+      "feature_id": "f103",
+      "source_id": "s21",
+      "context": "",
+      "sort_order": 7
+    },
+    {
+      "knowledge_id": "coronary-disease",
+      "feature_id": "f024",
+      "source_id": "s22",
+      "context": "",
+      "sort_order": 1
+    },
+    {
+      "knowledge_id": "coronary-disease",
+      "feature_id": "f011",
+      "source_id": "s22",
+      "context": "",
+      "sort_order": 2
+    },
+    {
+      "knowledge_id": "coronary-disease",
+      "feature_id": "f058",
+      "source_id": "s22",
+      "context": "",
+      "sort_order": 3
+    },
+    {
+      "knowledge_id": "coronary-disease",
+      "feature_id": "f017",
+      "source_id": "s22",
+      "context": "",
+      "sort_order": 4
+    },
+    {
+      "knowledge_id": "coronary-disease",
+      "feature_id": "f059",
+      "source_id": "s22",
+      "context": "",
+      "sort_order": 5
+    },
+    {
+      "knowledge_id": "coronary-disease",
+      "feature_id": "f020",
+      "source_id": "s22",
+      "context": "",
+      "sort_order": 6
+    },
+    {
+      "knowledge_id": "coronary-disease",
+      "feature_id": "f030",
+      "source_id": "s22",
+      "context": "",
+      "sort_order": 7
+    },
+    {
+      "knowledge_id": "coronary-disease",
+      "feature_id": "f104",
+      "source_id": "s22",
+      "context": "",
+      "sort_order": 8
+    },
+    {
+      "knowledge_id": "coronary-disease",
+      "feature_id": "f105",
+      "source_id": "s22",
+      "context": "",
+      "sort_order": 9
+    },
+    {
+      "knowledge_id": "heart-failure",
+      "feature_id": "f011",
+      "source_id": "s23",
+      "context": "",
+      "sort_order": 1
+    },
+    {
+      "knowledge_id": "heart-failure",
+      "feature_id": "f003",
+      "source_id": "s23",
+      "context": "",
+      "sort_order": 2
+    },
+    {
+      "knowledge_id": "heart-failure",
+      "feature_id": "f106",
+      "source_id": "s23",
+      "context": "",
+      "sort_order": 3
+    },
+    {
+      "knowledge_id": "heart-failure",
+      "feature_id": "f107",
+      "source_id": "s23",
+      "context": "",
+      "sort_order": 4
+    },
+    {
+      "knowledge_id": "heart-failure",
+      "feature_id": "f058",
+      "source_id": "s23",
+      "context": "",
+      "sort_order": 5
+    },
+    {
+      "knowledge_id": "heart-failure",
+      "feature_id": "f108",
+      "source_id": "s23",
+      "context": "",
+      "sort_order": 6
+    },
+    {
+      "knowledge_id": "heart-failure",
+      "feature_id": "f020",
+      "source_id": "s23",
+      "context": "",
+      "sort_order": 7
+    },
+    {
+      "knowledge_id": "heart-failure",
+      "feature_id": "f109",
+      "source_id": "s23",
+      "context": "",
+      "sort_order": 8
+    },
+    {
+      "knowledge_id": "heart-attack",
+      "feature_id": "f024",
+      "source_id": "s24",
+      "context": "",
+      "sort_order": 1
+    },
+    {
+      "knowledge_id": "heart-attack",
+      "feature_id": "f011",
+      "source_id": "s24",
+      "context": "",
+      "sort_order": 2
+    },
+    {
+      "knowledge_id": "heart-attack",
+      "feature_id": "f047",
+      "source_id": "s24",
+      "context": "",
+      "sort_order": 3
+    },
+    {
+      "knowledge_id": "heart-attack",
+      "feature_id": "f110",
+      "source_id": "s24",
+      "context": "",
+      "sort_order": 4
+    },
+    {
+      "knowledge_id": "heart-attack",
+      "feature_id": "f017",
+      "source_id": "s24",
+      "context": "",
+      "sort_order": 5
+    },
+    {
+      "knowledge_id": "heart-attack",
+      "feature_id": "f058",
+      "source_id": "s24",
+      "context": "",
+      "sort_order": 6
+    },
+    {
+      "knowledge_id": "heart-attack",
+      "feature_id": "f059",
+      "source_id": "s24",
+      "context": "",
+      "sort_order": 7
+    },
+    {
+      "knowledge_id": "heart-attack",
+      "feature_id": "f020",
+      "source_id": "s24",
+      "context": "",
+      "sort_order": 8
+    },
+    {
+      "knowledge_id": "heart-attack",
+      "feature_id": "f037",
+      "source_id": "s24",
+      "context": "",
+      "sort_order": 9
+    },
+    {
+      "knowledge_id": "heart-attack",
+      "feature_id": "f111",
+      "source_id": "s24",
+      "context": "",
+      "sort_order": 10
+    },
+    {
+      "knowledge_id": "heart-attack",
+      "feature_id": "f112",
+      "source_id": "s24",
+      "context": "",
+      "sort_order": 11
+    },
+    {
+      "knowledge_id": "epilepsy",
+      "feature_id": "f113",
+      "source_id": "s25",
+      "context": "",
+      "sort_order": 1
+    },
+    {
+      "knowledge_id": "epilepsy",
+      "feature_id": "f114",
+      "source_id": "s25",
+      "context": "",
+      "sort_order": 2
+    },
+    {
+      "knowledge_id": "epilepsy",
+      "feature_id": "f115",
+      "source_id": "s25",
+      "context": "部分患者的发作诱因",
+      "sort_order": 3
+    },
+    {
+      "knowledge_id": "epilepsy",
+      "feature_id": "f116",
+      "source_id": "s25",
+      "context": "",
+      "sort_order": 4
+    },
+    {
+      "knowledge_id": "epilepsy",
+      "feature_id": "f052",
+      "source_id": "s25",
+      "context": "",
+      "sort_order": 5
+    },
+    {
+      "knowledge_id": "epilepsy",
+      "feature_id": "f117",
+      "source_id": "s25",
+      "context": "",
+      "sort_order": 6
+    },
+    {
+      "knowledge_id": "parkinsons",
+      "feature_id": "f118",
+      "source_id": "s26",
+      "context": "",
+      "sort_order": 1
+    },
+    {
+      "knowledge_id": "parkinsons",
+      "feature_id": "f119",
+      "source_id": "s26",
+      "context": "",
+      "sort_order": 2
+    },
+    {
+      "knowledge_id": "parkinsons",
+      "feature_id": "f120",
+      "source_id": "s26",
+      "context": "",
+      "sort_order": 3
+    },
+    {
+      "knowledge_id": "parkinsons",
+      "feature_id": "f018",
+      "source_id": "s26",
+      "context": "",
+      "sort_order": 4
+    },
+    {
+      "knowledge_id": "parkinsons",
+      "feature_id": "f116",
+      "source_id": "s26",
+      "context": "并非保证预防发病",
+      "sort_order": 5
+    },
+    {
+      "knowledge_id": "parkinsons",
+      "feature_id": "f121",
+      "source_id": "s26",
+      "context": "",
+      "sort_order": 6
+    },
+    {
+      "knowledge_id": "measles",
+      "feature_id": "f001",
+      "source_id": "s27",
+      "context": "",
+      "sort_order": 1
+    },
+    {
+      "knowledge_id": "measles",
+      "feature_id": "f002",
+      "source_id": "s27",
+      "context": "",
+      "sort_order": 2
+    },
+    {
+      "knowledge_id": "measles",
+      "feature_id": "f085",
+      "source_id": "s27",
+      "context": "",
+      "sort_order": 3
+    },
+    {
+      "knowledge_id": "measles",
+      "feature_id": "f122",
+      "source_id": "s27",
+      "context": "",
+      "sort_order": 4
+    },
+    {
+      "knowledge_id": "measles",
+      "feature_id": "f123",
+      "source_id": "s27",
+      "context": "",
+      "sort_order": 5
+    },
+    {
+      "knowledge_id": "measles",
+      "feature_id": "f124",
+      "source_id": "s27",
+      "context": "",
+      "sort_order": 6
+    },
+    {
+      "knowledge_id": "measles",
+      "feature_id": "f125",
+      "source_id": "s27",
+      "context": "",
+      "sort_order": 7
+    },
+    {
+      "knowledge_id": "chickenpox",
+      "feature_id": "f122",
+      "source_id": "s28",
+      "context": "",
+      "sort_order": 1
+    },
+    {
+      "knowledge_id": "chickenpox",
+      "feature_id": "f126",
+      "source_id": "s28",
+      "context": "",
+      "sort_order": 2
+    },
+    {
+      "knowledge_id": "chickenpox",
+      "feature_id": "f001",
+      "source_id": "s28",
+      "context": "",
+      "sort_order": 3
+    },
+    {
+      "knowledge_id": "chickenpox",
+      "feature_id": "f005",
+      "source_id": "s28",
+      "context": "",
+      "sort_order": 4
+    },
+    {
+      "knowledge_id": "chickenpox",
+      "feature_id": "f127",
+      "source_id": "s28",
+      "context": "",
+      "sort_order": 5
+    },
+    {
+      "knowledge_id": "chickenpox",
+      "feature_id": "f128",
+      "source_id": "s28",
+      "context": "",
+      "sort_order": 6
+    },
+    {
+      "knowledge_id": "chickenpox",
+      "feature_id": "f129",
+      "source_id": "s28",
+      "context": "",
+      "sort_order": 7
+    },
+    {
+      "knowledge_id": "anaphylaxis",
+      "feature_id": "f011",
+      "source_id": "s29",
+      "context": "",
+      "sort_order": 1
+    },
+    {
+      "knowledge_id": "anaphylaxis",
+      "feature_id": "f130",
+      "source_id": "s29",
+      "context": "",
+      "sort_order": 2
+    },
+    {
+      "knowledge_id": "anaphylaxis",
+      "feature_id": "f131",
+      "source_id": "s29",
+      "context": "",
+      "sort_order": 3
+    },
+    {
+      "knowledge_id": "anaphylaxis",
+      "feature_id": "f132",
+      "source_id": "s29",
+      "context": "",
+      "sort_order": 4
+    },
+    {
+      "knowledge_id": "anaphylaxis",
+      "feature_id": "f133",
+      "source_id": "s29",
+      "context": "",
+      "sort_order": 5
+    },
+    {
+      "knowledge_id": "anaphylaxis",
+      "feature_id": "f134",
+      "source_id": "s29",
+      "context": "",
+      "sort_order": 6
+    },
+    {
+      "knowledge_id": "anaphylaxis",
+      "feature_id": "f135",
+      "source_id": "s29",
+      "context": "",
+      "sort_order": 7
+    },
+    {
+      "knowledge_id": "physical-activity",
+      "feature_id": "f136",
+      "source_id": "s30",
+      "context": "",
+      "sort_order": 1
+    },
+    {
+      "knowledge_id": "physical-activity",
+      "feature_id": "f137",
+      "source_id": "s30",
+      "context": "",
+      "sort_order": 2
+    },
+    {
+      "knowledge_id": "physical-activity",
+      "feature_id": "f138",
+      "source_id": "s30",
+      "context": "",
+      "sort_order": 3
+    },
+    {
+      "knowledge_id": "vaccination",
+      "feature_id": "f139",
+      "source_id": "s31",
+      "context": "",
+      "sort_order": 1
+    },
+    {
+      "knowledge_id": "vaccination",
+      "feature_id": "f140",
+      "source_id": "s31",
+      "context": "",
+      "sort_order": 2
+    },
+    {
+      "knowledge_id": "vaccination",
+      "feature_id": "f141",
+      "source_id": "s31",
+      "context": "",
+      "sort_order": 3
+    },
+    {
+      "knowledge_id": "salt-reduction",
+      "feature_id": "f142",
+      "source_id": "s32",
+      "context": "",
+      "sort_order": 1
+    },
+    {
+      "knowledge_id": "salt-reduction",
+      "feature_id": "f143",
+      "source_id": "s32",
+      "context": "",
+      "sort_order": 2
+    },
+    {
+      "knowledge_id": "salt-reduction",
+      "feature_id": "f144",
+      "source_id": "s32",
+      "context": "",
+      "sort_order": 3
+    },
+    {
+      "knowledge_id": "free-sugar",
+      "feature_id": "f145",
+      "source_id": "s13",
+      "context": "",
+      "sort_order": 1
+    },
+    {
+      "knowledge_id": "free-sugar",
+      "feature_id": "f146",
+      "source_id": "s13",
+      "context": "",
+      "sort_order": 2
+    },
+    {
+      "knowledge_id": "free-sugar",
+      "feature_id": "f147",
+      "source_id": "s13",
+      "context": "",
+      "sort_order": 3
+    },
+    {
+      "knowledge_id": "dietary-fibre",
+      "feature_id": "f148",
+      "source_id": "s13",
+      "context": "",
+      "sort_order": 1
+    },
+    {
+      "knowledge_id": "dietary-fibre",
+      "feature_id": "f149",
+      "source_id": "s13",
+      "context": "",
+      "sort_order": 2
+    },
+    {
+      "knowledge_id": "dietary-fibre",
+      "feature_id": "f150",
+      "source_id": "s13",
+      "context": "",
+      "sort_order": 3
+    },
+    {
+      "knowledge_id": "stroke-rehab",
+      "feature_id": "f151",
+      "source_id": "s33",
+      "context": "",
+      "sort_order": 1
+    },
+    {
+      "knowledge_id": "stroke-rehab",
+      "feature_id": "f152",
+      "source_id": "s33",
+      "context": "",
+      "sort_order": 2
+    },
+    {
+      "knowledge_id": "stroke-rehab",
+      "feature_id": "f153",
+      "source_id": "s33",
+      "context": "",
+      "sort_order": 3
+    },
+    {
+      "knowledge_id": "movement-rehab",
+      "feature_id": "f154",
+      "source_id": "s33",
+      "context": "",
+      "sort_order": 1
+    },
+    {
+      "knowledge_id": "movement-rehab",
+      "feature_id": "f155",
+      "source_id": "s33",
+      "context": "",
+      "sort_order": 2
+    },
+    {
+      "knowledge_id": "movement-rehab",
+      "feature_id": "f156",
+      "source_id": "s33",
+      "context": "",
+      "sort_order": 3
+    },
+    {
+      "knowledge_id": "communication-rehab",
+      "feature_id": "f157",
+      "source_id": "s33",
+      "context": "",
+      "sort_order": 1
+    },
+    {
+      "knowledge_id": "communication-rehab",
+      "feature_id": "f158",
+      "source_id": "s33",
+      "context": "",
+      "sort_order": 2
+    },
+    {
+      "knowledge_id": "communication-rehab",
+      "feature_id": "f159",
+      "source_id": "s33",
+      "context": "",
+      "sort_order": 3
+    },
+    {
+      "knowledge_id": "bleeding-first-aid",
+      "feature_id": "f160",
+      "source_id": "s34",
+      "context": "",
+      "sort_order": 1
+    },
+    {
+      "knowledge_id": "bleeding-first-aid",
+      "feature_id": "f161",
+      "source_id": "s34",
+      "context": "",
+      "sort_order": 2
+    },
+    {
+      "knowledge_id": "bleeding-first-aid",
+      "feature_id": "f162",
+      "source_id": "s34",
+      "context": "",
+      "sort_order": 3
     }
   ]
 }

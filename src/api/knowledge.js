@@ -33,3 +33,21 @@ export async function searchKnowledge({ categoryId = '', featureIds = [] } = {})
     featureIds.every(fid => db.knowledge_feature.some(link => link.knowledge_id === row.id && link.feature_id === fid))
   ).map(({ id, name, english, kind, description }) => ({ id, name, english, kind, description }))
 }
+
+// Global keyword lookup across knowledge names and linked symptom labels.
+export async function searchKnowledgeByKeyword(keyword) {
+  const term = keyword.trim().toLowerCase()
+  if (!term) return []
+  const match = value => String(value ?? '').toLowerCase().includes(term)
+  return db.knowledge.flatMap(row => {
+    const symptoms = db.knowledge_feature.filter(link => link.knowledge_id === row.id)
+      .map(link => featureMap.get(link.feature_id))
+      .filter(feature => feature.type === 'symptom' && match(feature.label))
+      .map(feature => feature.label)
+    const nameMatch = match(row.name) || match(row.english)
+    if (!nameMatch && !symptoms.length) return []
+    const categories = db.knowledge_category.filter(link => link.knowledge_id === row.id)
+      .map(link => db.category.find(category => category.id === link.category_id)?.name).filter(Boolean)
+    return [{ id: row.id, name: row.name, english: row.english, kind: row.kind, description: row.description, matchedSymptoms: symptoms, categories, nameMatch }]
+  }).sort((a, b) => Number(b.nameMatch) - Number(a.nameMatch))
+}
