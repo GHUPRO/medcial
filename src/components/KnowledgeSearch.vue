@@ -51,7 +51,6 @@ async function select(id) {
           <span class="eyebrow">MEDICAL KNOWLEDGE SEARCH</span>
           <h1>全局搜索</h1>
           <p>关键词：{{ query }} · 点击右上角红十字返回轮盘</p>
-          <p class="hint">结果仅代表科普内容与名称或症状的关联，不代表诊断或患病概率。</p>
         </header>
         <p v-if="loading" role="status">正在搜索……</p>
         <div v-else-if="error" role="alert">

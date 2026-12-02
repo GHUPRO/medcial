@@ -68,7 +68,7 @@ watch([() => props.knowledgeId, retryCount], async ([id], _, onCleanup) => {
             <span v-if="item.context" class="context">（{{ item.context }}）</span>
           </li>
         </ul>
-        <p v-else>暂无已录入的相关知识，不代表该情况不存在。</p>
+        <p v-else>暂无已录入的相关知识</p>
       </section>
       <section>
         <h2>参考资料</h2>
@@ -78,7 +78,6 @@ watch([() => props.knowledgeId, retryCount], async ([id], _, onCleanup) => {
           </li>
         </ul>
       </section>
-      <p class="notice">本页用于健康知识科普，不能用于疾病诊断或替代专业医疗建议。遇到紧急情况请联系当地急救服务。</p>
     </template>
   </div>
 </template>
