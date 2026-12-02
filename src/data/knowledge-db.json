@@ -1,0 +1,1524 @@
+{
+  "category": [
+    {
+      "id": "d1",
+      "name": "常见疾病",
+      "english": "Common Diseases"
+    },
+    {
+      "id": "d2",
+      "name": "呼吸系统",
+      "english": "Respiratory System"
+    },
+    {
+      "id": "d3",
+      "name": "消化系统",
+      "english": "Digestive System"
+    },
+    {
+      "id": "d4",
+      "name": "心血管",
+      "english": "Cardiovascular System"
+    },
+    {
+      "id": "d5",
+      "name": "神经系统",
+      "english": "Nervous System"
+    },
+    {
+      "id": "d6",
+      "name": "感染性疾病",
+      "english": "Infectious Diseases"
+    },
+    {
+      "id": "d7",
+      "name": "慢性病症",
+      "english": "Chronic Diseases"
+    },
+    {
+      "id": "d8",
+      "name": "危急重症",
+      "english": "Critical Conditions"
+    },
+    {
+      "id": "d9",
+      "name": "预防知识",
+      "english": "Disease Prevention"
+    },
+    {
+      "id": "d10",
+      "name": "饮食健康",
+      "english": "Healthy Diet"
+    },
+    {
+      "id": "d11",
+      "name": "康复常识",
+      "english": "Rehabilitation"
+    },
+    {
+      "id": "d12",
+      "name": "急救方法",
+      "english": "First Aid"
+    }
+  ],
+  "source": [
+    {
+      "id": "s01",
+      "publisher": "CDC",
+      "title": "流感概述",
+      "url": "https://www.cdc.gov/flu/about/"
+    },
+    {
+      "id": "s02",
+      "publisher": "CDC",
+      "title": "流感症状及警示信号",
+      "url": "https://www.cdc.gov/flu/signs-symptoms/index.html"
+    },
+    {
+      "id": "s03",
+      "publisher": "NHS",
+      "title": "哮喘",
+      "url": "https://www.nhs.uk/conditions/asthma/"
+    },
+    {
+      "id": "s04",
+      "publisher": "NHS",
+      "title": "肺炎",
+      "url": "https://www.nhs.uk/conditions/pneumonia/"
+    },
+    {
+      "id": "s05",
+      "publisher": "WHO",
+      "title": "高血压",
+      "url": "https://www.who.int/zh/news-room/fact-sheets/detail/hypertension"
+    },
+    {
+      "id": "s06",
+      "publisher": "WHO",
+      "title": "糖尿病",
+      "url": "https://www.who.int/zh/news-room/fact-sheets/detail/diabetes"
+    },
+    {
+      "id": "s07",
+      "publisher": "NHS",
+      "title": "腹泻和呕吐",
+      "url": "https://www.nhs.uk/symptoms/diarrhoea-and-vomiting/"
+    },
+    {
+      "id": "s08",
+      "publisher": "NHS",
+      "title": "偏头痛",
+      "url": "https://www.nhs.uk/conditions/migraine/"
+    },
+    {
+      "id": "s09",
+      "publisher": "CDC",
+      "title": "卒中症状",
+      "url": "https://www.cdc.gov/stroke/signs-symptoms/"
+    },
+    {
+      "id": "s10",
+      "publisher": "CDC",
+      "title": "卒中风险因素",
+      "url": "https://www.cdc.gov/stroke/risk-factors/"
+    },
+    {
+      "id": "s11",
+      "publisher": "CDC",
+      "title": "卒中预防",
+      "url": "https://www.cdc.gov/stroke/prevention/"
+    },
+    {
+      "id": "s12",
+      "publisher": "CDC",
+      "title": "手部卫生",
+      "url": "https://www.cdc.gov/clean-hands/about/index.html"
+    },
+    {
+      "id": "s13",
+      "publisher": "WHO",
+      "title": "健康饮食",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/healthy-diet"
+    },
+    {
+      "id": "s14",
+      "publisher": "WHO",
+      "title": "康复",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/rehabilitation"
+    },
+    {
+      "id": "s15",
+      "publisher": "American Red Cross",
+      "title": "成人心肺复苏步骤",
+      "url": "https://www.redcross.org/take-a-class/cpr/performing-cpr/cpr-steps"
+    },
+    {
+      "id": "s16",
+      "publisher": "American Red Cross",
+      "title": "AED 使用",
+      "url": "https://www.redcross.org/take-a-class/aed/using-an-aed/aed-steps"
+    },
+    {
+      "id": "s17",
+      "publisher": "AHA / American Red Cross",
+      "title": "急救指南",
+      "url": "https://cpr.heart.org/en/resuscitation-science/2024-first-aid-guidelines"
+    }
+  ],
+  "knowledge": [
+    {
+      "id": "influenza",
+      "name": "流行性感冒",
+      "english": "Influenza",
+      "kind": "disease",
+      "description": "流感病毒引起的传染性呼吸道疾病，可轻可重。",
+      "source_id": "s01"
+    },
+    {
+      "id": "asthma",
+      "name": "支气管哮喘",
+      "english": "Asthma",
+      "kind": "disease",
+      "description": "慢性气道疾病，症状及诱发因素因人而异。",
+      "source_id": "s03"
+    },
+    {
+      "id": "pneumonia",
+      "name": "肺炎",
+      "english": "Pneumonia",
+      "kind": "disease",
+      "description": "肺部炎症，常由细菌或病毒感染引起。",
+      "source_id": "s04"
+    },
+    {
+      "id": "hypertension",
+      "name": "高血压",
+      "english": "Hypertension",
+      "kind": "disease",
+      "description": "血压持续升高的疾病，多数患者没有明显症状。",
+      "source_id": "s05"
+    },
+    {
+      "id": "diabetes-2",
+      "name": "2型糖尿病",
+      "english": "Type 2 Diabetes",
+      "kind": "disease",
+      "description": "机体不能有效利用胰岛素，导致血糖升高；早期表现可能不明显。",
+      "source_id": "s06"
+    },
+    {
+      "id": "gastroenteritis",
+      "name": "急性胃肠炎",
+      "english": "Acute Gastroenteritis",
+      "kind": "disease",
+      "description": "胃肠道急性炎症，感染可引起腹泻或呕吐。",
+      "source_id": "s07"
+    },
+    {
+      "id": "migraine",
+      "name": "偏头痛",
+      "english": "Migraine",
+      "kind": "disease",
+      "description": "可反复发作的头痛疾病，可能伴恶心及对光声敏感。",
+      "source_id": "s08"
+    },
+    {
+      "id": "stroke",
+      "name": "脑卒中",
+      "english": "Stroke",
+      "kind": "disease",
+      "description": "脑部血流受阻或脑血管破裂所致的急症。",
+      "source_id": "s09"
+    },
+    {
+      "id": "hand-hygiene",
+      "name": "手部卫生",
+      "english": "Hand Hygiene",
+      "kind": "topic",
+      "description": "清洁双手能帮助减少病原体传播。",
+      "source_id": "s12"
+    },
+    {
+      "id": "balanced-diet",
+      "name": "均衡膳食",
+      "english": "Balanced Diet",
+      "kind": "topic",
+      "description": "多样、均衡且适量的饮食有助于健康。",
+      "source_id": "s13"
+    },
+    {
+      "id": "rehab-basics",
+      "name": "康复训练基础",
+      "english": "Rehabilitation Basics",
+      "kind": "topic",
+      "description": "康复旨在改善功能与日常活动能力，减少疾病或损伤造成的限制。",
+      "source_id": "s14"
+    },
+    {
+      "id": "cpr",
+      "name": "心肺复苏",
+      "english": "CPR",
+      "kind": "topic",
+      "description": "心肺复苏可在心脏骤停时维持一定血液循环。",
+      "source_id": "s15"
+    },
+    {
+      "id": "aed",
+      "name": "自动体外除颤器",
+      "english": "AED",
+      "kind": "topic",
+      "description": "AED可分析心律，并在需要时提示实施电击。",
+      "source_id": "s16"
+    },
+    {
+      "id": "emergency-recognition",
+      "name": "急症识别",
+      "english": "Emergency Recognition",
+      "kind": "topic",
+      "description": "及时发现危及生命的状况并启动急救响应。",
+      "source_id": "s17"
+    }
+  ],
+  "knowledge_category": [
+    {
+      "knowledge_id": "influenza",
+      "category_id": "d1"
+    },
+    {
+      "knowledge_id": "influenza",
+      "category_id": "d2"
+    },
+    {
+      "knowledge_id": "influenza",
+      "category_id": "d6"
+    },
+    {
+      "knowledge_id": "asthma",
+      "category_id": "d2"
+    },
+    {
+      "knowledge_id": "asthma",
+      "category_id": "d7"
+    },
+    {
+      "knowledge_id": "pneumonia",
+      "category_id": "d2"
+    },
+    {
+      "knowledge_id": "hypertension",
+      "category_id": "d1"
+    },
+    {
+      "knowledge_id": "hypertension",
+      "category_id": "d4"
+    },
+    {
+      "knowledge_id": "hypertension",
+      "category_id": "d7"
+    },
+    {
+      "knowledge_id": "diabetes-2",
+      "category_id": "d1"
+    },
+    {
+      "knowledge_id": "diabetes-2",
+      "category_id": "d7"
+    },
+    {
+      "knowledge_id": "gastroenteritis",
+      "category_id": "d1"
+    },
+    {
+      "knowledge_id": "gastroenteritis",
+      "category_id": "d3"
+    },
+    {
+      "knowledge_id": "migraine",
+      "category_id": "d1"
+    },
+    {
+      "knowledge_id": "migraine",
+      "category_id": "d5"
+    },
+    {
+      "knowledge_id": "stroke",
+      "category_id": "d5"
+    },
+    {
+      "knowledge_id": "stroke",
+      "category_id": "d8"
+    },
+    {
+      "knowledge_id": "hand-hygiene",
+      "category_id": "d9"
+    },
+    {
+      "knowledge_id": "balanced-diet",
+      "category_id": "d9"
+    },
+    {
+      "knowledge_id": "balanced-diet",
+      "category_id": "d10"
+    },
+    {
+      "knowledge_id": "rehab-basics",
+      "category_id": "d11"
+    },
+    {
+      "knowledge_id": "cpr",
+      "category_id": "d12"
+    },
+    {
+      "knowledge_id": "aed",
+      "category_id": "d12"
+    },
+    {
+      "knowledge_id": "emergency-recognition",
+      "category_id": "d8"
+    },
+    {
+      "knowledge_id": "emergency-recognition",
+      "category_id": "d12"
+    }
+  ],
+  "feature": [
+    {
+      "id": "f001",
+      "type": "symptom",
+      "label": "发热"
+    },
+    {
+      "id": "f002",
+      "type": "symptom",
+      "label": "咳嗽"
+    },
+    {
+      "id": "f003",
+      "type": "symptom",
+      "label": "乏力"
+    },
+    {
+      "id": "f004",
+      "type": "symptom",
+      "label": "咽痛"
+    },
+    {
+      "id": "f005",
+      "type": "risk",
+      "label": "接触感染者"
+    },
+    {
+      "id": "f006",
+      "type": "prevention",
+      "label": "勤洗手"
+    },
+    {
+      "id": "f007",
+      "type": "prevention",
+      "label": "按当地建议接种流感疫苗"
+    },
+    {
+      "id": "f008",
+      "type": "alert",
+      "label": "呼吸困难或持续胸痛应立即就医"
+    },
+    {
+      "id": "f009",
+      "type": "symptom",
+      "label": "喘息"
+    },
+    {
+      "id": "f010",
+      "type": "symptom",
+      "label": "胸闷"
+    },
+    {
+      "id": "f011",
+      "type": "symptom",
+      "label": "呼吸困难"
+    },
+    {
+      "id": "f012",
+      "type": "risk",
+      "label": "烟雾刺激"
+    },
+    {
+      "id": "f013",
+      "type": "risk",
+      "label": "过敏原"
+    },
+    {
+      "id": "f014",
+      "type": "prevention",
+      "label": "避免已知诱因"
+    },
+    {
+      "id": "f015",
+      "type": "prevention",
+      "label": "遵循医生制定的哮喘行动计划"
+    },
+    {
+      "id": "f016",
+      "type": "alert",
+      "label": "急性发作且症状加重或缓解药无效时呼叫急救"
+    },
+    {
+      "id": "f017",
+      "type": "risk",
+      "label": "吸烟"
+    },
+    {
+      "id": "f018",
+      "type": "risk",
+      "label": "高龄"
+    },
+    {
+      "id": "f019",
+      "type": "risk",
+      "label": "慢性肺病"
+    },
+    {
+      "id": "f020",
+      "type": "prevention",
+      "label": "戒烟"
+    },
+    {
+      "id": "f021",
+      "type": "prevention",
+      "label": "按当地建议接种相关疫苗"
+    },
+    {
+      "id": "f022",
+      "type": "alert",
+      "label": "严重呼吸困难或意识异常时呼叫急救"
+    },
+    {
+      "id": "f023",
+      "type": "symptom",
+      "label": "头痛"
+    },
+    {
+      "id": "f024",
+      "type": "symptom",
+      "label": "胸痛"
+    },
+    {
+      "id": "f025",
+      "type": "symptom",
+      "label": "视力模糊"
+    },
+    {
+      "id": "f026",
+      "type": "risk",
+      "label": "高盐饮食"
+    },
+    {
+      "id": "f027",
+      "type": "risk",
+      "label": "缺乏运动"
+    },
+    {
+      "id": "f028",
+      "type": "risk",
+      "label": "超重或肥胖"
+    },
+    {
+      "id": "f029",
+      "type": "prevention",
+      "label": "减少盐摄入"
+    },
+    {
+      "id": "f030",
+      "type": "prevention",
+      "label": "规律运动"
+    },
+    {
+      "id": "f031",
+      "type": "prevention",
+      "label": "定期测量血压"
+    },
+    {
+      "id": "f032",
+      "type": "alert",
+      "label": "血压显著升高伴胸痛或严重头痛等应立即就医"
+    },
+    {
+      "id": "f033",
+      "type": "symptom",
+      "label": "口渴"
+    },
+    {
+      "id": "f034",
+      "type": "symptom",
+      "label": "多尿"
+    },
+    {
+      "id": "f035",
+      "type": "symptom",
+      "label": "体重下降"
+    },
+    {
+      "id": "f036",
+      "type": "risk",
+      "label": "遗传因素"
+    },
+    {
+      "id": "f037",
+      "type": "prevention",
+      "label": "均衡膳食"
+    },
+    {
+      "id": "f038",
+      "type": "prevention",
+      "label": "保持健康体重"
+    },
+    {
+      "id": "f039",
+      "type": "alert",
+      "label": "持续口渴、多尿或不明原因体重下降时及时就医检查"
+    },
+    {
+      "id": "f040",
+      "type": "symptom",
+      "label": "腹痛"
+    },
+    {
+      "id": "f041",
+      "type": "symptom",
+      "label": "腹泻"
+    },
+    {
+      "id": "f042",
+      "type": "symptom",
+      "label": "呕吐"
+    },
+    {
+      "id": "f043",
+      "type": "risk",
+      "label": "食物污染"
+    },
+    {
+      "id": "f044",
+      "type": "prevention",
+      "label": "清洁受污染表面"
+    },
+    {
+      "id": "f045",
+      "type": "alert",
+      "label": "持续不能进水、便血或明显脱水时及时就医"
+    },
+    {
+      "id": "f046",
+      "type": "alert",
+      "label": "呕血或突发剧烈腹痛时寻求急救"
+    },
+    {
+      "id": "f047",
+      "type": "symptom",
+      "label": "恶心"
+    },
+    {
+      "id": "f048",
+      "type": "symptom",
+      "label": "光声敏感"
+    },
+    {
+      "id": "f049",
+      "type": "risk",
+      "label": "压力"
+    },
+    {
+      "id": "f050",
+      "type": "risk",
+      "label": "饮食不规律"
+    },
+    {
+      "id": "f051",
+      "type": "prevention",
+      "label": "规律进餐"
+    },
+    {
+      "id": "f052",
+      "type": "prevention",
+      "label": "保证睡眠"
+    },
+    {
+      "id": "f053",
+      "type": "alert",
+      "label": "突发极剧烈头痛或伴新发神经异常时寻求急救"
+    },
+    {
+      "id": "f054",
+      "type": "symptom",
+      "label": "单侧肢体无力"
+    },
+    {
+      "id": "f055",
+      "type": "symptom",
+      "label": "言语困难"
+    },
+    {
+      "id": "f056",
+      "type": "symptom",
+      "label": "视力异常"
+    },
+    {
+      "id": "f057",
+      "type": "symptom",
+      "label": "平衡障碍"
+    },
+    {
+      "id": "f058",
+      "type": "risk",
+      "label": "高血压"
+    },
+    {
+      "id": "f059",
+      "type": "risk",
+      "label": "糖尿病"
+    },
+    {
+      "id": "f060",
+      "type": "prevention",
+      "label": "控制血压"
+    },
+    {
+      "id": "f061",
+      "type": "alert",
+      "label": "疑似卒中立即呼叫当地急救服务，即使症状消失也须就医"
+    },
+    {
+      "id": "f062",
+      "type": "point",
+      "label": "使用肥皂和流动水洗手"
+    },
+    {
+      "id": "f063",
+      "type": "point",
+      "label": "洗手时充分揉搓至少20秒"
+    },
+    {
+      "id": "f064",
+      "type": "caution",
+      "label": "无肥皂和水时可使用酒精含量至少60%的手消毒剂"
+    },
+    {
+      "id": "f065",
+      "type": "point",
+      "label": "增加蔬菜水果及全谷物摄入"
+    },
+    {
+      "id": "f066",
+      "type": "point",
+      "label": "减少盐摄入"
+    },
+    {
+      "id": "f067",
+      "type": "point",
+      "label": "限制游离糖摄入"
+    },
+    {
+      "id": "f068",
+      "type": "caution",
+      "label": "膳食需要结合年龄、活动水平及个体健康状况"
+    },
+    {
+      "id": "f069",
+      "type": "point",
+      "label": "结合功能评估制定个体化目标"
+    },
+    {
+      "id": "f070",
+      "type": "point",
+      "label": "与专业康复人员合作"
+    },
+    {
+      "id": "f071",
+      "type": "caution",
+      "label": "训练方案需随个人功能与健康状态调整"
+    },
+    {
+      "id": "f072",
+      "type": "point",
+      "label": "确认现场安全并判断反应与呼吸"
+    },
+    {
+      "id": "f073",
+      "type": "point",
+      "label": "尽快呼叫急救并取得AED"
+    },
+    {
+      "id": "f074",
+      "type": "point",
+      "label": "按急救调度指导实施心肺复苏"
+    },
+    {
+      "id": "f075",
+      "type": "caution",
+      "label": "成人、儿童和婴儿的操作有差异，应接受正规培训"
+    },
+    {
+      "id": "f076",
+      "type": "point",
+      "label": "打开设备并遵循语音提示"
+    },
+    {
+      "id": "f077",
+      "type": "point",
+      "label": "按图示贴电极片"
+    },
+    {
+      "id": "f078",
+      "type": "caution",
+      "label": "分析心律或电击时不要接触患者"
+    },
+    {
+      "id": "f079",
+      "type": "caution",
+      "label": "电击后或无需电击时按提示恢复心肺复苏"
+    },
+    {
+      "id": "f080",
+      "type": "point",
+      "label": "先评估现场安全"
+    },
+    {
+      "id": "f081",
+      "type": "point",
+      "label": "识别意识与呼吸异常"
+    },
+    {
+      "id": "f082",
+      "type": "point",
+      "label": "及时联系当地急救服务"
+    },
+    {
+      "id": "f083",
+      "type": "caution",
+      "label": "遵循急救调度指导，避免危及施救者安全"
+    }
+  ],
+  "knowledge_feature": [
+    {
+      "knowledge_id": "influenza",
+      "feature_id": "f001",
+      "source_id": "s01",
+      "context": "",
+      "sort_order": 1
+    },
+    {
+      "knowledge_id": "influenza",
+      "feature_id": "f002",
+      "source_id": "s01",
+      "context": "",
+      "sort_order": 2
+    },
+    {
+      "knowledge_id": "influenza",
+      "feature_id": "f003",
+      "source_id": "s01",
+      "context": "",
+      "sort_order": 3
+    },
+    {
+      "knowledge_id": "influenza",
+      "feature_id": "f004",
+      "source_id": "s01",
+      "context": "",
+      "sort_order": 4
+    },
+    {
+      "knowledge_id": "influenza",
+      "feature_id": "f005",
+      "source_id": "s01",
+      "context": "",
+      "sort_order": 5
+    },
+    {
+      "knowledge_id": "influenza",
+      "feature_id": "f006",
+      "source_id": "s01",
+      "context": "",
+      "sort_order": 6
+    },
+    {
+      "knowledge_id": "influenza",
+      "feature_id": "f007",
+      "source_id": "s01",
+      "context": "",
+      "sort_order": 7
+    },
+    {
+      "knowledge_id": "influenza",
+      "feature_id": "f008",
+      "source_id": "s02",
+      "context": "",
+      "sort_order": 8
+    },
+    {
+      "knowledge_id": "asthma",
+      "feature_id": "f009",
+      "source_id": "s03",
+      "context": "",
+      "sort_order": 1
+    },
+    {
+      "knowledge_id": "asthma",
+      "feature_id": "f010",
+      "source_id": "s03",
+      "context": "",
+      "sort_order": 2
+    },
+    {
+      "knowledge_id": "asthma",
+      "feature_id": "f002",
+      "source_id": "s03",
+      "context": "",
+      "sort_order": 3
+    },
+    {
+      "knowledge_id": "asthma",
+      "feature_id": "f011",
+      "source_id": "s03",
+      "context": "",
+      "sort_order": 4
+    },
+    {
+      "knowledge_id": "asthma",
+      "feature_id": "f012",
+      "source_id": "s03",
+      "context": "",
+      "sort_order": 5
+    },
+    {
+      "knowledge_id": "asthma",
+      "feature_id": "f013",
+      "source_id": "s03",
+      "context": "",
+      "sort_order": 6
+    },
+    {
+      "knowledge_id": "asthma",
+      "feature_id": "f014",
+      "source_id": "s03",
+      "context": "",
+      "sort_order": 7
+    },
+    {
+      "knowledge_id": "asthma",
+      "feature_id": "f015",
+      "source_id": "s03",
+      "context": "",
+      "sort_order": 8
+    },
+    {
+      "knowledge_id": "asthma",
+      "feature_id": "f016",
+      "source_id": "s03",
+      "context": "",
+      "sort_order": 9
+    },
+    {
+      "knowledge_id": "pneumonia",
+      "feature_id": "f002",
+      "source_id": "s04",
+      "context": "",
+      "sort_order": 1
+    },
+    {
+      "knowledge_id": "pneumonia",
+      "feature_id": "f001",
+      "source_id": "s04",
+      "context": "",
+      "sort_order": 2
+    },
+    {
+      "knowledge_id": "pneumonia",
+      "feature_id": "f011",
+      "source_id": "s04",
+      "context": "",
+      "sort_order": 3
+    },
+    {
+      "knowledge_id": "pneumonia",
+      "feature_id": "f017",
+      "source_id": "s04",
+      "context": "",
+      "sort_order": 4
+    },
+    {
+      "knowledge_id": "pneumonia",
+      "feature_id": "f018",
+      "source_id": "s04",
+      "context": "",
+      "sort_order": 5
+    },
+    {
+      "knowledge_id": "pneumonia",
+      "feature_id": "f019",
+      "source_id": "s04",
+      "context": "",
+      "sort_order": 6
+    },
+    {
+      "knowledge_id": "pneumonia",
+      "feature_id": "f020",
+      "source_id": "s04",
+      "context": "",
+      "sort_order": 7
+    },
+    {
+      "knowledge_id": "pneumonia",
+      "feature_id": "f021",
+      "source_id": "s04",
+      "context": "",
+      "sort_order": 8
+    },
+    {
+      "knowledge_id": "pneumonia",
+      "feature_id": "f022",
+      "source_id": "s04",
+      "context": "",
+      "sort_order": 9
+    },
+    {
+      "knowledge_id": "hypertension",
+      "feature_id": "f023",
+      "source_id": "s05",
+      "context": "血压很高时可能出现",
+      "sort_order": 1
+    },
+    {
+      "knowledge_id": "hypertension",
+      "feature_id": "f024",
+      "source_id": "s05",
+      "context": "血压很高时可能出现",
+      "sort_order": 2
+    },
+    {
+      "knowledge_id": "hypertension",
+      "feature_id": "f025",
+      "source_id": "s05",
+      "context": "血压很高时可能出现",
+      "sort_order": 3
+    },
+    {
+      "knowledge_id": "hypertension",
+      "feature_id": "f026",
+      "source_id": "s05",
+      "context": "",
+      "sort_order": 4
+    },
+    {
+      "knowledge_id": "hypertension",
+      "feature_id": "f027",
+      "source_id": "s05",
+      "context": "",
+      "sort_order": 5
+    },
+    {
+      "knowledge_id": "hypertension",
+      "feature_id": "f028",
+      "source_id": "s05",
+      "context": "",
+      "sort_order": 6
+    },
+    {
+      "knowledge_id": "hypertension",
+      "feature_id": "f018",
+      "source_id": "s05",
+      "context": "",
+      "sort_order": 7
+    },
+    {
+      "knowledge_id": "hypertension",
+      "feature_id": "f029",
+      "source_id": "s05",
+      "context": "",
+      "sort_order": 8
+    },
+    {
+      "knowledge_id": "hypertension",
+      "feature_id": "f030",
+      "source_id": "s05",
+      "context": "",
+      "sort_order": 9
+    },
+    {
+      "knowledge_id": "hypertension",
+      "feature_id": "f031",
+      "source_id": "s05",
+      "context": "",
+      "sort_order": 10
+    },
+    {
+      "knowledge_id": "hypertension",
+      "feature_id": "f020",
+      "source_id": "s05",
+      "context": "",
+      "sort_order": 11
+    },
+    {
+      "knowledge_id": "hypertension",
+      "feature_id": "f032",
+      "source_id": "s05",
+      "context": "",
+      "sort_order": 12
+    },
+    {
+      "knowledge_id": "diabetes-2",
+      "feature_id": "f033",
+      "source_id": "s06",
+      "context": "",
+      "sort_order": 1
+    },
+    {
+      "knowledge_id": "diabetes-2",
+      "feature_id": "f034",
+      "source_id": "s06",
+      "context": "",
+      "sort_order": 2
+    },
+    {
+      "knowledge_id": "diabetes-2",
+      "feature_id": "f003",
+      "source_id": "s06",
+      "context": "",
+      "sort_order": 3
+    },
+    {
+      "knowledge_id": "diabetes-2",
+      "feature_id": "f025",
+      "source_id": "s06",
+      "context": "",
+      "sort_order": 4
+    },
+    {
+      "knowledge_id": "diabetes-2",
+      "feature_id": "f035",
+      "source_id": "s06",
+      "context": "",
+      "sort_order": 5
+    },
+    {
+      "knowledge_id": "diabetes-2",
+      "feature_id": "f028",
+      "source_id": "s06",
+      "context": "",
+      "sort_order": 6
+    },
+    {
+      "knowledge_id": "diabetes-2",
+      "feature_id": "f027",
+      "source_id": "s06",
+      "context": "",
+      "sort_order": 7
+    },
+    {
+      "knowledge_id": "diabetes-2",
+      "feature_id": "f036",
+      "source_id": "s06",
+      "context": "",
+      "sort_order": 8
+    },
+    {
+      "knowledge_id": "diabetes-2",
+      "feature_id": "f037",
+      "source_id": "s06",
+      "context": "",
+      "sort_order": 9
+    },
+    {
+      "knowledge_id": "diabetes-2",
+      "feature_id": "f030",
+      "source_id": "s06",
+      "context": "",
+      "sort_order": 10
+    },
+    {
+      "knowledge_id": "diabetes-2",
+      "feature_id": "f038",
+      "source_id": "s06",
+      "context": "",
+      "sort_order": 11
+    },
+    {
+      "knowledge_id": "diabetes-2",
+      "feature_id": "f020",
+      "source_id": "s06",
+      "context": "",
+      "sort_order": 12
+    },
+    {
+      "knowledge_id": "diabetes-2",
+      "feature_id": "f039",
+      "source_id": "s06",
+      "context": "",
+      "sort_order": 13
+    },
+    {
+      "knowledge_id": "gastroenteritis",
+      "feature_id": "f040",
+      "source_id": "s07",
+      "context": "",
+      "sort_order": 1
+    },
+    {
+      "knowledge_id": "gastroenteritis",
+      "feature_id": "f041",
+      "source_id": "s07",
+      "context": "",
+      "sort_order": 2
+    },
+    {
+      "knowledge_id": "gastroenteritis",
+      "feature_id": "f042",
+      "source_id": "s07",
+      "context": "",
+      "sort_order": 3
+    },
+    {
+      "knowledge_id": "gastroenteritis",
+      "feature_id": "f005",
+      "source_id": "s07",
+      "context": "",
+      "sort_order": 4
+    },
+    {
+      "knowledge_id": "gastroenteritis",
+      "feature_id": "f043",
+      "source_id": "s07",
+      "context": "",
+      "sort_order": 5
+    },
+    {
+      "knowledge_id": "gastroenteritis",
+      "feature_id": "f006",
+      "source_id": "s07",
+      "context": "",
+      "sort_order": 6
+    },
+    {
+      "knowledge_id": "gastroenteritis",
+      "feature_id": "f044",
+      "source_id": "s07",
+      "context": "",
+      "sort_order": 7
+    },
+    {
+      "knowledge_id": "gastroenteritis",
+      "feature_id": "f045",
+      "source_id": "s07",
+      "context": "",
+      "sort_order": 8
+    },
+    {
+      "knowledge_id": "gastroenteritis",
+      "feature_id": "f046",
+      "source_id": "s07",
+      "context": "",
+      "sort_order": 9
+    },
+    {
+      "knowledge_id": "migraine",
+      "feature_id": "f023",
+      "source_id": "s08",
+      "context": "",
+      "sort_order": 1
+    },
+    {
+      "knowledge_id": "migraine",
+      "feature_id": "f047",
+      "source_id": "s08",
+      "context": "",
+      "sort_order": 2
+    },
+    {
+      "knowledge_id": "migraine",
+      "feature_id": "f048",
+      "source_id": "s08",
+      "context": "",
+      "sort_order": 3
+    },
+    {
+      "knowledge_id": "migraine",
+      "feature_id": "f049",
+      "source_id": "s08",
+      "context": "",
+      "sort_order": 4
+    },
+    {
+      "knowledge_id": "migraine",
+      "feature_id": "f050",
+      "source_id": "s08",
+      "context": "",
+      "sort_order": 5
+    },
+    {
+      "knowledge_id": "migraine",
+      "feature_id": "f051",
+      "source_id": "s08",
+      "context": "",
+      "sort_order": 6
+    },
+    {
+      "knowledge_id": "migraine",
+      "feature_id": "f030",
+      "source_id": "s08",
+      "context": "",
+      "sort_order": 7
+    },
+    {
+      "knowledge_id": "migraine",
+      "feature_id": "f014",
+      "source_id": "s08",
+      "context": "",
+      "sort_order": 8
+    },
+    {
+      "knowledge_id": "migraine",
+      "feature_id": "f052",
+      "source_id": "s08",
+      "context": "",
+      "sort_order": 9
+    },
+    {
+      "knowledge_id": "migraine",
+      "feature_id": "f053",
+      "source_id": "s08",
+      "context": "",
+      "sort_order": 10
+    },
+    {
+      "knowledge_id": "stroke",
+      "feature_id": "f054",
+      "source_id": "s09",
+      "context": "",
+      "sort_order": 1
+    },
+    {
+      "knowledge_id": "stroke",
+      "feature_id": "f055",
+      "source_id": "s09",
+      "context": "",
+      "sort_order": 2
+    },
+    {
+      "knowledge_id": "stroke",
+      "feature_id": "f056",
+      "source_id": "s09",
+      "context": "",
+      "sort_order": 3
+    },
+    {
+      "knowledge_id": "stroke",
+      "feature_id": "f057",
+      "source_id": "s09",
+      "context": "",
+      "sort_order": 4
+    },
+    {
+      "knowledge_id": "stroke",
+      "feature_id": "f058",
+      "source_id": "s10",
+      "context": "",
+      "sort_order": 5
+    },
+    {
+      "knowledge_id": "stroke",
+      "feature_id": "f017",
+      "source_id": "s10",
+      "context": "",
+      "sort_order": 6
+    },
+    {
+      "knowledge_id": "stroke",
+      "feature_id": "f059",
+      "source_id": "s10",
+      "context": "",
+      "sort_order": 7
+    },
+    {
+      "knowledge_id": "stroke",
+      "feature_id": "f060",
+      "source_id": "s11",
+      "context": "",
+      "sort_order": 8
+    },
+    {
+      "knowledge_id": "stroke",
+      "feature_id": "f020",
+      "source_id": "s11",
+      "context": "",
+      "sort_order": 9
+    },
+    {
+      "knowledge_id": "stroke",
+      "feature_id": "f030",
+      "source_id": "s11",
+      "context": "",
+      "sort_order": 10
+    },
+    {
+      "knowledge_id": "stroke",
+      "feature_id": "f061",
+      "source_id": "s09",
+      "context": "",
+      "sort_order": 11
+    },
+    {
+      "knowledge_id": "hand-hygiene",
+      "feature_id": "f062",
+      "source_id": "s12",
+      "context": "",
+      "sort_order": 1
+    },
+    {
+      "knowledge_id": "hand-hygiene",
+      "feature_id": "f063",
+      "source_id": "s12",
+      "context": "",
+      "sort_order": 2
+    },
+    {
+      "knowledge_id": "hand-hygiene",
+      "feature_id": "f064",
+      "source_id": "s12",
+      "context": "",
+      "sort_order": 3
+    },
+    {
+      "knowledge_id": "balanced-diet",
+      "feature_id": "f065",
+      "source_id": "s13",
+      "context": "",
+      "sort_order": 1
+    },
+    {
+      "knowledge_id": "balanced-diet",
+      "feature_id": "f066",
+      "source_id": "s13",
+      "context": "",
+      "sort_order": 2
+    },
+    {
+      "knowledge_id": "balanced-diet",
+      "feature_id": "f067",
+      "source_id": "s13",
+      "context": "",
+      "sort_order": 3
+    },
+    {
+      "knowledge_id": "balanced-diet",
+      "feature_id": "f068",
+      "source_id": "s13",
+      "context": "",
+      "sort_order": 4
+    },
+    {
+      "knowledge_id": "rehab-basics",
+      "feature_id": "f069",
+      "source_id": "s14",
+      "context": "",
+      "sort_order": 1
+    },
+    {
+      "knowledge_id": "rehab-basics",
+      "feature_id": "f070",
+      "source_id": "s14",
+      "context": "",
+      "sort_order": 2
+    },
+    {
+      "knowledge_id": "rehab-basics",
+      "feature_id": "f071",
+      "source_id": "s14",
+      "context": "",
+      "sort_order": 3
+    },
+    {
+      "knowledge_id": "cpr",
+      "feature_id": "f072",
+      "source_id": "s15",
+      "context": "",
+      "sort_order": 1
+    },
+    {
+      "knowledge_id": "cpr",
+      "feature_id": "f073",
+      "source_id": "s15",
+      "context": "",
+      "sort_order": 2
+    },
+    {
+      "knowledge_id": "cpr",
+      "feature_id": "f074",
+      "source_id": "s15",
+      "context": "",
+      "sort_order": 3
+    },
+    {
+      "knowledge_id": "cpr",
+      "feature_id": "f075",
+      "source_id": "s15",
+      "context": "",
+      "sort_order": 4
+    },
+    {
+      "knowledge_id": "aed",
+      "feature_id": "f076",
+      "source_id": "s16",
+      "context": "",
+      "sort_order": 1
+    },
+    {
+      "knowledge_id": "aed",
+      "feature_id": "f077",
+      "source_id": "s16",
+      "context": "",
+      "sort_order": 2
+    },
+    {
+      "knowledge_id": "aed",
+      "feature_id": "f078",
+      "source_id": "s16",
+      "context": "",
+      "sort_order": 3
+    },
+    {
+      "knowledge_id": "aed",
+      "feature_id": "f079",
+      "source_id": "s16",
+      "context": "",
+      "sort_order": 4
+    },
+    {
+      "knowledge_id": "emergency-recognition",
+      "feature_id": "f080",
+      "source_id": "s17",
+      "context": "",
+      "sort_order": 1
+    },
+    {
+      "knowledge_id": "emergency-recognition",
+      "feature_id": "f081",
+      "source_id": "s17",
+      "context": "",
+      "sort_order": 2
+    },
+    {
+      "knowledge_id": "emergency-recognition",
+      "feature_id": "f082",
+      "source_id": "s17",
+      "context": "",
+      "sort_order": 3
+    },
+    {
+      "knowledge_id": "emergency-recognition",
+      "feature_id": "f083",
+      "source_id": "s17",
+      "context": "",
+      "sort_order": 4
+    }
+  ]
+}
