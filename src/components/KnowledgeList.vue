@@ -86,7 +86,7 @@ async function selectKnowledge(id) {
             <span>分类内搜索</span>
             <input v-model="keyword" type="search" placeholder="输入疾病或知识名称（中英文）" />
           </label>
-          <p class="demo-note">当前使用前端示例数据，正式科普内容待数据库接入及来源审核。</p>
+          <p class="demo-note">知识来自公开医学资料的整理，尚未经过临床专业审核；当前使用数据库结构的本地数据快照。</p>
           <p v-if="loading" role="status">正在加载……</p>
           <div v-else-if="error" role="alert">
             <p>{{ error }}</p>

@@ -11,6 +11,16 @@ const detail = ref(null)
 const loading = ref(false)
 const error = ref('')
 const retryCount = ref(0)
+const diseaseSections = [
+  ['symptom', '相关症状'],
+  ['risk', '危险因素与诱因'],
+  ['prevention', '预防与管理'],
+  ['alert', '就医提醒']
+]
+const topicSections = [['point', '重点知识'], ['caution', '注意事项']]
+function itemsFor(type) {
+  return detail.value?.features.filter(item => item.type === type) ?? []
+}
 
 watch([() => props.knowledgeId, retryCount], async ([id], _, onCleanup) => {
   let active = true
@@ -49,22 +59,27 @@ watch([() => props.knowledgeId, retryCount], async ([id], _, onCleanup) => {
         <h2>基本介绍</h2>
         <p>{{ detail.description }}</p>
       </section>
-      <section v-if="detail.kind === 'disease'">
-        <h2>相关症状</h2>
-        <div v-if="detail.symptoms?.length" class="tags">
-          <span v-for="symptom in detail.symptoms" :key="symptom">{{ symptom }}</span>
-        </div>
-        <p v-else>暂未录入结构化症状信息，不代表没有症状。</p>
-      </section>
-      <section v-for="heading in (detail.kind === 'disease' ? ['危险因素', '预防措施', '就医提醒'] : ['重点知识', '注意事项'])" :key="heading">
+      <section v-for="[type, heading] in (detail.kind === 'disease' ? diseaseSections : topicSections)" :key="type">
         <h2>{{ heading }}</h2>
-        <p class="placeholder">待接入医学知识数据库并审核后补充。</p>
+        <ul v-if="itemsFor(type).length" class="feature-list">
+          <li v-for="item in itemsFor(type)" :key="item.id">
+            <span>{{ item.label }}</span>
+            <span v-if="item.context" class="context">（{{ item.context }}）</span>
+            <a class="source-ref" :href="item.source.url" target="_blank" rel="noopener noreferrer">[{{ item.source.publisher }}]</a>
+          </li>
+        </ul>
+        <p v-else>暂无已录入的相关知识，不代表该情况不存在。</p>
       </section>
       <section>
         <h2>参考资料</h2>
-        <p class="placeholder">当前为前端功能演示数据，尚未完成医学来源核验。</p>
+        <ul class="feature-list">
+          <li v-for="source in detail.sources" :key="source.id">
+            <a :href="source.url" target="_blank" rel="noopener noreferrer">{{ source.publisher }} · {{ source.title }}</a>
+          </li>
+        </ul>
+        <p class="placeholder">内容根据公开资料整理，尚未经过临床专业审核。</p>
       </section>
-      <p class="notice">本页用于展示科普网站结构，不能用于疾病诊断或替代专业医疗建议。遇到紧急情况请联系当地急救服务。</p>
+      <p class="notice">本页用于健康知识科普，不能用于疾病诊断或替代专业医疗建议。遇到紧急情况请联系当地急救服务。</p>
     </template>
   </div>
 </template>
@@ -82,6 +97,11 @@ h2 { font-size: 19px; margin: 0 0 12px; }
 section p { line-height: 1.8; margin: 0; color: #657783; }
 .tags { display: flex; flex-wrap: wrap; gap: 8px; }
 .tags span { background: #e9f1f4; color: #315d78; padding: 6px 12px; border-radius: 6px; }
+.feature-list { padding-left: 1.3em; margin: 0 0 10px; color: #657783; line-height: 1.8; }
+.feature-list li { margin: 8px 0; }
+.feature-list a { color: #315d78; overflow-wrap: anywhere; }
+.source-ref { margin-left: 8px; font-size: 12px; }
+.context { color: #71828e; font-size: 13px; }
 .placeholder, .notice { color: #71828e; }
 .notice { font-size: 13px; line-height: 1.7; }
 </style>
