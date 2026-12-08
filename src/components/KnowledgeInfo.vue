@@ -4,7 +4,8 @@ import { getKnowledgeDetail } from '../api/knowledge.js'
 
 const props = defineProps({
   knowledgeId: { type: String, required: true },
-  categoryTitle: { type: String, default: '' }
+  categoryTitle: { type: String, default: '' },
+  backLabel: { type: String, default: '返回分类列表' }
 })
 const emit = defineEmits(['back'])
 const detail = ref(null)
@@ -41,7 +42,7 @@ watch([() => props.knowledgeId, retryCount], async ([id], _, onCleanup) => {
 
 <template>
   <div class="knowledge-info">
-    <button class="back-button" type="button" @click="emit('back')">← 返回分类列表</button>
+    <button class="back-button" type="button" @click="emit('back')">← {{ backLabel }}</button>
     <p class="breadcrumb">{{ categoryTitle }} / 知识详情</p>
     <p v-if="loading" role="status">正在加载……</p>
     <div v-else-if="error" role="alert">
@@ -65,10 +66,9 @@ watch([() => props.knowledgeId, retryCount], async ([id], _, onCleanup) => {
           <li v-for="item in itemsFor(type)" :key="item.id">
             <span>{{ item.label }}</span>
             <span v-if="item.context" class="context">（{{ item.context }}）</span>
-            <a class="source-ref" :href="item.source.url" target="_blank" rel="noopener noreferrer">[{{ item.source.publisher }}]</a>
           </li>
         </ul>
-        <p v-else>暂无已录入的相关知识，不代表该情况不存在。</p>
+        <p v-else>暂无已录入的相关知识</p>
       </section>
       <section>
         <h2>参考资料</h2>
@@ -77,9 +77,7 @@ watch([() => props.knowledgeId, retryCount], async ([id], _, onCleanup) => {
             <a :href="source.url" target="_blank" rel="noopener noreferrer">{{ source.publisher }} · {{ source.title }}</a>
           </li>
         </ul>
-        <p class="placeholder">内容根据公开资料整理，尚未经过临床专业审核。</p>
       </section>
-      <p class="notice">本页用于健康知识科普，不能用于疾病诊断或替代专业医疗建议。遇到紧急情况请联系当地急救服务。</p>
     </template>
   </div>
 </template>
@@ -100,7 +98,6 @@ section p { line-height: 1.8; margin: 0; color: #657783; }
 .feature-list { padding-left: 1.3em; margin: 0 0 10px; color: #657783; line-height: 1.8; }
 .feature-list li { margin: 8px 0; }
 .feature-list a { color: #315d78; overflow-wrap: anywhere; }
-.source-ref { margin-left: 8px; font-size: 12px; }
 .context { color: #71828e; font-size: 13px; }
 .placeholder, .notice { color: #71828e; }
 .notice { font-size: 13px; line-height: 1.7; }
