@@ -33,3 +33,19 @@ id,publisher,title,url
 "s32","WHO","减少钠摄入","https://www.who.int/news-room/fact-sheets/detail/sodium-reduction"
 "s33","NHS","卒中康复","https://www.nhs.uk/conditions/stroke/recovery/"
 "s34","American Red Cross","危及生命的外出血","https://www.redcross.org/take-a-class/resources/learn-first-aid/bleeding-life-threatening-external"
+"s35","NHS","慢性阻塞性肺疾病（COPD）","https://www.nhs.uk/conditions/chronic-obstructive-pulmonary-disease-copd/"
+s36,NHS,过敏性鼻炎,https://www.nhs.uk/conditions/allergic-rhinitis/
+s37,WHO,结核病,https://www.who.int/news-room/fact-sheets/detail/tuberculosis
+s38,NHS,胃炎,https://www.nhs.uk/conditions/gastritis/
+s39,NHS,胃溃疡与消化性溃疡,https://www.nhs.uk/conditions/stomach-ulcer/
+s40,NHS,胆结石,https://www.nhs.uk/conditions/gallstones/
+s41,NHS,肠易激综合征,https://www.nhs.uk/conditions/irritable-bowel-syndrome-ibs/
+s42,WHO,全球病毒性肝炎报告2026,https://www.who.int/publications/i/item/9789240122383
+s43,WHO,甲型肝炎,https://www.who.int/news-room/fact-sheets/detail/hepatitis-a
+s44,WHO,乙型肝炎,https://www.who.int/news-room/fact-sheets/detail/hepatitis-b
+s45,WHO,新冠病毒感染（COVID-19）,https://www.who.int/news-room/fact-sheets/detail/coronavirus-disease-%28COVID-19%29
+s46,CDC,手足口病症状与并发症,https://www.cdc.gov/hand-foot-mouth/signs-symptoms/index.html
+s47,CDC,志贺菌感染（细菌性痢疾相关）,https://www.cdc.gov/shigella/signs-symptoms/index.html
+s48,NHS,中暑与热衰竭,https://www.nhs.uk/conditions/heat-exhaustion-heatstroke/
+s49,NHS,烧伤与烫伤,https://www.nhs.uk/conditions/burns-and-scalds/
+s50,WHO,溺水与预防,https://www.who.int/en/news-room/fact-sheets/detail/drowning
