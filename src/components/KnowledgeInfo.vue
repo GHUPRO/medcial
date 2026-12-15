@@ -4,8 +4,7 @@ import { getKnowledgeDetail } from '../api/knowledge.js'
 
 const props = defineProps({
   knowledgeId: { type: String, required: true },
-  categoryTitle: { type: String, default: '' },
-  backLabel: { type: String, default: '返回分类列表' }
+  categoryTitle: { type: String, default: '' }
 })
 const emit = defineEmits(['back'])
 const detail = ref(null)
@@ -42,7 +41,7 @@ watch([() => props.knowledgeId, retryCount], async ([id], _, onCleanup) => {
 
 <template>
   <div class="knowledge-info">
-    <button class="back-button" type="button" @click="emit('back')">← {{ backLabel }}</button>
+    <button class="back-button" type="button" @click="emit('back')">← 返回分类列表</button>
     <p class="breadcrumb">{{ categoryTitle }} / 知识详情</p>
     <p v-if="loading" role="status">正在加载……</p>
     <div v-else-if="error" role="alert">
@@ -66,21 +65,21 @@ watch([() => props.knowledgeId, retryCount], async ([id], _, onCleanup) => {
           <li v-for="item in itemsFor(type)" :key="item.id">
             <span>{{ item.label }}</span>
             <span v-if="item.context" class="context">（{{ item.context }}）</span>
-              <a class="source-ref" :href="item.source.url" target="_blank" rel="noopener noreferrer">[{{ item.source.publisher }}]</a>
           </li>
         </ul>
-        <p v-else>暂无已录入的相关知识</p>
+       
       </section>
       <section>
         <h2>参考资料</h2>
+        <p class="resource-intro">以下链接均来自中国境内可访问的中文科普平台及卫生健康机构。</p>
         <ul class="feature-list">
           <li v-for="source in detail.sources" :key="source.id">
             <a :href="source.url" target="_blank" rel="noopener noreferrer">{{ source.publisher }} · {{ source.title }}</a>
           </li>
         </ul>
-        <p class="placeholder">内容根据公开资料整理，尚未经过临床专业审核。</p>
+       
       </section>
-       <section v-if="detail.resources && detail.resources.length" class="resource-section">
+      <section v-if="detail.resources && detail.resources.length" class="resource-section">
         <h2>图文与视频科普</h2>
         <p class="resource-intro">以下资源用于延伸学习，优先选取国内卫生健康部门、疾控机构、医疗机构和专业组织公开发布的内容。</p>
         <div class="resource-list">
@@ -90,13 +89,13 @@ watch([() => props.knowledgeId, retryCount], async ([id], _, onCleanup) => {
               <span class="resource-type">{{ resource.type === 'image' ? '图文示意' : resource.type === 'video' ? '视频科普' : '延伸阅读' }}</span>
               <h3>{{ resource.title }}</h3>
               <p>{{ resource.description }}</p>
-              <a :href="resource.url" target="_blank" rel="noopener noreferrer">{{ resource.publisher }} · 查看资源 ↗</a>
+              <p v-if="resource.type === 'video'" class="resource-link-note">相关视频链接统一收录在上方“参考资料”中。</p>
             </div>
           </article>
         </div>
         <p class="placeholder">外部资源由发布机构维护，页面内容和播放方式以原网站为准；本项目示意图可离线查看。</p>
       </section>
-       <p class="notice">本页用于健康知识科普，不能用于疾病诊断或替代专业医疗建议。遇到紧急情况请联系当地急救服务。</p>
+     
     </template>
   </div>
 </template>
@@ -117,10 +116,10 @@ section p { line-height: 1.8; margin: 0; color: #657783; }
 .feature-list { padding-left: 1.3em; margin: 0 0 10px; color: #657783; line-height: 1.8; }
 .feature-list li { margin: 8px 0; }
 .feature-list a { color: #315d78; overflow-wrap: anywhere; }
+.source-ref { margin-left: 8px; font-size: 12px; }
 .context { color: #71828e; font-size: 13px; }
 .placeholder, .notice { color: #71828e; }
 .notice { font-size: 13px; line-height: 1.7; }
-.source-ref { margin-left: 8px; font-size: 12px; }
 .resource-intro { margin: 0 0 14px; color: #71828e; font-size: 13px; line-height: 1.7; }
 .resource-list { display: grid; gap: 14px; }
 .resource-item { display: grid; grid-template-columns: minmax(0, 250px) minmax(0, 1fr); gap: 16px; align-items: start; padding: 14px; border: 1px solid #e1e9ed; border-radius: 10px; background: #ffffff; }
@@ -129,6 +128,6 @@ section p { line-height: 1.8; margin: 0; color: #657783; }
 .resource-type { color: #d94343; font-size: 12px; font-weight: bold; }
 .resource-copy h3 { margin: 6px 0; color: #314b5c; font-size: 16px; }
 .resource-copy p { margin: 0 0 8px; color: #657783; font-size: 14px; line-height: 1.7; }
-.resource-copy a { color: #315d78; font-size: 13px; overflow-wrap: anywhere; }
+.resource-link-note { margin-top: 6px !important; color: #71828e !important; font-size: 12px !important; }
 @media (max-width: 640px) { .resource-item { grid-template-columns: 1fr; } }
 </style>
