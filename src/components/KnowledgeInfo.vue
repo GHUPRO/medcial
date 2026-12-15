@@ -69,16 +69,7 @@ watch([() => props.knowledgeId, retryCount], async ([id], _, onCleanup) => {
         </ul>
        
       </section>
-      <section>
-        <h2>参考资料</h2>
-        <p class="resource-intro">以下链接均来自中国境内可访问的中文科普平台及卫生健康机构。</p>
-        <ul class="feature-list">
-          <li v-for="source in detail.sources" :key="source.id">
-            <a :href="source.url" target="_blank" rel="noopener noreferrer">{{ source.publisher }} · {{ source.title }}</a>
-          </li>
-        </ul>
-       
-      </section>
+
       <section v-if="detail.resources && detail.resources.length" class="resource-section">
         <h2>图文与视频科普</h2>
         <p class="resource-intro">以下资源用于延伸学习，优先选取国内卫生健康部门、疾控机构、医疗机构和专业组织公开发布的内容。</p>
@@ -94,6 +85,16 @@ watch([() => props.knowledgeId, retryCount], async ([id], _, onCleanup) => {
           </article>
         </div>
         <p class="placeholder">外部资源由发布机构维护，页面内容和播放方式以原网站为准；本项目示意图可离线查看。</p>
+      </section>
+      <section>
+        <h2>参考资料</h2>
+        <p class="resource-intro">以下链接均来自中国境内可访问的中文科普平台及卫生健康机构。</p>
+        <ul class="feature-list">
+          <li v-for="source in detail.sources" :key="source.id">
+            <a :href="source.url" target="_blank" rel="noopener noreferrer">{{ source.publisher }} · {{ source.title }}</a>
+          </li>
+        </ul>
+       
       </section>
      
     </template>
