@@ -1,6 +1,7 @@
 <script setup>
-import { ref, watch } from 'vue'
+import { computed, ref, watch } from 'vue'
 import { getKnowledgeDetail } from '../api/knowledge.js'
+import { getKnowledgeResources } from '../data/knowledge-resources.js'
 
 const props = defineProps({
   knowledgeId: { type: String, required: true },
@@ -21,6 +22,9 @@ const topicSections = [['point', '重点知识'], ['caution', '注意事项']]
 function itemsFor(type) {
   return detail.value?.features.filter(item => item.type === type) ?? []
 }
+const referenceResources = computed(() =>
+  detail.value ? getKnowledgeResources(detail.value.id, detail.value.categoryIds || []) : []
+)
 
 watch([() => props.knowledgeId, retryCount], async ([id], _, onCleanup) => {
   let active = true
@@ -90,8 +94,8 @@ watch([() => props.knowledgeId, retryCount], async ([id], _, onCleanup) => {
         <h2>参考资料</h2>
         <p class="resource-intro">以下链接均来自中国境内可访问的中文科普平台及卫生健康机构。</p>
         <ul class="feature-list">
-          <li v-for="source in detail.sources" :key="source.id">
-            <a :href="source.url" target="_blank" rel="noopener noreferrer">{{ source.publisher }} · {{ source.title }}</a>
+          <li v-for="(source, index) in referenceResources" :key="source.url + index">
+            <a :href="source.url" target="_blank" rel="noopener noreferrer">{{ source.publisher }} · {{ source.referenceTitle || source.title }}</a>
           </li>
         </ul>
        
