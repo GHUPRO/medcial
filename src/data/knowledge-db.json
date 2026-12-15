@@ -273,7 +273,7 @@
       "name": "流行性感冒",
       "english": "Influenza",
       "kind": "disease",
-      "description": "流感病毒引起的传染性呼吸道疾病，可轻可重。",
+      "description": "流感病毒引起的传染性呼吸道疾病，可轻可重。 流感常较突然出现发热、肌肉酸痛和明显乏力，具体表现因年龄和健康状况而异。",
       "source_id": "s01"
     },
     {
@@ -281,7 +281,7 @@
       "name": "支气管哮喘",
       "english": "Asthma",
       "kind": "disease",
-      "description": "慢性气道疾病，症状及诱发因素因人而异。",
+      "description": "慢性气道疾病，症状及诱发因素因人而异。 哮喘症状可呈发作性或反复出现，常见喘息、气促、胸闷和咳嗽，夜间或清晨可能加重。",
       "source_id": "s03"
     },
     {
@@ -289,7 +289,7 @@
       "name": "肺炎",
       "english": "Pneumonia",
       "kind": "disease",
-      "description": "肺部炎症，常由细菌或病毒感染引起。",
+      "description": "肺部炎症，常由细菌或病毒感染引起。 肺炎可能出现发热、咳嗽、咳痰、胸痛或气促，老年人有时表现为精神状态或食欲变化。",
       "source_id": "s04"
     },
     {
@@ -297,7 +297,7 @@
       "name": "高血压",
       "english": "Hypertension",
       "kind": "disease",
-      "description": "血压持续升高的疾病，多数患者没有明显症状。",
+      "description": "血压持续升高的疾病，多数患者没有明显症状。 高血压通常需要通过规范测量和重复评估确认，单次读数不能代替诊断。",
       "source_id": "s05"
     },
     {
@@ -305,7 +305,7 @@
       "name": "2型糖尿病",
       "english": "Type 2 Diabetes",
       "kind": "disease",
-      "description": "机体不能有效利用胰岛素，导致血糖升高；早期表现可能不明显。",
+      "description": "机体不能有效利用胰岛素，导致血糖升高；早期表现可能不明显。 2型糖尿病与胰岛素抵抗及胰岛功能变化有关，早期可能没有明显症状，需要结合检查判断。",
       "source_id": "s06"
     },
     {
@@ -313,7 +313,7 @@
       "name": "急性胃肠炎",
       "english": "Acute Gastroenteritis",
       "kind": "disease",
-      "description": "胃肠道急性炎症，感染可引起腹泻或呕吐。",
+      "description": "胃肠道急性炎症，感染可引起腹泻或呕吐。 急性胃肠炎常表现为腹泻、恶心、呕吐和腹痛，病因可能包括病毒、细菌或食源性因素。",
       "source_id": "s07"
     },
     {
@@ -321,7 +321,7 @@
       "name": "偏头痛",
       "english": "Migraine",
       "kind": "disease",
-      "description": "可反复发作的头痛疾病，可能伴恶心及对光声敏感。",
+      "description": "可反复发作的头痛疾病，可能伴恶心及对光声敏感。 偏头痛可表现为反复发作的头痛，部分患者伴恶心、畏光或畏声，发作模式存在个体差异。",
       "source_id": "s08"
     },
     {
@@ -329,7 +329,7 @@
       "name": "脑卒中",
       "english": "Stroke",
       "kind": "disease",
-      "description": "脑部血流受阻或脑血管破裂所致的急症。",
+      "description": "脑部血流受阻或脑血管破裂所致的急症。 脑卒中包括缺血性卒中和出血性卒中，均可能突然影响语言、运动、视力或意识。",
       "source_id": "s09"
     },
     {
@@ -385,7 +385,7 @@
       "name": "普通感冒",
       "english": "Common Cold",
       "kind": "disease",
-      "description": "常见的病毒性上呼吸道感染。",
+      "description": "常见的病毒性上呼吸道感染。 普通感冒多由病毒引起，常见鼻塞、流涕、咽痛和轻咳，多数可逐渐缓解。",
       "source_id": "s18"
     },
     {
@@ -393,7 +393,7 @@
       "name": "诺如病毒感染",
       "english": "Norovirus Infection",
       "kind": "disease",
-      "description": "可引起急性胃肠炎的病毒感染，容易在人群中传播。",
+      "description": "可引起急性胃肠炎的病毒感染，容易在人群中传播。 诺如病毒可引起急性胃肠炎，常见呕吐、腹泻、恶心和腹痛，聚集场所容易发生传播。",
       "source_id": "s19"
     },
     {
@@ -401,7 +401,7 @@
       "name": "便秘",
       "english": "Constipation",
       "kind": "disease",
-      "description": "排便次数减少或排便困难的常见健康问题。",
+      "description": "排便次数减少或排便困难的常见健康问题。 便秘可表现为排便次数减少、粪便干硬、排便费力或排便不尽感。",
       "source_id": "s20"
     },
     {
@@ -409,7 +409,7 @@
       "name": "胃食管反流病",
       "english": "Gastro-oesophageal Reflux Disease",
       "kind": "disease",
-      "description": "胃内容物反复向食管反流并引起不适的疾病。",
+      "description": "胃内容物反复向食管反流并引起不适的疾病。 胃食管反流病可出现反酸、烧心或反流感，部分患者还会有慢性咳嗽等食管外表现。",
       "source_id": "s21"
     },
     {
@@ -417,7 +417,7 @@
       "name": "冠心病",
       "english": "Coronary Heart Disease",
       "kind": "disease",
-      "description": "冠状动脉狭窄可影响心肌的血液供应。",
+      "description": "冠状动脉狭窄可影响心肌的血液供应。 冠心病与冠状动脉供血不足有关，可表现为活动相关胸部压迫感或胸闷，也可能症状不典型。",
       "source_id": "s22"
     },
     {
@@ -425,7 +425,7 @@
       "name": "心力衰竭",
       "english": "Heart Failure",
       "kind": "disease",
-      "description": "心脏泵血功能不足，难以满足身体需要的综合征。",
+      "description": "心脏泵血功能不足，难以满足身体需要的综合征。 心力衰竭可能出现活动后气促、平卧时呼吸困难、下肢水肿和体力下降。",
       "source_id": "s23"
     },
     {
@@ -433,7 +433,7 @@
       "name": "心肌梗死",
       "english": "Heart Attack",
       "kind": "disease",
-      "description": "心肌供血突然中断而造成的医疗急症。",
+      "description": "心肌供血突然中断而造成的医疗急症。 心肌梗死常与冠状动脉急性阻塞有关，可能出现胸部压迫感并向肩臂、背部或下颌放射。",
       "source_id": "s24"
     },
     {
@@ -441,7 +441,7 @@
       "name": "癫痫",
       "english": "Epilepsy",
       "kind": "disease",
-      "description": "可引起反复癫痫发作的脑部疾病。",
+      "description": "可引起反复癫痫发作的脑部疾病。 癫痫发作形式多样，可能出现意识、感觉、运动或行为短暂异常，诊断需结合专业评估。",
       "source_id": "s25"
     },
     {
@@ -449,7 +449,7 @@
       "name": "帕金森病",
       "english": "Parkinson's Disease",
       "kind": "disease",
-      "description": "影响运动及其他身体功能的进行性神经系统疾病。",
+      "description": "影响运动及其他身体功能的进行性神经系统疾病。 帕金森病常见动作迟缓、静止性震颤、肌强直及姿势平衡变化，进展速度因人而异。",
       "source_id": "s26"
     },
     {
@@ -457,7 +457,7 @@
       "name": "麻疹",
       "english": "Measles",
       "kind": "disease",
-      "description": "传染性较强的病毒感染，可出现严重并发症。",
+      "description": "传染性较强的病毒感染，可出现严重并发症。 麻疹是传染性较强的病毒性疾病，常见发热、咳嗽、流涕、结膜炎及随后出现的皮疹。",
       "source_id": "s27"
     },
     {
@@ -465,7 +465,7 @@
       "name": "水痘",
       "english": "Chickenpox",
       "kind": "disease",
-      "description": "由水痘带状疱疹病毒引起的传染病。",
+      "description": "由水痘带状疱疹病毒引起的传染病。 水痘常出现分批发生的瘙痒性皮疹，皮疹可同时处于斑疹、丘疹和疱疹等不同阶段。",
       "source_id": "s28"
     },
     {
@@ -473,7 +473,7 @@
       "name": "严重过敏反应",
       "english": "Anaphylaxis",
       "kind": "disease",
-      "description": "可能迅速累及呼吸与循环的严重全身过敏反应。",
+      "description": "可能迅速累及呼吸与循环的严重全身过敏反应。 严重过敏反应可在接触过敏原后较短时间内发生，可能累及皮肤、呼吸、消化或循环系统。",
       "source_id": "s29"
     },
     {
@@ -1573,6 +1573,406 @@
       "id": "f162",
       "type": "caution",
       "label": "遵循急救调度指导并注意自我防护"
+    },
+    {
+      "id": "f163",
+      "type": "symptom",
+      "label": "发病特点"
+    },
+    {
+      "id": "f164",
+      "type": "risk",
+      "label": "重点风险"
+    },
+    {
+      "id": "f165",
+      "type": "prevention",
+      "label": "日常管理"
+    },
+    {
+      "id": "f166",
+      "type": "alert",
+      "label": "就医提示"
+    },
+    {
+      "id": "f167",
+      "type": "symptom",
+      "label": "发病特点"
+    },
+    {
+      "id": "f168",
+      "type": "risk",
+      "label": "重点风险"
+    },
+    {
+      "id": "f169",
+      "type": "prevention",
+      "label": "日常管理"
+    },
+    {
+      "id": "f170",
+      "type": "alert",
+      "label": "就医提示"
+    },
+    {
+      "id": "f171",
+      "type": "symptom",
+      "label": "发病特点"
+    },
+    {
+      "id": "f172",
+      "type": "risk",
+      "label": "重点风险"
+    },
+    {
+      "id": "f173",
+      "type": "prevention",
+      "label": "日常管理"
+    },
+    {
+      "id": "f174",
+      "type": "alert",
+      "label": "就医提示"
+    },
+    {
+      "id": "f175",
+      "type": "symptom",
+      "label": "发病特点"
+    },
+    {
+      "id": "f176",
+      "type": "risk",
+      "label": "重点风险"
+    },
+    {
+      "id": "f177",
+      "type": "prevention",
+      "label": "日常管理"
+    },
+    {
+      "id": "f178",
+      "type": "alert",
+      "label": "就医提示"
+    },
+    {
+      "id": "f179",
+      "type": "symptom",
+      "label": "发病特点"
+    },
+    {
+      "id": "f180",
+      "type": "risk",
+      "label": "重点风险"
+    },
+    {
+      "id": "f181",
+      "type": "prevention",
+      "label": "日常管理"
+    },
+    {
+      "id": "f182",
+      "type": "alert",
+      "label": "就医提示"
+    },
+    {
+      "id": "f183",
+      "type": "symptom",
+      "label": "发病特点"
+    },
+    {
+      "id": "f184",
+      "type": "risk",
+      "label": "重点风险"
+    },
+    {
+      "id": "f185",
+      "type": "prevention",
+      "label": "日常管理"
+    },
+    {
+      "id": "f186",
+      "type": "alert",
+      "label": "就医提示"
+    },
+    {
+      "id": "f187",
+      "type": "symptom",
+      "label": "发病特点"
+    },
+    {
+      "id": "f188",
+      "type": "risk",
+      "label": "重点风险"
+    },
+    {
+      "id": "f189",
+      "type": "prevention",
+      "label": "日常管理"
+    },
+    {
+      "id": "f190",
+      "type": "alert",
+      "label": "就医提示"
+    },
+    {
+      "id": "f191",
+      "type": "symptom",
+      "label": "发病特点"
+    },
+    {
+      "id": "f192",
+      "type": "risk",
+      "label": "重点风险"
+    },
+    {
+      "id": "f193",
+      "type": "prevention",
+      "label": "日常管理"
+    },
+    {
+      "id": "f194",
+      "type": "alert",
+      "label": "就医提示"
+    },
+    {
+      "id": "f195",
+      "type": "symptom",
+      "label": "发病特点"
+    },
+    {
+      "id": "f196",
+      "type": "risk",
+      "label": "重点风险"
+    },
+    {
+      "id": "f197",
+      "type": "prevention",
+      "label": "日常管理"
+    },
+    {
+      "id": "f198",
+      "type": "alert",
+      "label": "就医提示"
+    },
+    {
+      "id": "f199",
+      "type": "symptom",
+      "label": "发病特点"
+    },
+    {
+      "id": "f200",
+      "type": "risk",
+      "label": "重点风险"
+    },
+    {
+      "id": "f201",
+      "type": "prevention",
+      "label": "日常管理"
+    },
+    {
+      "id": "f202",
+      "type": "alert",
+      "label": "就医提示"
+    },
+    {
+      "id": "f203",
+      "type": "symptom",
+      "label": "发病特点"
+    },
+    {
+      "id": "f204",
+      "type": "risk",
+      "label": "重点风险"
+    },
+    {
+      "id": "f205",
+      "type": "prevention",
+      "label": "日常管理"
+    },
+    {
+      "id": "f206",
+      "type": "alert",
+      "label": "就医提示"
+    },
+    {
+      "id": "f207",
+      "type": "symptom",
+      "label": "发病特点"
+    },
+    {
+      "id": "f208",
+      "type": "risk",
+      "label": "重点风险"
+    },
+    {
+      "id": "f209",
+      "type": "prevention",
+      "label": "日常管理"
+    },
+    {
+      "id": "f210",
+      "type": "alert",
+      "label": "就医提示"
+    },
+    {
+      "id": "f211",
+      "type": "symptom",
+      "label": "发病特点"
+    },
+    {
+      "id": "f212",
+      "type": "risk",
+      "label": "重点风险"
+    },
+    {
+      "id": "f213",
+      "type": "prevention",
+      "label": "日常管理"
+    },
+    {
+      "id": "f214",
+      "type": "alert",
+      "label": "就医提示"
+    },
+    {
+      "id": "f215",
+      "type": "symptom",
+      "label": "发病特点"
+    },
+    {
+      "id": "f216",
+      "type": "risk",
+      "label": "重点风险"
+    },
+    {
+      "id": "f217",
+      "type": "prevention",
+      "label": "日常管理"
+    },
+    {
+      "id": "f218",
+      "type": "alert",
+      "label": "就医提示"
+    },
+    {
+      "id": "f219",
+      "type": "symptom",
+      "label": "发病特点"
+    },
+    {
+      "id": "f220",
+      "type": "risk",
+      "label": "重点风险"
+    },
+    {
+      "id": "f221",
+      "type": "prevention",
+      "label": "日常管理"
+    },
+    {
+      "id": "f222",
+      "type": "alert",
+      "label": "就医提示"
+    },
+    {
+      "id": "f223",
+      "type": "symptom",
+      "label": "发病特点"
+    },
+    {
+      "id": "f224",
+      "type": "risk",
+      "label": "重点风险"
+    },
+    {
+      "id": "f225",
+      "type": "prevention",
+      "label": "日常管理"
+    },
+    {
+      "id": "f226",
+      "type": "alert",
+      "label": "就医提示"
+    },
+    {
+      "id": "f227",
+      "type": "symptom",
+      "label": "发病特点"
+    },
+    {
+      "id": "f228",
+      "type": "risk",
+      "label": "重点风险"
+    },
+    {
+      "id": "f229",
+      "type": "prevention",
+      "label": "日常管理"
+    },
+    {
+      "id": "f230",
+      "type": "alert",
+      "label": "就医提示"
+    },
+    {
+      "id": "f231",
+      "type": "symptom",
+      "label": "发病特点"
+    },
+    {
+      "id": "f232",
+      "type": "risk",
+      "label": "重点风险"
+    },
+    {
+      "id": "f233",
+      "type": "prevention",
+      "label": "日常管理"
+    },
+    {
+      "id": "f234",
+      "type": "alert",
+      "label": "就医提示"
+    },
+    {
+      "id": "f235",
+      "type": "symptom",
+      "label": "发病特点"
+    },
+    {
+      "id": "f236",
+      "type": "risk",
+      "label": "重点风险"
+    },
+    {
+      "id": "f237",
+      "type": "prevention",
+      "label": "日常管理"
+    },
+    {
+      "id": "f238",
+      "type": "alert",
+      "label": "就医提示"
+    },
+    {
+      "id": "f239",
+      "type": "symptom",
+      "label": "发病特点"
+    },
+    {
+      "id": "f240",
+      "type": "risk",
+      "label": "重点风险"
+    },
+    {
+      "id": "f241",
+      "type": "prevention",
+      "label": "日常管理"
+    },
+    {
+      "id": "f242",
+      "type": "alert",
+      "label": "就医提示"
     }
   ],
   "knowledge_feature": [
@@ -3143,6 +3543,566 @@
       "source_id": "s34",
       "context": "",
       "sort_order": 3
+    },
+    {
+      "knowledge_id": "influenza",
+      "feature_id": "f163",
+      "source_id": "s01",
+      "context": "流感常较突然出现发热、肌肉酸痛和明显乏力，具体表现因年龄和健康状况而异。",
+      "sort_order": 9
+    },
+    {
+      "knowledge_id": "influenza",
+      "feature_id": "f164",
+      "source_id": "s01",
+      "context": "老年人、幼儿、孕妇及有慢性基础疾病者出现重症的风险可能较高。",
+      "sort_order": 10
+    },
+    {
+      "knowledge_id": "influenza",
+      "feature_id": "f165",
+      "source_id": "s01",
+      "context": "出现症状后减少与他人近距离接触，充分休息并按医生建议处理。",
+      "sort_order": 11
+    },
+    {
+      "knowledge_id": "influenza",
+      "feature_id": "f166",
+      "source_id": "s01",
+      "context": "持续高热、呼吸困难、胸痛、意识改变或基础疾病明显加重时及时就医。",
+      "sort_order": 12
+    },
+    {
+      "knowledge_id": "asthma",
+      "feature_id": "f167",
+      "source_id": "s03",
+      "context": "哮喘症状可呈发作性或反复出现，常见喘息、气促、胸闷和咳嗽，夜间或清晨可能加重。",
+      "sort_order": 10
+    },
+    {
+      "knowledge_id": "asthma",
+      "feature_id": "f168",
+      "source_id": "s03",
+      "context": "烟雾、尘螨、花粉、冷空气和呼吸道感染可能诱发症状，具体诱因因人而异。",
+      "sort_order": 11
+    },
+    {
+      "knowledge_id": "asthma",
+      "feature_id": "f169",
+      "source_id": "s03",
+      "context": "记录症状和可能诱因，按医嘱使用控制药物及缓解药物，不自行停药。",
+      "sort_order": 12
+    },
+    {
+      "knowledge_id": "asthma",
+      "feature_id": "f170",
+      "source_id": "s03",
+      "context": "症状迅速加重、说话困难或常规缓解措施无效时，应立即寻求急救帮助。",
+      "sort_order": 13
+    },
+    {
+      "knowledge_id": "pneumonia",
+      "feature_id": "f171",
+      "source_id": "s04",
+      "context": "肺炎可能出现发热、咳嗽、咳痰、胸痛或气促，老年人有时表现为精神状态或食欲变化。",
+      "sort_order": 10
+    },
+    {
+      "knowledge_id": "pneumonia",
+      "feature_id": "f172",
+      "source_id": "s04",
+      "context": "高龄、幼龄、慢性疾病及免疫功能受影响者需要特别关注。",
+      "sort_order": 11
+    },
+    {
+      "knowledge_id": "pneumonia",
+      "feature_id": "f173",
+      "source_id": "s04",
+      "context": "遵医嘱完成检查和治疗，保证休息与适当饮水，不自行使用抗生素。",
+      "sort_order": 12
+    },
+    {
+      "knowledge_id": "pneumonia",
+      "feature_id": "f174",
+      "source_id": "s04",
+      "context": "呼吸急促、口唇发紫、意识异常或无法进食饮水时应及时急诊评估。",
+      "sort_order": 13
+    },
+    {
+      "knowledge_id": "hypertension",
+      "feature_id": "f175",
+      "source_id": "s05",
+      "context": "高血压通常需要通过规范测量和重复评估确认，单次读数不能代替诊断。",
+      "sort_order": 13
+    },
+    {
+      "knowledge_id": "hypertension",
+      "feature_id": "f176",
+      "source_id": "s05",
+      "context": "长期血压控制不佳会增加脑卒中、冠心病和肾脏损害风险。",
+      "sort_order": 14
+    },
+    {
+      "knowledge_id": "hypertension",
+      "feature_id": "f177",
+      "source_id": "s05",
+      "context": "在安静状态下按规范测量并记录血压，饮食减盐，规律活动并按医嘱用药。",
+      "sort_order": 15
+    },
+    {
+      "knowledge_id": "hypertension",
+      "feature_id": "f178",
+      "source_id": "s05",
+      "context": "血压明显异常并伴胸痛、呼吸困难、剧烈头痛或神经功能变化时立即就医。",
+      "sort_order": 16
+    },
+    {
+      "knowledge_id": "diabetes-2",
+      "feature_id": "f179",
+      "source_id": "s06",
+      "context": "2型糖尿病与胰岛素抵抗及胰岛功能变化有关，早期可能没有明显症状，需要结合检查判断。",
+      "sort_order": 14
+    },
+    {
+      "knowledge_id": "diabetes-2",
+      "feature_id": "f180",
+      "source_id": "s06",
+      "context": "长期血糖控制不佳可能影响眼、肾、神经及心脑血管健康。",
+      "sort_order": 15
+    },
+    {
+      "knowledge_id": "diabetes-2",
+      "feature_id": "f181",
+      "source_id": "s06",
+      "context": "结合医生建议制定饮食、活动、监测和用药计划，定期进行并发症筛查。",
+      "sort_order": 16
+    },
+    {
+      "knowledge_id": "diabetes-2",
+      "feature_id": "f182",
+      "source_id": "s06",
+      "context": "出现持续呕吐、明显脱水、意识改变或严重低血糖相关表现时应及时求助。",
+      "sort_order": 17
+    },
+    {
+      "knowledge_id": "gastroenteritis",
+      "feature_id": "f183",
+      "source_id": "s07",
+      "context": "急性胃肠炎常表现为腹泻、恶心、呕吐和腹痛，病因可能包括病毒、细菌或食源性因素。",
+      "sort_order": 10
+    },
+    {
+      "knowledge_id": "gastroenteritis",
+      "feature_id": "f184",
+      "source_id": "s07",
+      "context": "儿童、老年人及基础疾病患者更容易因呕吐腹泻出现脱水。",
+      "sort_order": 11
+    },
+    {
+      "knowledge_id": "gastroenteritis",
+      "feature_id": "f185",
+      "source_id": "s07",
+      "context": "注意补充水分和电解质，选择易消化食物，注意手卫生和食品安全。",
+      "sort_order": 12
+    },
+    {
+      "knowledge_id": "gastroenteritis",
+      "feature_id": "f186",
+      "source_id": "s07",
+      "context": "尿量明显减少、精神萎靡、便血、高热或持续无法进水时应就医。",
+      "sort_order": 13
+    },
+    {
+      "knowledge_id": "migraine",
+      "feature_id": "f187",
+      "source_id": "s08",
+      "context": "偏头痛可表现为反复发作的头痛，部分患者伴恶心、畏光或畏声，发作模式存在个体差异。",
+      "sort_order": 11
+    },
+    {
+      "knowledge_id": "migraine",
+      "feature_id": "f188",
+      "source_id": "s08",
+      "context": "睡眠不足、压力变化、漏餐及部分食物或环境因素可能成为个人诱因。",
+      "sort_order": 12
+    },
+    {
+      "knowledge_id": "migraine",
+      "feature_id": "f189",
+      "source_id": "s08",
+      "context": "记录头痛发生时间、持续时长、伴随表现和可能诱因，避免自行频繁使用止痛药。",
+      "sort_order": 13
+    },
+    {
+      "knowledge_id": "migraine",
+      "feature_id": "f190",
+      "source_id": "s08",
+      "context": "首次出现的突发剧烈头痛，或伴肢体无力、意识改变、发热颈强等情况应急诊评估。",
+      "sort_order": 14
+    },
+    {
+      "knowledge_id": "stroke",
+      "feature_id": "f191",
+      "source_id": "s09",
+      "context": "脑卒中包括缺血性卒中和出血性卒中，均可能突然影响语言、运动、视力或意识。",
+      "sort_order": 12
+    },
+    {
+      "knowledge_id": "stroke",
+      "feature_id": "f192",
+      "source_id": "s09",
+      "context": "高血压、糖尿病、房颤、吸烟及既往卒中史是需要关注的风险因素。",
+      "sort_order": 13
+    },
+    {
+      "knowledge_id": "stroke",
+      "feature_id": "f193",
+      "source_id": "s09",
+      "context": "控制血压血糖血脂，遵医嘱管理房颤等基础疾病，并坚持规范复诊。",
+      "sort_order": 14
+    },
+    {
+      "knowledge_id": "stroke",
+      "feature_id": "f194",
+      "source_id": "s09",
+      "context": "出现面部不对称、单侧肢体无力或言语异常时立即拨打120，并记录最后正常时间。",
+      "sort_order": 15
+    },
+    {
+      "knowledge_id": "common-cold",
+      "feature_id": "f195",
+      "source_id": "s18",
+      "context": "普通感冒多由病毒引起，常见鼻塞、流涕、咽痛和轻咳，多数可逐渐缓解。",
+      "sort_order": 9
+    },
+    {
+      "knowledge_id": "common-cold",
+      "feature_id": "f196",
+      "source_id": "s18",
+      "context": "与患者近距离接触、手接触污染物后触摸口鼻可能增加感染机会。",
+      "sort_order": 10
+    },
+    {
+      "knowledge_id": "common-cold",
+      "feature_id": "f197",
+      "source_id": "s18",
+      "context": "休息、适量饮水、注意手卫生；药物使用应阅读说明并咨询专业人员。",
+      "sort_order": 11
+    },
+    {
+      "knowledge_id": "common-cold",
+      "feature_id": "f198",
+      "source_id": "s18",
+      "context": "高热持续、呼吸困难、胸痛或症状明显加重时应就医评估。",
+      "sort_order": 12
+    },
+    {
+      "knowledge_id": "norovirus",
+      "feature_id": "f199",
+      "source_id": "s19",
+      "context": "诺如病毒可引起急性胃肠炎，常见呕吐、腹泻、恶心和腹痛，聚集场所容易发生传播。",
+      "sort_order": 9
+    },
+    {
+      "knowledge_id": "norovirus",
+      "feature_id": "f200",
+      "source_id": "s19",
+      "context": "受污染食物、水和物体表面可能成为传播媒介，患者排泄物及呕吐物也需规范清洁处理。",
+      "sort_order": 10
+    },
+    {
+      "knowledge_id": "norovirus",
+      "feature_id": "f201",
+      "source_id": "s19",
+      "context": "用肥皂和流动水洗手，注意食品彻底加热及环境清洁，患病期间避免为他人准备食物。",
+      "sort_order": 11
+    },
+    {
+      "knowledge_id": "norovirus",
+      "feature_id": "f202",
+      "source_id": "s19",
+      "context": "明显脱水、持续呕吐、尿量减少或精神状态异常时及时就医。",
+      "sort_order": 12
+    },
+    {
+      "knowledge_id": "constipation",
+      "feature_id": "f203",
+      "source_id": "s20",
+      "context": "便秘可表现为排便次数减少、粪便干硬、排便费力或排便不尽感。",
+      "sort_order": 11
+    },
+    {
+      "knowledge_id": "constipation",
+      "feature_id": "f204",
+      "source_id": "s20",
+      "context": "膳食纤维不足、活动少、饮水不足及某些药物可能与便秘有关。",
+      "sort_order": 12
+    },
+    {
+      "knowledge_id": "constipation",
+      "feature_id": "f205",
+      "source_id": "s20",
+      "context": "逐步增加蔬果和全谷物摄入，保持适量活动和规律如厕习惯。",
+      "sort_order": 13
+    },
+    {
+      "knowledge_id": "constipation",
+      "feature_id": "f206",
+      "source_id": "s20",
+      "context": "便血、持续腹痛、呕吐、贫血或不明原因体重下降时应就医。",
+      "sort_order": 14
+    },
+    {
+      "knowledge_id": "gerd",
+      "feature_id": "f207",
+      "source_id": "s21",
+      "context": "胃食管反流病可出现反酸、烧心或反流感，部分患者还会有慢性咳嗽等食管外表现。",
+      "sort_order": 8
+    },
+    {
+      "knowledge_id": "gerd",
+      "feature_id": "f208",
+      "source_id": "s21",
+      "context": "过饱进食、睡前进食及部分个体诱发食物可能加重症状。",
+      "sort_order": 9
+    },
+    {
+      "knowledge_id": "gerd",
+      "feature_id": "f209",
+      "source_id": "s21",
+      "context": "避免过饱，记录个人诱因；持续症状应由医生评估并制定治疗方案。",
+      "sort_order": 10
+    },
+    {
+      "knowledge_id": "gerd",
+      "feature_id": "f210",
+      "source_id": "s21",
+      "context": "吞咽困难、消化道出血、贫血或不明原因体重下降应尽快就医。",
+      "sort_order": 11
+    },
+    {
+      "knowledge_id": "coronary-disease",
+      "feature_id": "f211",
+      "source_id": "s22",
+      "context": "冠心病与冠状动脉供血不足有关，可表现为活动相关胸部压迫感或胸闷，也可能症状不典型。",
+      "sort_order": 10
+    },
+    {
+      "knowledge_id": "coronary-disease",
+      "feature_id": "f212",
+      "source_id": "s22",
+      "context": "高血压、血脂异常、糖尿病、吸烟和家族史会影响风险。",
+      "sort_order": 11
+    },
+    {
+      "knowledge_id": "coronary-disease",
+      "feature_id": "f213",
+      "source_id": "s22",
+      "context": "规范管理危险因素，遵医嘱用药和复诊，不自行停用处方药。",
+      "sort_order": 12
+    },
+    {
+      "knowledge_id": "coronary-disease",
+      "feature_id": "f214",
+      "source_id": "s22",
+      "context": "胸痛持续不缓解或伴冷汗、气短、恶心、晕厥时立即拨打120。",
+      "sort_order": 13
+    },
+    {
+      "knowledge_id": "heart-failure",
+      "feature_id": "f215",
+      "source_id": "s23",
+      "context": "心力衰竭可能出现活动后气促、平卧时呼吸困难、下肢水肿和体力下降。",
+      "sort_order": 9
+    },
+    {
+      "knowledge_id": "heart-failure",
+      "feature_id": "f216",
+      "source_id": "s23",
+      "context": "冠心病、高血压、心肌病及部分心律失常可能导致或加重心衰。",
+      "sort_order": 10
+    },
+    {
+      "knowledge_id": "heart-failure",
+      "feature_id": "f217",
+      "source_id": "s23",
+      "context": "按医嘱监测体重、症状和用药情况，复诊时反馈近期变化。",
+      "sort_order": 11
+    },
+    {
+      "knowledge_id": "heart-failure",
+      "feature_id": "f218",
+      "source_id": "s23",
+      "context": "静息时严重气促、胸痛、晕厥或意识异常需要紧急医疗帮助。",
+      "sort_order": 12
+    },
+    {
+      "knowledge_id": "heart-attack",
+      "feature_id": "f219",
+      "source_id": "s24",
+      "context": "心肌梗死常与冠状动脉急性阻塞有关，可能出现胸部压迫感并向肩臂、背部或下颌放射。",
+      "sort_order": 12
+    },
+    {
+      "knowledge_id": "heart-attack",
+      "feature_id": "f220",
+      "source_id": "s24",
+      "context": "吸烟、高血压、糖尿病、血脂异常及既往心血管病史会增加风险。",
+      "sort_order": 13
+    },
+    {
+      "knowledge_id": "heart-attack",
+      "feature_id": "f221",
+      "source_id": "s24",
+      "context": "控制危险因素并按医嘱长期管理；不要用自行服药或休息替代急救评估。",
+      "sort_order": 14
+    },
+    {
+      "knowledge_id": "heart-attack",
+      "feature_id": "f222",
+      "source_id": "s24",
+      "context": "疑似心肌梗死应立即拨打120，不自行驾车前往医院。",
+      "sort_order": 15
+    },
+    {
+      "knowledge_id": "epilepsy",
+      "feature_id": "f223",
+      "source_id": "s25",
+      "context": "癫痫发作形式多样，可能出现意识、感觉、运动或行为短暂异常，诊断需结合专业评估。",
+      "sort_order": 7
+    },
+    {
+      "knowledge_id": "epilepsy",
+      "feature_id": "f224",
+      "source_id": "s25",
+      "context": "漏服药物、睡眠不足、饮酒及个体特定诱因可能影响发作控制。",
+      "sort_order": 8
+    },
+    {
+      "knowledge_id": "epilepsy",
+      "feature_id": "f225",
+      "source_id": "s25",
+      "context": "遵医嘱规律用药和复诊，记录发作时间及表现，避免擅自停药。",
+      "sort_order": 9
+    },
+    {
+      "knowledge_id": "epilepsy",
+      "feature_id": "f226",
+      "source_id": "s25",
+      "context": "首次发作、发作持续较久、短时间内反复发作或发作后呼吸异常时立即求助。",
+      "sort_order": 10
+    },
+    {
+      "knowledge_id": "parkinsons",
+      "feature_id": "f227",
+      "source_id": "s26",
+      "context": "帕金森病常见动作迟缓、静止性震颤、肌强直及姿势平衡变化，进展速度因人而异。",
+      "sort_order": 7
+    },
+    {
+      "knowledge_id": "parkinsons",
+      "feature_id": "f228",
+      "source_id": "s26",
+      "context": "年龄是重要相关因素，具体病因通常由多种因素共同作用。",
+      "sort_order": 8
+    },
+    {
+      "knowledge_id": "parkinsons",
+      "feature_id": "f229",
+      "source_id": "s26",
+      "context": "由神经专科制定药物、运动、康复和随访计划，关注吞咽及跌倒风险。",
+      "sort_order": 9
+    },
+    {
+      "knowledge_id": "parkinsons",
+      "feature_id": "f230",
+      "source_id": "s26",
+      "context": "突然出现明显意识变化、严重跌倒损伤或吞咽呼吸困难时及时就医。",
+      "sort_order": 10
+    },
+    {
+      "knowledge_id": "measles",
+      "feature_id": "f231",
+      "source_id": "s27",
+      "context": "麻疹是传染性较强的病毒性疾病，常见发热、咳嗽、流涕、结膜炎及随后出现的皮疹。",
+      "sort_order": 8
+    },
+    {
+      "knowledge_id": "measles",
+      "feature_id": "f232",
+      "source_id": "s27",
+      "context": "未按程序接种疫苗者及免疫功能受影响者感染风险较高。",
+      "sort_order": 9
+    },
+    {
+      "knowledge_id": "measles",
+      "feature_id": "f233",
+      "source_id": "s27",
+      "context": "出现疑似症状应提前联系医疗机构并说明接触史，减少公共场所暴露。",
+      "sort_order": 10
+    },
+    {
+      "knowledge_id": "measles",
+      "feature_id": "f234",
+      "source_id": "s27",
+      "context": "呼吸困难、意识改变、持续高热或明显脱水等情况需及时医疗评估。",
+      "sort_order": 11
+    },
+    {
+      "knowledge_id": "chickenpox",
+      "feature_id": "f235",
+      "source_id": "s28",
+      "context": "水痘常出现分批发生的瘙痒性皮疹，皮疹可同时处于斑疹、丘疹和疱疹等不同阶段。",
+      "sort_order": 8
+    },
+    {
+      "knowledge_id": "chickenpox",
+      "feature_id": "f236",
+      "source_id": "s28",
+      "context": "未感染且未接种疫苗者容易感染，孕妇和免疫功能低下者需特别注意暴露风险。",
+      "sort_order": 9
+    },
+    {
+      "knowledge_id": "chickenpox",
+      "feature_id": "f237",
+      "source_id": "s28",
+      "context": "按医生建议护理皮肤、减少抓挠并避免接触易感人群，返校返岗遵循当地规定。",
+      "sort_order": 10
+    },
+    {
+      "knowledge_id": "chickenpox",
+      "feature_id": "f238",
+      "source_id": "s28",
+      "context": "皮疹明显红肿化脓、持续高热、呼吸困难或神经系统异常时及时就医。",
+      "sort_order": 11
+    },
+    {
+      "knowledge_id": "anaphylaxis",
+      "feature_id": "f239",
+      "source_id": "s29",
+      "context": "严重过敏反应可在接触过敏原后较短时间内发生，可能累及皮肤、呼吸、消化或循环系统。",
+      "sort_order": 8
+    },
+    {
+      "knowledge_id": "anaphylaxis",
+      "feature_id": "f240",
+      "source_id": "s29",
+      "context": "既往严重过敏史及再次接触已知过敏原会增加风险。",
+      "sort_order": 9
+    },
+    {
+      "knowledge_id": "anaphylaxis",
+      "feature_id": "f241",
+      "source_id": "s29",
+      "context": "明确并记录过敏原，告知家人和学校；如医生开具急救药物，应按医嘱携带并学习使用。",
+      "sort_order": 10
+    },
+    {
+      "knowledge_id": "anaphylaxis",
+      "feature_id": "f242",
+      "source_id": "s29",
+      "context": "出现呼吸困难、喉头紧缩、晕厥或循环异常时立即拨打120并按急救人员指导处理。",
+      "sort_order": 11
     }
   ]
 }
