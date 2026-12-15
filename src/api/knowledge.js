@@ -1,9 +1,9 @@
 import db from '../data/knowledge-db.json'
-import { getKnowledgeResources } from '../data/knowledge-resources.js'
 
 // The normalized JSON is a snapshot of the six SQLite tables.
 // Replace these async functions with HTTP calls when a backend is introduced.
 const featureMap = new Map(db.feature.map(row => [row.id, row]))
+const sourceMap = new Map(db.source.map(row => [row.id, row]))
 
 export async function getKnowledgeList(categoryId) {
   const ids = new Set(db.knowledge_category.filter(row => row.category_id === categoryId).map(row => row.knowledge_id))
@@ -15,22 +15,13 @@ export async function getKnowledgeDetail(id) {
   if (!record) return null
   const features = db.knowledge_feature.filter(row => row.knowledge_id === id)
     .sort((a, b) => a.sort_order - b.sort_order)
-    .map(row => ({ ...featureMap.get(row.feature_id), context: row.context }))
-  const categoryIds = db.knowledge_category.filter(row => row.knowledge_id === id).map(row => row.category_id)
-  const resources = getKnowledgeResources(id, categoryIds)
-  // 参考资料统一使用已整理的中国境内中文资源，不直接展示旧数据中的外文来源链接。
-  const sources = resources.map((resource, index) => ({
-    id: `reference-${index + 1}`,
-    publisher: resource.referencePublisher || resource.publisher,
-    title: resource.referenceTitle || resource.title,
-    url: resource.url
-  }))
+    .map(row => ({ ...featureMap.get(row.feature_id), context: row.context, source: sourceMap.get(row.source_id) }))
+  const sources = [...new Set([record.source_id, ...features.map(row => row.source.id)])].map(sourceId => sourceMap.get(sourceId))
   return {
     ...record,
-    categoryIds,
+    categoryIds: db.knowledge_category.filter(row => row.knowledge_id === id).map(row => row.category_id),
     features,
-    sources,
-    resources
+    sources
   }
 }
 
@@ -41,4 +32,22 @@ export async function searchKnowledge({ categoryId = '', featureIds = [] } = {})
     (!categories || categories.has(row.id)) &&
     featureIds.every(fid => db.knowledge_feature.some(link => link.knowledge_id === row.id && link.feature_id === fid))
   ).map(({ id, name, english, kind, description }) => ({ id, name, english, kind, description }))
+}
+
+// Global keyword lookup across knowledge names and linked symptom labels.
+export async function searchKnowledgeByKeyword(keyword) {
+  const term = keyword.trim().toLowerCase()
+  if (!term) return []
+  const match = value => String(value ?? '').toLowerCase().includes(term)
+  return db.knowledge.flatMap(row => {
+    const symptoms = db.knowledge_feature.filter(link => link.knowledge_id === row.id)
+      .map(link => featureMap.get(link.feature_id))
+      .filter(feature => feature.type === 'symptom' && match(feature.label))
+      .map(feature => feature.label)
+    const nameMatch = match(row.name) || match(row.english)
+    if (!nameMatch && !symptoms.length) return []
+    const categories = db.knowledge_category.filter(link => link.knowledge_id === row.id)
+      .map(link => db.category.find(category => category.id === link.category_id)?.name).filter(Boolean)
+    return [{ id: row.id, name: row.name, english: row.english, kind: row.kind, description: row.description, matchedSymptoms: symptoms, categories, nameMatch }]
+  }).sort((a, b) => Number(b.nameMatch) - Number(a.nameMatch))
 }
