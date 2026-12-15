@@ -1,5 +1,8 @@
 
 <script setup>
+import { computed } from 'vue'
+import { detailContents } from './detailData.js'
+
 defineProps({
   title: {
     type: String,
@@ -14,6 +17,7 @@ defineProps({
     default: ''
   }
 })
+const detail = computed(() => detailContents['disease'])
 </script>
 
 <template>
@@ -21,24 +25,68 @@ defineProps({
 
     <header>
       <span class="category">MEDICAL KNOWLEDGE</span>
-      <h1>{{ title }}</h1>
+      <div class="title-line">
+        <h1>{{ title }}</h1>
+        <span class="title-hint">点击右上角呼出轮盘</span>
+      </div>
       <p>{{ entitle }}</p>
     </header>
 
+   
     <section>
-      <h2>基本介绍</h2>
-      <p>感染性疾病由细菌、病毒等病原体引起，可通过飞沫、接触、粪口、血液等途径传播，流感、新冠、手足口病、水痘、麻疹、细菌性痢疾等是常见类型；了解传播途径和隔离要点，既能保护自己也能避免传染家人。</p>
+      <h2>{{ detail.heads[0] }}</h2>
+      <p class="detail-intro">{{ detail.intro }}</p>
     </section>
 
     <section>
-      <h2>常见症状</h2>
-      <p>常见有发热、咳嗽、咽痛、皮疹、疱疹、口腔溃疡、腹泻、腹痛、呕吐、乏力、肌肉酸痛等；出现高热不退、呼吸困难、意识改变、皮肤瘀点瘀斑等需立即就医。</p>
+      <h2>{{ detail.heads[1] }}</h2>
+      <ul class="detail-list">
+        <li v-for="(item, index) in detail.symptoms" :key="'symptom-' + index">{{ item }}</li>
+      </ul>
     </section>
 
     <section>
-      <h2>预防方式</h2>
-      <p>勤洗手、常通风，按时接种疫苗；患者按医嘱隔离至痊愈，注意饮食和饮水卫生，饭前便后洗手；婴幼儿、孕妇、老人等高危人群加强防护，减少聚集。</p>
+      <h2>{{ detail.heads[2] }}</h2>
+      <ul class="detail-list">
+        <li v-for="(item, index) in detail.prevention" :key="'prevention-' + index">{{ item }}</li>
+      </ul>
     </section>
+
+    <section>
+      <h2>重点知识卡</h2>
+      <div class="detail-grid">
+        <article class="detail-card" v-for="(item, index) in detail.cards" :key="'card-' + index">
+          <h3>{{ item[0] }}</h3>
+          <p>{{ item[1] }}</p>
+        </article>
+      </div>
+    </section>
+
+    <section>
+      <h2>相关风险因素</h2>
+      <ul class="detail-list">
+        <li v-for="(item, index) in detail.risks" :key="'risk-' + index">{{ item }}</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>何时需要及时就医</h2>
+      <div class="detail-notice">
+        <strong>健康提醒</strong>
+        <p v-for="(item, index) in detail.alerts" :key="'alert-' + index">{{ item }}</p>
+      </div>
+    </section>
+
+    <section>
+      <h2>可以从这些小事做起</h2>
+      <ul class="detail-list">
+        <li v-for="(item, index) in detail.actions" :key="'action-' + index">{{ item }}</li>
+      </ul>
+    </section>
+
+    <p class="detail-footer">
+      本页面用于健康知识科普，不能替代医生诊断、检查或治疗建议。具体健康问题请咨询专业医务人员；遇到紧急情况，请立即联系当地急救服务。
+    </p>
 
   </div>
 </template>
@@ -59,6 +107,21 @@ defineProps({
 
 header {
   margin-bottom: 30px;
+}
+
+.title-line {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  column-gap: 12px;
+  row-gap: 4px;
+}
+
+.title-hint {
+  color: #8a9aa3;
+  font-size: 12px;
+  font-weight: normal;
+  white-space: nowrap;
 }
 
 header h1 {
@@ -85,5 +148,81 @@ section h2 {
 section p {
   line-height: 1.8;
   color: #657783;
+}
+.detail-intro {
+  margin: 0;
+  line-height: 1.9;
+}
+.detail-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+}
+.detail-card {
+  min-width: 0;
+  padding: 18px;
+  border: 1px solid #edf1f3;
+  border-radius: 12px;
+  background: linear-gradient(145deg, #ffffff, #f8fbfc);
+}
+.detail-card h3 {
+  margin: 0 0 10px;
+  color: #314b5c;
+  font-size: 16px;
+}
+.detail-card p {
+  margin: 0;
+  line-height: 1.8;
+  color: #657783;
+  font-size: 14px;
+}
+.detail-list {
+  display: grid;
+  gap: 12px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.detail-list li {
+  position: relative;
+  padding: 12px 14px 12px 38px;
+  border-radius: 9px;
+  background: #f7f9fa;
+  color: #657783;
+  line-height: 1.8;
+}
+.detail-list li::before {
+  content: '';
+  position: absolute;
+  left: 15px;
+  top: 21px;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #d94343;
+}
+.detail-notice {
+  padding: 18px 20px;
+  border-left: 4px solid #d94343;
+  border-radius: 8px;
+  background: #fff7f5;
+  color: #795b57;
+  line-height: 1.8;
+}
+.detail-notice strong {
+  display: block;
+  margin-bottom: 6px;
+  color: #b83e3e;
+}
+.detail-footer {
+  margin: 20px 0 8px;
+  color: #89969e;
+  font-size: 12px;
+  line-height: 1.8;
+}
+@media (max-width: 760px) {
+  .detail-grid { grid-template-columns: 1fr; }
+  section { padding: 18px; }
+  header h1 { font-size: 25px; }
 }
 </style>
