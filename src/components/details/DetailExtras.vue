@@ -94,11 +94,20 @@ const resources = computed(() => getCategoryResources(props.categoryId))
           <span class="resource-type">{{ resource.type === 'image' ? '图文示意' : resource.type === 'video' ? '视频科普' : '延伸阅读' }}</span>
           <h3>{{ resource.title }}</h3>
           <p>{{ resource.description }}</p>
-          <a :href="resource.url" target="_blank" rel="noopener noreferrer">{{ resource.publisher }} · 查看资源 ↗</a>
         </div>
       </article>
     </div>
-    <p class="resource-note">项目示意图可离线查看；外部视频和文章将在原发布网站打开，实际播放方式以发布平台为准。</p>
+    <p class="resource-note">本地示意图可直接查看；外部视频和文章的访问入口统一列在下方“参考资料”中。</p>
+  </section>
+
+  <section v-if="resources.length" class="detail-reference-section">
+    <h2>参考资料</h2>
+    <p class="resource-intro">以下链接均来自中国境内可访问的中文科普平台及卫生健康机构。</p>
+    <ul class="reference-list">
+      <li v-for="(resource, index) in resources" :key="resource.url + index">
+        <a :href="resource.url" target="_blank" rel="noopener noreferrer">{{ resource.referencePublisher || resource.publisher }} · {{ resource.referenceTitle || resource.title }}</a>
+      </li>
+    </ul>
   </section>
 </template>
 
@@ -117,7 +126,9 @@ h2 { font-size: 19px; margin: 0 0 12px; }
 .resource-type { color: #d94343; font-size: 12px; font-weight: bold; }
 .resource-copy h3 { margin: 6px 0; color: #314b5c; font-size: 16px; }
 .resource-copy p { margin: 0 0 8px; color: #657783; font-size: 14px; line-height: 1.7; }
-.resource-copy a { color: #315d78; font-size: 13px; overflow-wrap: anywhere; }
+.reference-list { padding-left: 1.3em; margin: 0; color: #657783; line-height: 1.8; }
+.reference-list li { margin: 8px 0; }
+.reference-list a { color: #315d78; font-size: 14px; overflow-wrap: anywhere; }
 .resource-note { margin-top: 12px; color: #71828e; font-size: 12px; line-height: 1.7; }
 @media (max-width: 640px) { .extra-grid { grid-template-columns: 1fr; } .resource-item { grid-template-columns: 1fr; } }
 </style>
