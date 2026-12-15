@@ -83,12 +83,7 @@ const detail = computed(() => detailContents['important'])
         <li v-for="(item, index) in detail.actions" :key="'action-' + index">{{ item }}</li>
       </ul>
     </section>
-
-    <p class="detail-footer">
-      本页面用于健康知识科普，不能替代医生诊断、检查或治疗建议。具体健康问题请咨询专业医务人员；遇到紧急情况，请立即联系当地急救服务。
-    </p>
-
-  </div>
+</div>
 </template>
 
 <style scoped>
