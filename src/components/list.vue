@@ -2,7 +2,6 @@
 <script setup>
 import { ref, markRaw } from 'vue'
 import KnowledgeList from './KnowledgeList.vue'
-import KnowledgeSearch from './KnowledgeSearch.vue'
 
 import DiseaseDetail from './details/diseaseDetail.vue'
 import BreathDetail from './details/breathDetail.vue'
@@ -46,19 +45,7 @@ const currentDetail = ref(null)
 const selectedSector = ref(null)
 
 const isExpanded = ref(false)
-const searchText = ref('')
-const activeQuery = ref('')
-const mode = ref('category')
-
-function submitSearch() {
-  const query = searchText.value.trim()
-  if (!query || isExpanded.value) return
-  activeQuery.value = query
-  selectedSector.value = null
-  currentDetail.value = null
-  mode.value = 'search'
-  isExpanded.value = true
-}
+defineEmits(['navigate'])
 
 // ==============================
 // 3. 点击扇区
@@ -67,7 +54,6 @@ function submitSearch() {
 function selectSector(item, index) {
   if (isExpanded.value) return
 
-  mode.value = 'category'
   currentDetail.value = item.page
 
   // 保存被点击扇区的方向
@@ -164,13 +150,8 @@ function navigationPosition() {
         v-if="isExpanded"
         class="detail-layer"
       >
-        <KnowledgeSearch
-          v-if="mode === 'search'"
-          :key="'search-' + activeQuery"
-          :query="activeQuery"
-        />
         <KnowledgeList
-          v-else-if="currentDetail && selectedSector"
+          v-if="currentDetail && selectedSector"
           :key="selectedSector.id"
           :overview="currentDetail"
           :title="selectedSector.label"
@@ -207,7 +188,7 @@ function navigationPosition() {
             <path
               :d="sectorPath(index)"
               :class="{
-                selected: isExpanded && mode === 'category' && selectedSector?.id === item.id
+                selected: isExpanded && selectedSector?.id === item.id
               }"
             />
 
@@ -269,14 +250,7 @@ function navigationPosition() {
     </div>
 
     <Transition name="wheel-search">
-      <form v-if="!isExpanded" class="wheel-search" role="search" @submit.prevent="submitSearch">
-        <label for="global-knowledge-search">全局医学知识搜索</label>
-        <div class="wheel-search-row">
-          <input id="global-knowledge-search" v-model="searchText" type="search" autocomplete="off" placeholder="输入疾病名称或症状，例如 咳嗽" />
-          <button type="submit" :disabled="!searchText.trim()">搜索</button>
-        </div>
-        <p>搜索相关科普知识，不用于疾病诊断。</p>
-      </form>
+      <button v-if="!isExpanded" class="wheel-search" type="button" @click="$emit('navigate', 'search')">全局搜索</button>
     </Transition>
 
   </div>
@@ -426,19 +400,9 @@ function navigationPosition() {
   bottom: 18px;
   left: 50%;
   transform: translateX(-50%);
-  width: min(88%, 560px);
-  text-align: center;
-  color: #315d78;
+  border: 0; background: #315d78; color: white; border-radius: 10px; padding: 12px 24px; font: inherit; cursor: pointer;
 }
-.wheel-search label { display: block; font-size: 13px; font-weight: 600; margin-bottom: 8px; }
-.wheel-search-row { display: flex; gap: 8px; }
-.wheel-search input {
-  flex: 1; min-width: 0; border: 1px solid #cbdbe3; background: white;
-  border-radius: 10px; padding: 12px 14px; font: inherit; color: #26394a;
-}
-.wheel-search button { border: 0; background: #315d78; color: white; border-radius: 10px; padding: 12px 22px; font: inherit; cursor: pointer; }
-.wheel-search button:disabled { opacity: .45; cursor: not-allowed; }
-.wheel-search p { font-size: 12px; margin: 7px 0 0; color: #657783; }
+.wheel-search:hover { background: #244961; }
 .wheel-search-enter-active, .wheel-search-leave-active { transition: opacity .3s ease, transform .3s ease; }
 .wheel-search-enter-from, .wheel-search-leave-to { opacity: 0; transform: translate(-50%, 10px); }
 .wheel-search-leave-active { pointer-events: none; }

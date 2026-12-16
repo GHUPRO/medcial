@@ -5,12 +5,14 @@ import Sidebar from './components/sidebar.vue'
 import Home from './components/home.vue'
 import FirstAid from './components/first-aid.vue'
 import List from './components/list.vue'
+import KnowledgeSearch from './components/KnowledgeSearch.vue'
 
 const pages = {
   home: markRaw(Home),
   firstAid: markRaw(FirstAid),
   prevention: markRaw(FirstAid),
   list: markRaw(List),
+  search: markRaw(KnowledgeSearch),
 }
 
 const currentPageName = ref('home')

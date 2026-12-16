@@ -3,7 +3,9 @@ import { ref, watch, nextTick } from 'vue'
 import KnowledgeInfo from './KnowledgeInfo.vue'
 import { searchKnowledgeByKeyword } from '../api/knowledge.js'
 
-const props = defineProps({ query: { type: String, required: true } })
+defineEmits(['navigate'])
+const searchText = ref('')
+const query = ref('')
 const root = ref(null)
 const selectedId = ref(null)
 const results = ref([])
@@ -11,7 +13,14 @@ const loading = ref(false)
 const error = ref('')
 const retryCount = ref(0)
 
-watch([() => props.query, retryCount], async ([query], _, onCleanup) => {
+function submitSearch() {
+  const keyword = searchText.value.trim()
+  if (!keyword) return
+  if (keyword === query.value) retryCount.value++
+  else query.value = keyword
+}
+
+watch([query, retryCount], async ([keyword], _, onCleanup) => {
   let active = true
   onCleanup(() => { active = false })
   selectedId.value = null
@@ -19,19 +28,19 @@ watch([() => props.query, retryCount], async ([query], _, onCleanup) => {
   loading.value = true
   error.value = ''
   try {
-    const rows = await searchKnowledgeByKeyword(query)
+    const rows = await searchKnowledgeByKeyword(keyword)
     if (active) results.value = rows
   } catch {
     if (active) error.value = '暂时无法读取搜索结果，请重试。'
   } finally {
     if (active) loading.value = false
   }
-}, { immediate: true })
+})
 
 async function select(id) {
   selectedId.value = id
   await nextTick()
-  root.value?.closest('.detail-layer')?.scrollTo({ top: 0 })
+  root.value?.closest('.main-content')?.scrollTo({ top: 0 })
 }
 </script>
 
@@ -50,32 +59,40 @@ async function select(id) {
         <header>
           <span class="eyebrow">MEDICAL KNOWLEDGE SEARCH</span>
           <h1>全局搜索</h1>
-          <p>关键词：{{ query }} · 点击右上角红十字返回轮盘</p>
+          <button class="retry" type="button" @click="$emit('navigate', 'list')">返回疾病概览</button>
+          <form role="search" @submit.prevent="submitSearch">
+            <input v-model="searchText" type="search" aria-label="疾病名称或症状" placeholder="输入疾病名称或症状，例如咳嗽" />
+            <button type="submit" :disabled="!searchText.trim()">搜索</button>
+          </form>
+          <p class="hint">搜索相关科普知识，不用于疾病诊断。</p>
         </header>
-        <p v-if="loading" role="status">正在搜索……</p>
-        <div v-else-if="error" role="alert">
-          <p>{{ error }}</p>
-          <button type="button" class="retry" @click="retryCount++">重新搜索</button>
-        </div>
-        <p v-else-if="!results.length">未找到匹配的科普条目，可返回轮盘修改关键词。</p>
-        <template v-else>
-          <h2>相关科普条目 · {{ results.length }} 条</h2>
-          <div class="result-list">
-            <button v-for="item in results" :key="item.id" type="button" class="result-card" @click="select(item.id)">
-              <div class="copy">
-                <span class="type">{{ item.kind === 'disease' ? '疾病科普' : '健康知识' }}</span>
-                <h3>{{ item.name }}</h3>
-                <span class="english">{{ item.english }}</span>
-                <p>{{ item.summary }}</p>
-                <p class="metadata">{{ item.categories.join(' · ') }}</p>
-                <div v-if="item.matchedSymptoms.length" class="tags">
-                  <span v-for="symptom in item.matchedSymptoms" :key="symptom">{{ symptom }}</span>
-                </div>
-              </div>
-              <span class="arrow" aria-hidden="true">›</span>
-            </button>
+        <section v-if="query">
+          <p class="keyword">关键词：{{ query }}</p>
+          <p v-if="loading" role="status">正在搜索……</p>
+          <div v-else-if="error" role="alert">
+            <p>{{ error }}</p>
+            <button type="button" class="retry" @click="retryCount++">重新搜索</button>
           </div>
-        </template>
+          <p v-else-if="!results.length">未找到匹配的科普条目，请尝试其他关键词。</p>
+          <template v-else>
+            <h2>相关科普条目 · {{ results.length }} 条</h2>
+            <div class="result-list">
+              <button v-for="item in results" :key="item.id" type="button" class="result-card" @click="select(item.id)">
+                <div class="copy">
+                  <span class="type">{{ item.kind === 'disease' ? '疾病科普' : '健康知识' }}</span>
+                  <h3>{{ item.name }}</h3>
+                  <span class="english">{{ item.english }}</span>
+                  <p>{{ item.summary }}</p>
+                  <p class="metadata">{{ item.categories.join(' · ') }}</p>
+                  <div v-if="item.matchedSymptoms.length" class="tags">
+                    <span v-for="symptom in item.matchedSymptoms" :key="symptom">{{ symptom }}</span>
+                  </div>
+                </div>
+                <span class="arrow" aria-hidden="true">›</span>
+              </button>
+            </div>
+          </template>
+        </section>
       </div>
     </Transition>
   </div>
@@ -83,7 +100,13 @@ async function select(id) {
 
 <style scoped>
 .search-shell { max-width: 900px; margin: 0 auto; color: #26394a; }
-header { padding-right: 65px; margin-bottom: 28px; overflow-wrap: anywhere; }
+.search-shell { padding: clamp(16px, 4vw, 48px); }
+form { display: flex; gap: 8px; margin-top: 24px; }
+input { flex: 1; min-width: 0; padding: 12px; border: 1px solid #cbdbe3; border-radius: 10px; font: inherit; }
+form button { background: #315d78; color: white; border: 0; border-radius: 10px; padding: 12px 18px; font: inherit; cursor: pointer; }
+form button:disabled { opacity: .5; cursor: not-allowed; }
+.keyword { overflow-wrap: anywhere; }
+header { margin-bottom: 28px; overflow-wrap: anywhere; }
 .eyebrow, .type { color: #d94343; font-size: 12px; font-weight: 600; }
 .eyebrow { letter-spacing: 2px; }
 h1 { font-size: 30px; margin: 12px 0; }

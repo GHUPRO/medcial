@@ -18,6 +18,7 @@ const navItems = [
   //{ id: 'first-aid', title: '急救知识', icon: '🚑' },
   { id: 'home', title: '首页', icon: '⌂' },
   { id: 'list', title: '疾病概览', icon: '▤' },
+  { id: 'search', title: '全局搜索', icon: '🔍' }
   //{ id: 'prevention', title: '预防指南', icon: '♢' },
   //{ id: 'first-aid', title: '急救知识', icon: '♡' },
 ]
@@ -45,6 +46,8 @@ function selectPage(id) {
         v-for="item in navItems"
         :key="item.id"
         class="nav-item"
+        :aria-label="item.title"
+        :title="item.title"
         :class="{ active: activePage === item.id }"
         @click="selectPage(item.id)"
       >
