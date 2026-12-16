@@ -8,7 +8,8 @@
 <script src="https://cdn.jsdelivr.net/npm/oh-my-live2d@0.19.3/dist/index.min.js" crossorigin="anonymous" integrity="sha384-JGUgo/eYSjaaSrGtMvAHi4pICdijG43wRissb7j1qdfeUEz+zG8T2iv9E0ewx6Ez"></script>
 <script>
   const scale = Math.min(innerWidth / 1466, innerHeight / 1728)
-  if (window.OML2D && !matchMedia("(prefers-reduced-motion: reduce)").matches) OML2D.loadOml2d({
+  const bbf = window.OML2D && !matchMedia("(prefers-reduced-motion: reduce)").matches
+    && OML2D.loadOml2d({
     mobileDisplay: true,
     sayHello: false,
     menus: { disable: true },
@@ -18,7 +19,68 @@
       path: new URL('bbf.model3.json', location.href).href,
       scale, mobileScale: scale
     }]
-  }).onLoad(status => { document.getElementById("preview").hidden = status === "success" })
+  })
+
+  function follow(model) {
+    const core = model.coreModel
+    const frame = window.frameElement
+    const host = frame ? window.parent : window
+    // Let the same pointer stream cover the search page and the mascot.
+    if (frame) frame.style.pointerEvents = 'none'
+    let pointer = null
+    let x = 0, y = 0
+    let last = performance.now()
+    let blinkAt = last + 3000
+    function move(event) {
+      if (event.pointerType !== 'touch') pointer = [event.clientX, event.clientY]
+    }
+    function reset() { pointer = null }
+    function update() {
+      const now = performance.now()
+      const ease = 1 - Math.exp(-(now - last) / 115)
+      last = now
+      let tx = 0, ty = 0
+      if (pointer) {
+        const rect = (frame || document.documentElement).getBoundingClientRect()
+        // The eyes sit about a third of the way down the BBF canvas.
+        const dx = pointer[0] - rect.left - rect.width * 0.5
+        const dy = rect.top + rect.height * 0.33 - pointer[1]
+        const distance = Math.hypot(dx, dy, 95)
+        tx = dx / distance
+        ty = dy / distance
+      }
+      x += (tx - x) * ease
+      y += (ty - y) * ease
+      const phase = (now - blinkAt) / 180
+      const blink = phase > 0 && phase < 1 ? Math.sin(Math.PI * phase) : 0
+      if (phase >= 1) blinkAt = now + 2800 + Math.random() * 3200
+      const open = (1 - blink) * (1 + 0.22 * Math.min(0, y))
+      core.setParameterValueById('ParamAngleX', 28 * x)
+      core.setParameterValueById('ParamAngleY', 26 * y)
+      core.setParameterValueById('ParamEyeLOpen', open)
+      core.setParameterValueById('ParamEyeROpen', open)
+    }
+    host.addEventListener('pointermove', move)
+    host.addEventListener('blur', reset)
+    host.document.addEventListener('pointerleave', reset)
+    model.on('beforeModelUpdate', update)
+    return () => {
+      host.removeEventListener('pointermove', move)
+      host.removeEventListener('blur', reset)
+      host.document.removeEventListener('pointerleave', reset)
+      model.off('beforeModelUpdate', update)
+    }
+  }
+
+  let stop
+  if (bbf) bbf.onLoad(status => {
+    stop?.()
+    stop = null
+    document.getElementById('preview').hidden = status === 'success'
+    const model = bbf.models?.model?.internalModel
+    if (status === 'success' && model) stop = follow(model)
+  })
+  window.addEventListener('pagehide', () => stop?.())
 </script>
 </body>
 </html>
