@@ -1,7 +1,7 @@
 <script setup>
 import { ref, watch, nextTick } from 'vue'
 import KnowledgeInfo from './KnowledgeInfo.vue'
-import { searchKnowledgeByKeyword } from '../api/knowledge.js'
+import { searchKnowledge, searchKnowledgeByKeyword } from '../api/knowledge.js'
 
 const mascotUrl = import.meta.env.BASE_URL + "bbf/index.html"
 const searchText = ref('')
@@ -12,6 +12,26 @@ const results = ref([])
 const loading = ref(false)
 const error = ref('')
 const retryCount = ref(0)
+
+const pick = ref(null)
+const picking = ref(false)
+const hint = ref('点我，随机看一条科普')
+
+async function recommend() {
+  if (picking.value) return
+  picking.value = true
+  try {
+    const rows = await searchKnowledge()
+    const pool = rows.length > 1 ? rows.filter(row => row.id !== pick.value?.id) : rows
+    pick.value = pool[Math.floor(Math.random() * pool.length)]
+    if (!pick.value) hint.value = '暂无可推荐的条目'
+  } catch {
+    pick.value = null
+    hint.value = '加载失败，点我重试'
+  } finally {
+    picking.value = false
+  }
+}
 
 function submitSearch() {
   const keyword = searchText.value.trim()
@@ -52,7 +72,7 @@ async function select(id) {
         :key="selectedId"
         :knowledge-id="selectedId"
         category-title="全局搜索"
-        back-label="返回搜索结果"
+        :back-label="query ? '返回搜索结果' : '返回搜索页'"
         @back="select(null)"
       />
       <div v-else key="results">
@@ -62,7 +82,20 @@ async function select(id) {
               <span class="eyebrow">MEDICAL KNOWLEDGE SEARCH</span>
               <h1>全局搜索</h1>
             </div>
-            <iframe class="mascot" title="BBF 搜索吉祥物" :src="mascotUrl" tabindex="-1"></iframe>
+            <div class="companion">
+              <div class="bubble" aria-live="polite">
+                <button v-if="pick" type="button" @click="select(pick.id)">
+                  <small>随机科普 · 点击查看</small>
+                  {{ pick.name }} →
+                </button>
+                <span v-else>{{ hint }}</span>
+              </div>
+              <div class="mascot">
+                <iframe title="BBF 搜索吉祥物" :src="mascotUrl" tabindex="-1"></iframe>
+                <button type="button" aria-label="随机推荐科普条目" title="换一条推荐"
+                  :disabled="picking" @click="recommend"></button>
+              </div>
+            </div>
           </div>
           <form role="search" @submit.prevent="submitSearch">
             <input v-model="searchText" type="search" aria-label="疾病名称或症状" placeholder="输入疾病名称或症状，例如咳嗽" />
@@ -104,8 +137,22 @@ async function select(id) {
 
 <style scoped>
 .heading { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
-.mascot { border: 0; width: 136px; height: 160px; flex: none; }
-@media (max-width: 560px) { .mascot { width: 85px; height: 100px; } }
+.heading { container-type: inline-size; flex-wrap: wrap; }
+.companion { display: flex; align-items: center; justify-content: flex-end; margin-left: auto; gap: 8px; max-width: 100%; }
+.mascot { position: relative; width: 136px; height: 160px; flex: none; }
+.mascot iframe, .mascot button { position: absolute; inset: 0; border: 0; width: 100%; height: 100%; }
+.mascot iframe { pointer-events: none; }
+.companion button { background: transparent; color: inherit; font: inherit; border: none; cursor: pointer; padding: 0; border-radius: 12px; }
+.companion button:focus-visible { outline: 2px solid #315d78; }
+.bubble { position: relative; background: white; color: #315d78; max-width: 210px; border-radius: 16px; filter: drop-shadow(0 3px 6px #315d781a); font-size: 14px; line-height: 1.6; }
+.bubble::after { content: ''; position: absolute; left: 100%; top: 45%; border: 8px solid transparent; border-left-color: white; }
+.bubble button, .bubble span { display: block; padding: 12px 16px; text-align: left; }
+.bubble small { display: block; color: #657783; margin-bottom: 3px; }
+.bubble button:hover { color: #b93333; }
+@container (max-width: 630px) {
+  .mascot { width: 85px; height: 100px; }
+  .companion { width: 100%; justify-content: center; }
+}
 .search-shell { max-width: 900px; margin: 0 auto; color: #26394a; }
 .search-shell { padding: clamp(16px, 4vw, 48px); }
 form { display: flex; gap: 8px; margin-top: 24px; }
@@ -139,4 +186,3 @@ h3 { font-size: 19px; margin: 8px 0 4px; }
   .search-inner-enter-active, .search-inner-leave-active, .result-card { transition: none; }
 }
 </style>
-

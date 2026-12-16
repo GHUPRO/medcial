@@ -4,6 +4,7 @@ import { getKnowledgeDetail } from '../api/knowledge.js'
 import { getKnowledgeMedia, getKnowledgeResources } from '../data/knowledge-resources.js'
 
 const props = defineProps({
+  backLabel: { type: String, default: '返回分类列表' },
   knowledgeId: { type: String, required: true },
   categoryTitle: { type: String, default: '' }
 })
@@ -48,7 +49,7 @@ watch([() => props.knowledgeId, retryCount], async ([id], _, onCleanup) => {
 
 <template>
   <div class="knowledge-info">
-    <button class="back-button" type="button" @click="emit('back')">← 返回分类列表</button>
+    <button class="back-button" type="button" @click="emit('back')">← {{ backLabel }}</button>
     <p class="breadcrumb">{{ categoryTitle }} / 知识详情</p>
     <p v-if="loading" role="status">正在加载……</p>
     <div v-else-if="error" role="alert">

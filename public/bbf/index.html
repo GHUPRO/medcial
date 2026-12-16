@@ -30,6 +30,9 @@
     let pointer = null
     let x = 0, y = 0
     let last = performance.now()
+    // BBF binds hair to Param, with a range of -30 to 30.
+    let swayAt = last + 1200
+    let amplitude = 13
     let blinkAt = last + 3000
     function move(event) {
       if (event.pointerType !== 'touch') pointer = [event.clientX, event.clientY]
@@ -51,6 +54,15 @@
       }
       x += (tx - x) * ease
       y += (ty - y) * ease
+      const progress = (now - swayAt) / 1500
+      let sway = 0
+      if (progress >= 1) {
+        swayAt = now + 3000 + Math.random() * 3000
+        amplitude = -Math.sign(amplitude) * (12 + Math.random() * 6)
+      } else if (progress > 0) {
+        sway = amplitude * Math.sin(progress * Math.PI * 3) * Math.sin(progress * Math.PI) * (1 - progress)
+      }
+      core.setParameterValueById('Param', sway)
       const phase = (now - blinkAt) / 180
       const blink = phase > 0 && phase < 1 ? Math.sin(Math.PI * phase) : 0
       if (phase >= 1) blinkAt = now + 2800 + Math.random() * 3200
