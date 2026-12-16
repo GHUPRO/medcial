@@ -5,9 +5,16 @@ import db from '../data/knowledge-db.json'
 const featureMap = new Map(db.feature.map(row => [row.id, row]))
 const sourceMap = new Map(db.source.map(row => [row.id, row]))
 
+function getBriefSummary(description) {
+  const text = String(description ?? '').trim()
+  const sentence = text.match(/^.*?[。！？!?]/)?.[0]
+  if (sentence) return sentence
+  return text.length > 34 ? `${text.slice(0, 34)}…` : text
+}
+
 export async function getKnowledgeList(categoryId) {
   const ids = new Set(db.knowledge_category.filter(row => row.category_id === categoryId).map(row => row.knowledge_id))
-  return db.knowledge.filter(row => ids.has(row.id)).map(({ id, name, english, kind, description }) => ({ id, name, english, kind, description }))
+  return db.knowledge.filter(row => ids.has(row.id)).map(({ id, name, english, kind, description }) => ({ id, name, english, kind, summary: getBriefSummary(description), description }))
 }
 
 export async function getKnowledgeDetail(id) {
@@ -31,7 +38,7 @@ export async function searchKnowledge({ categoryId = '', featureIds = [] } = {})
   return db.knowledge.filter(row =>
     (!categories || categories.has(row.id)) &&
     featureIds.every(fid => db.knowledge_feature.some(link => link.knowledge_id === row.id && link.feature_id === fid))
-  ).map(({ id, name, english, kind, description }) => ({ id, name, english, kind, description }))
+  ).map(({ id, name, english, kind, description }) => ({ id, name, english, kind, summary: getBriefSummary(description), description }))
 }
 
 // Global keyword lookup across knowledge names and linked symptom labels.
@@ -48,6 +55,6 @@ export async function searchKnowledgeByKeyword(keyword) {
     if (!nameMatch && !symptoms.length) return []
     const categories = db.knowledge_category.filter(link => link.knowledge_id === row.id)
       .map(link => db.category.find(category => category.id === link.category_id)?.name).filter(Boolean)
-    return [{ id: row.id, name: row.name, english: row.english, kind: row.kind, description: row.description, matchedSymptoms: symptoms, categories, nameMatch }]
+    return [{ id: row.id, name: row.name, english: row.english, kind: row.kind, summary: getBriefSummary(row.description), description: row.description, matchedSymptoms: symptoms, categories, nameMatch }]
   }).sort((a, b) => Number(b.nameMatch) - Number(a.nameMatch))
 }

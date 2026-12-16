@@ -98,7 +98,7 @@ async function selectKnowledge(id) {
                 <span class="card-type">{{ item.kind === 'disease' ? '疾病科普' : '健康知识' }}</span>
                 <h3>{{ item.name }}</h3>
                 <span class="english-name">{{ item.english }}</span>
-                <p>{{ item.description }}</p>
+                <p>{{ item.summary }}</p>
               </div>
               <span class="arrow" aria-hidden="true">›</span>
             </button>
