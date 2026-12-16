@@ -66,7 +66,7 @@ async function select(id) {
                 <span class="type">{{ item.kind === 'disease' ? '疾病科普' : '健康知识' }}</span>
                 <h3>{{ item.name }}</h3>
                 <span class="english">{{ item.english }}</span>
-                <p>{{ item.description }}</p>
+                <p>{{ item.summary }}</p>
                 <p class="metadata">{{ item.categories.join(' · ') }}</p>
                 <div v-if="item.matchedSymptoms.length" class="tags">
                   <span v-for="symptom in item.matchedSymptoms" :key="symptom">{{ symptom }}</span>
