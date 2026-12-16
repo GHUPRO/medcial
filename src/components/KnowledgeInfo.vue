@@ -87,7 +87,7 @@ watch([() => props.knowledgeId, retryCount], async ([id], _, onCleanup) => {
               <span class="resource-type">{{ resource.type === 'image' ? '图文示意' : resource.type === 'video' ? '视频科普' : '延伸阅读' }}</span>
               <h3>{{ resource.title }}</h3>
               <p>{{ resource.description }}</p>
-              <p v-if="resource.type === 'video'" class="resource-link-note">相关视频链接统一收录在上方“参考资料”中。</p>
+              <p v-if="resource.type === 'video'" class="resource-link-note">相关视频链接统一收录在下方“参考资料”中。</p>
             </div>
           </article>
         </div>
