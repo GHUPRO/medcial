@@ -3,7 +3,7 @@ import { ref, watch, nextTick } from 'vue'
 import KnowledgeInfo from './KnowledgeInfo.vue'
 import { searchKnowledgeByKeyword } from '../api/knowledge.js'
 
-defineEmits(['navigate'])
+const mascotUrl = import.meta.env.BASE_URL + "bbf/index.html"
 const searchText = ref('')
 const query = ref('')
 const root = ref(null)
@@ -57,9 +57,13 @@ async function select(id) {
       />
       <div v-else key="results">
         <header>
-          <span class="eyebrow">MEDICAL KNOWLEDGE SEARCH</span>
-          <h1>全局搜索</h1>
-          <button class="retry" type="button" @click="$emit('navigate', 'list')">返回疾病概览</button>
+          <div class="heading">
+            <div>
+              <span class="eyebrow">MEDICAL KNOWLEDGE SEARCH</span>
+              <h1>全局搜索</h1>
+            </div>
+            <iframe class="mascot" title="BBF 搜索吉祥物" :src="mascotUrl" tabindex="-1"></iframe>
+          </div>
           <form role="search" @submit.prevent="submitSearch">
             <input v-model="searchText" type="search" aria-label="疾病名称或症状" placeholder="输入疾病名称或症状，例如咳嗽" />
             <button type="submit" :disabled="!searchText.trim()">搜索</button>
@@ -99,6 +103,9 @@ async function select(id) {
 </template>
 
 <style scoped>
+.heading { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+.mascot { border: 0; width: 136px; height: 160px; flex: none; }
+@media (max-width: 560px) { .mascot { width: 85px; height: 100px; } }
 .search-shell { max-width: 900px; margin: 0 auto; color: #26394a; }
 .search-shell { padding: clamp(16px, 4vw, 48px); }
 form { display: flex; gap: 8px; margin-top: 24px; }
@@ -132,3 +139,4 @@ h3 { font-size: 19px; margin: 8px 0 4px; }
   .search-inner-enter-active, .search-inner-leave-active, .result-card { transition: none; }
 }
 </style>
+
