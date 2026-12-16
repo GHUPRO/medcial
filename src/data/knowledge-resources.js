@@ -124,7 +124,7 @@ const itemResources = {
     { type: 'image', title: '帕金森病常见表现图解', description: '概览动作迟缓、震颤、肌强直及专科管理要点。', publisher: '项目中文科普图解', image: '/media/diseases/parkinsons.svg', url: 'https://www.cma.org.cn/art/2023/2/15/art_4584_49617.html' }
   ],
   measles: [
-    { type: 'image', title: '麻疹识别与预防图解', description: '概览发热、出疹、传播和疫苗预防重点。', publisher: '项目中文科普图解', image: '/media/diseases/measles.svg', url: 'https://www.chinacdc.cn/jkkp/ymyf/202408/t20240824_295550.html' }
+    { type: 'image', title: '麻疹识别与预防图解', description: '概览发热、出疹、传播和疫苗预防重点。', publisher: '项目中文科普图解', image: '/media/diseases/measles.svg', url: 'https://www.chinacdc.cn/jkkp/mygh/ymyf/202408/t20240824_295550.html' }
   ],
   chickenpox: [
     { type: 'image', title: '水痘识别与防护图解', description: '概览瘙痒性皮疹、传播特点和隔离防护意识。', publisher: '项目中文科普图解', image: '/media/diseases/chickenpox.svg', url: 'https://kepu.wjw.gz.gov.cn/home/jktt/content/mpost_4139.html' }
@@ -144,7 +144,11 @@ function dedupe(resources) {
   })
 }
 
-export function getKnowledgeMedia(knowledgeId) {\n  return (itemResources[knowledgeId] || []).filter(item => item.type === 'image' || item.type === 'video').slice(0, 2)\n}\n\nexport function getKnowledgeResources(knowledgeId, categoryIds = []) {
+export function getKnowledgeMedia(knowledgeId) {
+  return (itemResources[knowledgeId] || []).filter(item => item.type === 'image' || item.type === 'video').slice(0, 2)
+}
+
+export function getKnowledgeResources(knowledgeId, categoryIds = []) {
   const selected = [
     ...(itemResources[knowledgeId] || []),
     ...categoryIds.flatMap(id => categoryResources[id] || [])
