@@ -1,7 +1,7 @@
 <script setup>
 import { computed, ref, watch } from 'vue'
 import { getKnowledgeDetail } from '../api/knowledge.js'
-import { getKnowledgeResources } from '../data/knowledge-resources.js'
+import { getKnowledgeMedia, getKnowledgeResources } from '../data/knowledge-resources.js'
 
 const props = defineProps({
   knowledgeId: { type: String, required: true },
@@ -24,6 +24,9 @@ function itemsFor(type) {
 }
 const referenceResources = computed(() =>
   detail.value ? getKnowledgeResources(detail.value.id, detail.value.categoryIds || []) : []
+)
+const detailMediaResources = computed(() =>
+  detail.value ? getKnowledgeMedia(detail.value.id) : []
 )
 
 watch([() => props.knowledgeId, retryCount], async ([id], _, onCleanup) => {
@@ -74,17 +77,17 @@ watch([() => props.knowledgeId, retryCount], async ([id], _, onCleanup) => {
        
       </section>
 
-      <section v-if="detail.resources && detail.resources.length" class="resource-section">
+      <section v-if="detailMediaResources.length" class="resource-section">
         <h2>图文与视频科普</h2>
         <p class="resource-intro">以下资源用于延伸学习，优先选取国内卫生健康部门、疾控机构、医疗机构和专业组织公开发布的内容。</p>
         <div class="resource-list">
-          <article v-for="(resource, index) in detail.resources" :key="resource.url + index" class="resource-item">
+          <article v-for="(resource, index) in detailMediaResources" :key="resource.url + index" class="resource-item">
             <img v-if="resource.image" :src="resource.image" :alt="resource.title" class="resource-image" loading="lazy" />
             <div class="resource-copy">
               <span class="resource-type">{{ resource.type === 'image' ? '图文示意' : resource.type === 'video' ? '视频科普' : '延伸阅读' }}</span>
               <h3>{{ resource.title }}</h3>
               <p>{{ resource.description }}</p>
-              <p v-if="resource.type === 'video'" class="resource-link-note">相关视频链接统一收录在上方“参考资料”中。</p>
+              <p v-if="resource.type === 'video'" class="resource-link-note">相关视频链接统一收录在下方“参考资料”中。</p>
             </div>
           </article>
         </div>
