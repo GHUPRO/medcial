@@ -66,71 +66,71 @@ const categoryResources = {
 
 const itemResources = {
   influenza: [
-    { type: 'image', title: '流行性感冒识别图解', description: '用简图了解流感常见表现、传播特点和日常防护。', publisher: '项目中文科普图解', image: '/media/diseases/influenza.svg', url: 'https://kepu.wjw.gz.gov.cn/home/jktt/content/post_4240.html' },
+    { type: 'image', title: '流行性感冒识别图解', description: '用简图了解流感常见表现、传播特点和日常防护。', publisher: '广州市健康科普信息平台', referenceTitle: '流感还是感冒？全面解析与科学防治指南', image: '/media/diseases/influenza.svg', url: 'https://kepu.wjw.gz.gov.cn/home/jktt/content/post_4240.html' },
     { type: 'video', title: '这么热的天气，流感病是怎么存活的', description: '广州市健康科普信息平台视频，介绍流感病毒与季节环境的关系。', publisher: '广州市健康科普信息平台', image: '/media/diseases/influenza.svg', url: 'https://kepu.wjw.gz.gov.cn/home/jxsp/content/post_6238.html' }
   ],
   asthma: [
-    { type: 'image', title: '支气管哮喘识别图解', description: '归纳喘息、胸闷、常见诱因和规范管理重点。', publisher: '项目中文科普图解', image: '/media/diseases/asthma.svg', url: 'https://www.cma.org.cn/art/2024/2/29/art_4584_55562.html' },
+    { type: 'image', title: '支气管哮喘识别图解', description: '归纳喘息、胸闷、常见诱因和规范管理重点。', publisher: '中华医学会', referenceTitle: '哮喘如何防控？让我们一起学起来！', image: '/media/diseases/asthma.svg', url: 'https://www.cma.org.cn/art/2024/2/29/art_4584_55562.html' },
     { type: 'video', title: '有“哮”管理，顺畅呼吸', description: '广东省第二人民医院专家讲解哮喘管理与日常防护。', publisher: '广州市健康科普信息平台', image: '/media/diseases/asthma.svg', url: 'https://kepu.wjw.gz.gov.cn/home/jxsp/content/post_5956.html' }
   ],
   pneumonia: [
-    { type: 'image', title: '肺炎与呼吸道感染图解', description: '帮助读者认识发热、咳嗽、气促等表现及需要关注的信号。', publisher: '项目中文科普图解', image: '/media/diseases/pneumonia.svg', url: 'https://www2.xinhuanet.com/health/20261207/0e6972fcbdba45368837b2b24a9487c6/c.html' }
+    { type: 'image', title: '肺炎与呼吸道感染图解', description: '帮助读者认识发热、咳嗽、气促等表现及需要关注的信号。', publisher: '新华网·中国疾病预防控制中心', referenceTitle: '近期，引起急性呼吸道感染的病毒容易趁虚而入，预防办法', image: '/media/diseases/pneumonia.svg', url: 'https://www2.xinhuanet.com/health/20261207/0e6972fcbdba45368837b2b24a9487c6/c.html' }
   ],
   hypertension: [
-    { type: 'image', title: '高血压日常管理图解', description: '突出规范测量、持续记录、饮食和复诊管理。', publisher: '项目中文科普图解', image: '/media/diseases/hypertension.svg', url: 'https://www.chinacdc.cn/jkkp/mxfcrb/xxg/202612/t20261203_1843356.html' },
+    { type: 'image', title: '高血压日常管理图解', description: '突出规范测量、持续记录、饮食和复诊管理。', publisher: '中国疾病预防控制中心', referenceTitle: '高血压患者饮食指南', image: '/media/diseases/hypertension.svg', url: 'https://www.chinacdc.cn/jkkp/mxfcrb/xxg/202612/t20261203_1843356.html' },
     { type: 'video', title: '健康之路：解码高血压', description: '央视《健康之路》中文视频，介绍高血压及生活方式风险。', publisher: '央视网', image: '/media/diseases/hypertension.svg', url: 'https://tv.cctv.com/2026/06/16/VIDEy697fX5LHMgu2jGl6jnT260616.shtml' }
   ],
   'diabetes-2': [
-    { type: 'image', title: '2型糖尿病管理图解', description: '用简明图示了解血糖监测、生活管理和并发症关注点。', publisher: '项目中文科普图解', image: '/media/diseases/diabetes-2.svg', url: 'https://kepu.wjw.gz.gov.cn/home/jktt/content/post_4775.html' },
+    { type: 'image', title: '2型糖尿病管理图解', description: '用简明图示了解血糖监测、生活管理和并发症关注点。', publisher: '广州市健康科普信息平台', referenceTitle: '控糖不迷路！糖尿病患者必备生活指南', image: '/media/diseases/diabetes-2.svg', url: 'https://kepu.wjw.gz.gov.cn/home/jktt/content/post_4775.html' },
     { type: 'video', title: '食物红黑榜：糖尿病朋友应该怎么吃？', description: '广州市健康科普信息平台视频，介绍糖尿病饮食选择。', publisher: '广州市健康科普信息平台', image: '/media/diseases/diabetes-2.svg', url: 'https://kepu.wjw.gz.gov.cn/home/jxsp/content/post_5484.html' }
   ],
   gastroenteritis: [
-    { type: 'image', title: '急性胃肠炎识别图解', description: '概览腹泻、呕吐、腹痛、补液和就医警示。', publisher: '项目中文科普图解', image: '/media/diseases/gastroenteritis.svg', url: 'https://www.chinacdc.cn/jkkp/crb/bcr/202607/t20260731_1838524.html' },
+    { type: 'image', title: '急性胃肠炎识别图解', description: '概览腹泻、呕吐、腹痛、补液和就医警示。', publisher: '中国疾病预防控制中心', referenceTitle: '为什么诺如病毒肠炎也称作“冬季呕吐疾病”', image: '/media/diseases/gastroenteritis.svg', url: 'https://www.chinacdc.cn/jkkp/crb/bcr/202607/t20260731_1838524.html' },
     { type: 'video', title: '诺如病毒来袭，如何正确防治', description: '广州市健康科普信息平台视频，讲解常见胃肠道感染防护。', publisher: '广州市健康科普信息平台', image: '/media/diseases/gastroenteritis.svg', url: 'https://kepu.wjw.gz.gov.cn/home/jxsp/content/post_5380.html' }
   ],
   migraine: [
-    { type: 'image', title: '偏头痛识别与管理图解', description: '概括反复头痛、伴随表现、诱因记录和就医评估。', publisher: '项目中文科普图解', image: '/media/diseases/migraine.svg', url: 'https://wjw.beijing.gov.cn/bmfw_20143/jkzs/jbzs/202505/t20250529_4101222.html' }
+    { type: 'image', title: '偏头痛识别与管理图解', description: '概括反复头痛、伴随表现、诱因记录和就医评估。', publisher: '北京市卫生健康委员会', referenceTitle: '偏头痛：认知、应对与管理', image: '/media/diseases/migraine.svg', url: 'https://wjw.beijing.gov.cn/bmfw_20143/jkzs/jbzs/202505/t20250529_4101222.html' }
   ],
   stroke: [
-    { type: 'image', title: '脑卒中快速识别图解', description: '突出面部、手臂和语言的突然变化，以及及时拨打120。', publisher: '项目中文科普图解', image: '/media/diseases/stroke.svg', url: 'https://kepu.wjw.gz.gov.cn/home/jktt/content/post_6284.html' },
+    { type: 'image', title: '脑卒中快速识别图解', description: '突出面部、手臂和语言的突然变化，以及及时拨打120。', publisher: '广州市健康科普信息平台', referenceTitle: '手脚发麻、嘴歪说不出话？中风高发！有关知识要了解', image: '/media/diseases/stroke.svg', url: 'https://kepu.wjw.gz.gov.cn/home/jktt/content/post_6284.html' },
     { type: 'video', title: '脑出血别慌，预警信号正确急救关键时用得上', description: '广州市健康科普信息平台视频，帮助认识脑血管急症警示信号。', publisher: '广州市健康科普信息平台', image: '/media/diseases/stroke.svg', url: 'https://kepu.wjw.gz.gov.cn/home/jxsp/content/post_6403.html' }
   ],
   'common-cold': [
-    { type: 'image', title: '普通感冒识别图解', description: '用简图概括鼻塞、流涕、咽痛等常见表现及日常护理。', publisher: '项目中文科普图解', image: '/media/diseases/common-cold.svg', url: 'https://www2.xinhuanet.com/health/20261207/0e6972fcbdba45368837b2b24a9487c6/c.html' }
+    { type: 'image', title: '普通感冒识别图解', description: '用简图概括鼻塞、流涕、咽痛等常见表现及日常护理。', publisher: '新华网·中国疾病预防控制中心', referenceTitle: '近期，引起急性呼吸道感染的病毒容易趁虚而入，预防办法', image: '/media/diseases/common-cold.svg', url: 'https://www2.xinhuanet.com/health/20261207/0e6972fcbdba45368837b2b24a9487c6/c.html' }
   ],
   norovirus: [
-    { type: 'image', title: '诺如病毒感染图解', description: '突出呕吐腹泻、常见传播场景、手卫生和补液提醒。', publisher: '项目中文科普图解', image: '/media/diseases/norovirus.svg', url: 'https://www.chinacdc.cn/jkkp/crb/bcr/202607/t20260731_1838524.html' },
+    { type: 'image', title: '诺如病毒感染图解', description: '突出呕吐腹泻、常见传播场景、手卫生和补液提醒。', publisher: '中国疾病预防控制中心', referenceTitle: '为什么诺如病毒肠炎也称作“冬季呕吐疾病”', image: '/media/diseases/norovirus.svg', url: 'https://www.chinacdc.cn/jkkp/crb/bcr/202607/t20260731_1838524.html' },
     { type: 'video', title: '诺如病毒来袭，如何正确防治', description: '广州市健康科普信息平台视频，介绍诺如病毒的传播与预防。', publisher: '广州市健康科普信息平台', image: '/media/diseases/norovirus.svg', url: 'https://kepu.wjw.gz.gov.cn/home/jxsp/content/post_5380.html' }
   ],
   constipation: [
-    { type: 'image', title: '便秘常见原因与管理图解', description: '概览排便困难、饮食纤维、饮水和活动等日常管理方向。', publisher: '项目中文科普图解', image: '/media/diseases/constipation.svg', url: 'https://www.medsci.cn/guideline/show_article.do?id=a84b71c005529881' }
+    { type: 'image', title: '便秘常见原因与管理图解', description: '概览排便困难、饮食纤维、饮水和活动等日常管理方向。', publisher: '中国医师协会肛肠分会', referenceTitle: '中国慢性便秘防治科普指南（2026，医务人员版）', image: '/media/diseases/constipation.svg', url: 'https://www.medsci.cn/guideline/show_article.do?id=a84b71c005529881' }
   ],
   gerd: [
-    { type: 'image', title: '胃食管反流病图解', description: '用简图认识反酸、烧心、常见诱因和生活管理。', publisher: '项目中文科普图解', image: '/media/diseases/gerd.svg', url: 'https://www.cacm.org.cn/spskl/item/?item_id=10012' }
+    { type: 'image', title: '胃食管反流病图解', description: '用简图认识反酸、烧心、常见诱因和生活管理。', publisher: '中华中医药学会', referenceTitle: '胃食管反流病', image: '/media/diseases/gerd.svg', url: 'https://www.cacm.org.cn/spskl/item/?item_id=10012' }
   ],
   'coronary-disease': [
-    { type: 'image', title: '冠心病风险与预防图解', description: '概览胸部不适、危险因素和长期管理方向。', publisher: '项目中文科普图解', image: '/media/diseases/coronary-disease.svg', url: 'https://kepu.wjw.gz.gov.cn/zs/content/post_1053.html' }
+    { type: 'image', title: '冠心病风险与预防图解', description: '概览胸部不适、危险因素和长期管理方向。', publisher: '广州市健康科普信息平台', referenceTitle: '冠心病的预防宝典', image: '/media/diseases/coronary-disease.svg', url: 'https://kepu.wjw.gz.gov.cn/zs/content/post_1053.html' }
   ],
   'heart-failure': [
-    { type: 'image', title: '心力衰竭识别与管理图解', description: '概览气促、水肿、体重观察和长期随访重点。', publisher: '项目中文科普图解', image: '/media/diseases/heart-failure.svg', url: 'https://www.cma.org.cn/art/2025/2/24/art_4584_59826.html' }
+    { type: 'image', title: '心力衰竭识别与管理图解', description: '概览气促、水肿、体重观察和长期随访重点。', publisher: '中华医学会', referenceTitle: '慢性心衰的自我管理', image: '/media/diseases/heart-failure.svg', url: 'https://www.cma.org.cn/art/2025/2/24/art_4584_59826.html' }
   ],
   'heart-attack': [
-    { type: 'image', title: '心肌梗死警示信号图解', description: '突出持续胸部不适、气短、冷汗和尽快求助。', publisher: '项目中文科普图解', image: '/media/diseases/heart-attack.svg', url: 'https://kepu.wjw.gz.gov.cn/home/jktt/content/mpost_6285.html' }
+    { type: 'image', title: '心肌梗死警示信号图解', description: '突出持续胸部不适、气短、冷汗和尽快求助。', publisher: '广州市健康科普信息平台', referenceTitle: '心脏健康必看：心梗不是“突然降临”，守住防线才是预防之道！', image: '/media/diseases/heart-attack.svg', url: 'https://kepu.wjw.gz.gov.cn/home/jktt/content/mpost_6285.html' }
   ],
   epilepsy: [
-    { type: 'image', title: '癫痫认识与发作求助图解', description: '概览发作表现、规范随访和需要及时求助的情形。', publisher: '项目中文科普图解', image: '/media/diseases/epilepsy.svg', url: 'https://kepu.wjw.gz.gov.cn/zs/content/post_2481.html' }
+    { type: 'image', title: '癫痫认识与发作求助图解', description: '概览发作表现、规范随访和需要及时求助的情形。', publisher: '广州市健康科普信息平台', referenceTitle: '国际癫痫关爱日，四肢抽搐、口吐白沫，癫痫发作还在掐人中？正确做法', image: '/media/diseases/epilepsy.svg', url: 'https://kepu.wjw.gz.gov.cn/zs/content/post_2481.html' }
   ],
   parkinsons: [
-    { type: 'image', title: '帕金森病常见表现图解', description: '概览动作迟缓、震颤、肌强直及专科管理要点。', publisher: '项目中文科普图解', image: '/media/diseases/parkinsons.svg', url: 'https://www.cma.org.cn/art/2023/2/15/art_4584_49617.html' }
+    { type: 'image', title: '帕金森病常见表现图解', description: '概览动作迟缓、震颤、肌强直及专科管理要点。', publisher: '中华医学会', referenceTitle: '你所知道或不知道的帕金森病', image: '/media/diseases/parkinsons.svg', url: 'https://www.cma.org.cn/art/2023/2/15/art_4584_49617.html' }
   ],
   measles: [
-    { type: 'image', title: '麻疹识别与预防图解', description: '概览发热、出疹、传播和疫苗预防重点。', publisher: '项目中文科普图解', image: '/media/diseases/measles.svg', url: 'https://www.chinacdc.cn/jkkp/mygh/ymyf/202408/t20240824_295550.html' }
+    { type: 'image', title: '麻疹识别与预防图解', description: '概览发热、出疹、传播和疫苗预防重点。', publisher: '中国疾病预防控制中心', referenceTitle: '关于麻疹，这些知识您要掌握', image: '/media/diseases/measles.svg', url: 'https://www.chinacdc.cn/jkkp/mygh/ymyf/202408/t20240824_295550.html' }
   ],
   chickenpox: [
-    { type: 'image', title: '水痘识别与防护图解', description: '概览瘙痒性皮疹、传播特点和隔离防护意识。', publisher: '项目中文科普图解', image: '/media/diseases/chickenpox.svg', url: 'https://kepu.wjw.gz.gov.cn/home/jktt/content/mpost_4139.html' }
+    { type: 'image', title: '水痘识别与防护图解', description: '概览瘙痒性皮疹、传播特点和隔离防护意识。', publisher: '广州市健康科普信息平台', referenceTitle: '一文读懂水痘：从传播机制到科学应对，为孩子健康筑起防线', image: '/media/diseases/chickenpox.svg', url: 'https://kepu.wjw.gz.gov.cn/home/jktt/content/mpost_4139.html' }
   ],
   anaphylaxis: [
-    { type: 'image', title: '严重过敏反应警示图解', description: '概览皮肤、呼吸和循环系统可能出现的急性警示表现。', publisher: '项目中文科普图解', image: '/media/diseases/anaphylaxis.svg', url: 'https://kpzg.people.com.cn/n1/2026/1015/c404214-40815267.html' }
+    { type: 'image', title: '严重过敏反应警示图解', description: '概览皮肤、呼吸和循环系统可能出现的急性警示表现。', publisher: '人民网·科普中国', referenceTitle: '过敏反应：一场免疫与神经系统之间的对话', image: '/media/diseases/anaphylaxis.svg', url: 'https://kpzg.people.com.cn/n1/2026/1015/c404214-40815267.html' }
   ]
 }
 
