@@ -91,7 +91,6 @@ watch([() => props.knowledgeId, retryCount], async ([id], _, onCleanup) => {
             </div>
           </article>
         </div>
-        <p class="placeholder">外部资源由发布机构维护，页面内容和播放方式以原网站为准；本项目示意图可离线查看。</p>
       </section>
       <section>
         <h2>参考资料</h2>

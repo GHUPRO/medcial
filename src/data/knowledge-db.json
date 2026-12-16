@@ -273,7 +273,7 @@
       "name": "流行性感冒",
       "english": "Influenza",
       "kind": "disease",
-      "description": "流感病毒引起的传染性呼吸道疾病，可轻可重。 流感常较突然出现发热、肌肉酸痛和明显乏力，具体表现因年龄和健康状况而异。",
+      "description": "流感病毒引起的传染性呼吸道疾病，可轻可重。 流感常较突然出现发热、肌肉酸痛和明显乏力，具体表现因年龄和健康状况而异。 流感与普通感冒不同，通常起病较急，全身症状可能更明显；不同年龄和基础健康状况的人，表现及恢复过程会有差异。了解传播特点、接种建议和重症警示，有助于做好个人防护并及时求助。",
       "source_id": "s01"
     },
     {
@@ -281,7 +281,7 @@
       "name": "支气管哮喘",
       "english": "Asthma",
       "kind": "disease",
-      "description": "慢性气道疾病，症状及诱发因素因人而异。 哮喘症状可呈发作性或反复出现，常见喘息、气促、胸闷和咳嗽，夜间或清晨可能加重。",
+      "description": "慢性气道疾病，症状及诱发因素因人而异。 哮喘症状可呈发作性或反复出现，常见喘息、气促、胸闷和咳嗽，夜间或清晨可能加重。 哮喘与气道慢性炎症及气道高反应性有关，症状可能反复出现，也可能在一段时间内得到控制。每个人的诱发因素并不相同，记录发作规律、识别个人诱因并遵循既定管理计划，是长期管理的重要部分。",
       "source_id": "s03"
     },
     {
@@ -289,7 +289,7 @@
       "name": "肺炎",
       "english": "Pneumonia",
       "kind": "disease",
-      "description": "肺部炎症，常由细菌或病毒感染引起。 肺炎可能出现发热、咳嗽、咳痰、胸痛或气促，老年人有时表现为精神状态或食欲变化。",
+      "description": "肺部炎症，常由细菌或病毒感染引起。 肺炎可能出现发热、咳嗽、咳痰、胸痛或气促，老年人有时表现为精神状态或食欲变化。 肺炎的病因、受累范围和严重程度存在差异，不能仅凭咳嗽或发热判断类型。医生通常会结合症状、查体及必要检查进行评估；高龄者或有基础疾病的人，有时症状并不典型。",
       "source_id": "s04"
     },
     {
@@ -297,7 +297,7 @@
       "name": "高血压",
       "english": "Hypertension",
       "kind": "disease",
-      "description": "血压持续升高的疾病，多数患者没有明显症状。 高血压通常需要通过规范测量和重复评估确认，单次读数不能代替诊断。",
+      "description": "血压持续升高的疾病，多数患者没有明显症状。 高血压通常需要通过规范测量和重复评估确认，单次读数不能代替诊断。 血压会受到测量姿势、活动、情绪和时间等因素影响，因此应采用规范方法进行重复测量，并由专业人员综合判断。长期管理不仅关注一次读数，还包括持续记录、生活方式调整和按医嘱治疗。",
       "source_id": "s05"
     },
     {
@@ -305,7 +305,7 @@
       "name": "2型糖尿病",
       "english": "Type 2 Diabetes",
       "kind": "disease",
-      "description": "机体不能有效利用胰岛素，导致血糖升高；早期表现可能不明显。 2型糖尿病与胰岛素抵抗及胰岛功能变化有关，早期可能没有明显症状，需要结合检查判断。",
+      "description": "机体不能有效利用胰岛素，导致血糖升高；早期表现可能不明显。 2型糖尿病与胰岛素抵抗及胰岛功能变化有关，早期可能没有明显症状，需要结合检查判断。 血糖管理需要结合饮食、身体活动、监测、药物和定期复查，目标应由医务人员根据个体情况制定。长期随访还会关注眼底、肾脏、神经和心血管等方面，以便及早发现并处理相关问题。",
       "source_id": "s06"
     },
     {
@@ -313,7 +313,7 @@
       "name": "急性胃肠炎",
       "english": "Acute Gastroenteritis",
       "kind": "disease",
-      "description": "胃肠道急性炎症，感染可引起腹泻或呕吐。 急性胃肠炎常表现为腹泻、恶心、呕吐和腹痛，病因可能包括病毒、细菌或食源性因素。",
+      "description": "胃肠道急性炎症，感染可引起腹泻或呕吐。 急性胃肠炎常表现为腹泻、恶心、呕吐和腹痛，病因可能包括病毒、细菌或食源性因素。 急性胃肠炎可能由不同病原体或食源性因素引起，症状持续时间和严重程度因人而异。腹泻、呕吐时需要特别留意水分流失，儿童、老年人及慢性病患者更应关注脱水迹象。",
       "source_id": "s07"
     },
     {
@@ -321,7 +321,7 @@
       "name": "偏头痛",
       "english": "Migraine",
       "kind": "disease",
-      "description": "可反复发作的头痛疾病，可能伴恶心及对光声敏感。 偏头痛可表现为反复发作的头痛，部分患者伴恶心、畏光或畏声，发作模式存在个体差异。",
+      "description": "可反复发作的头痛疾病，可能伴恶心及对光声敏感。 偏头痛可表现为反复发作的头痛，部分患者伴恶心、畏光或畏声，发作模式存在个体差异。 偏头痛并非普通头痛的简单加重，常具有反复发作和个体差异明显的特点。记录头痛频率、持续时间、伴随症状及可能诱因，有助于就诊时向医生描述情况并制定合适的管理计划。",
       "source_id": "s08"
     },
     {
@@ -329,7 +329,7 @@
       "name": "脑卒中",
       "english": "Stroke",
       "kind": "disease",
-      "description": "脑部血流受阻或脑血管破裂所致的急症。 脑卒中包括缺血性卒中和出血性卒中，均可能突然影响语言、运动、视力或意识。",
+      "description": "脑部血流受阻或脑血管破裂所致的急症。 脑卒中包括缺血性卒中和出血性卒中，均可能突然影响语言、运动、视力或意识。 脑卒中分为缺血性和出血性等类型，发病时可能突然影响运动、语言、视力、平衡或意识。公众最重要的是识别突发神经功能变化并立即启动急救，不应等待症状自行缓解。",
       "source_id": "s09"
     },
     {
@@ -337,7 +337,7 @@
       "name": "手部卫生",
       "english": "Hand Hygiene",
       "kind": "topic",
-      "description": "清洁双手能帮助减少病原体传播。",
+      "description": "清洁双手能帮助减少病原体传播。 手部卫生是降低病原体经手传播风险的基础措施，尤其应在进食前、如厕后、处理食物前后及接触污染物后做好清洁。洗手时应覆盖手掌、手背、指缝、指尖和拇指等部位；在不具备洗手条件时，可依据产品说明使用合适的手消毒剂。",
       "source_id": "s12"
     },
     {
@@ -345,7 +345,7 @@
       "name": "均衡膳食",
       "english": "Balanced Diet",
       "kind": "topic",
-      "description": "多样、均衡且适量的饮食有助于健康。",
+      "description": "多样、均衡且适量的饮食有助于健康。 均衡膳食强调食物种类多样、比例合理和总量适宜，不依赖单一食物或极端饮食方式。谷薯类、蔬菜水果、奶类、豆类及鱼禽蛋等食物可提供不同营养素，具体搭配需考虑年龄、活动量、过敏情况和健康状况。",
       "source_id": "s13"
     },
     {
@@ -353,7 +353,7 @@
       "name": "康复训练基础",
       "english": "Rehabilitation Basics",
       "kind": "topic",
-      "description": "康复旨在改善功能与日常活动能力，减少疾病或损伤造成的限制。",
+      "description": "康复旨在改善功能与日常活动能力，减少疾病或损伤造成的限制。 康复并不只针对肢体活动，也可能涉及语言、吞咽、认知、疼痛管理和日常生活能力。康复目标应具体、可评估，并随着功能变化和恢复阶段调整；训练过程需要患者、家属及专业团队共同参与。",
       "source_id": "s14"
     },
     {
@@ -361,7 +361,7 @@
       "name": "心肺复苏",
       "english": "CPR",
       "kind": "topic",
-      "description": "心肺复苏可在心脏骤停时维持一定血液循环。",
+      "description": "心肺复苏可在心脏骤停时维持一定血液循环。 心肺复苏是心脏骤停时争取救援时间的重要急救措施，公众应优先确认环境安全、呼叫急救并按调度员指引行动。胸外按压、人工呼吸等操作因施救者培训程度和患者年龄而异，建议通过正规培训掌握，不要把文字说明当作实操训练。",
       "source_id": "s15"
     },
     {
@@ -369,7 +369,7 @@
       "name": "自动体外除颤器",
       "english": "AED",
       "kind": "topic",
-      "description": "AED可分析心律，并在需要时提示实施电击。",
+      "description": "AED可分析心律，并在需要时提示实施电击。 自动体外除颤器能够分析心律，并在符合条件时提示电击，是公众急救体系的重要设备。使用时应打开设备、按语音和图示提示操作，并确保分析或电击期间无人接触患者；设备使用应与急救呼叫和心肺复苏配合。",
       "source_id": "s16"
     },
     {
@@ -377,7 +377,7 @@
       "name": "急症识别",
       "english": "Emergency Recognition",
       "kind": "topic",
-      "description": "及时发现危及生命的状况并启动急救响应。",
+      "description": "及时发现危及生命的状况并启动急救响应。 急症识别的关键是关注突然发生、迅速加重或影响意识、呼吸和循环的异常。遇到紧急情况，先确保现场安全，再尽快联系当地急救服务，清楚说明地点、患者表现和发生时间，并听从调度人员指导。",
       "source_id": "s17"
     },
     {
@@ -385,7 +385,7 @@
       "name": "普通感冒",
       "english": "Common Cold",
       "kind": "disease",
-      "description": "常见的病毒性上呼吸道感染。 普通感冒多由病毒引起，常见鼻塞、流涕、咽痛和轻咳，多数可逐渐缓解。",
+      "description": "常见的病毒性上呼吸道感染。 普通感冒多由病毒引起，常见鼻塞、流涕、咽痛和轻咳，多数可逐渐缓解。 普通感冒通常由多种呼吸道病毒引起，常见鼻塞、流涕、咽痛和轻度咳嗽，多数情况下可逐渐缓解。不同病原体引起的症状可能重叠，因此若出现持续高热、呼吸困难或明显加重，不应简单按普通感冒处理。",
       "source_id": "s18"
     },
     {
@@ -393,7 +393,7 @@
       "name": "诺如病毒感染",
       "english": "Norovirus Infection",
       "kind": "disease",
-      "description": "可引起急性胃肠炎的病毒感染，容易在人群中传播。 诺如病毒可引起急性胃肠炎，常见呕吐、腹泻、恶心和腹痛，聚集场所容易发生传播。",
+      "description": "可引起急性胃肠炎的病毒感染，容易在人群中传播。 诺如病毒可引起急性胃肠炎，常见呕吐、腹泻、恶心和腹痛，聚集场所容易发生传播。 诺如病毒感染具有较强传染性，常在学校、家庭、餐饮和其他人员聚集场所造成传播。感染后可能出现急性呕吐和腹泻，预防重点包括手卫生、食品和饮水安全、环境清洁，以及患病期间减少与他人的接触。",
       "source_id": "s19"
     },
     {
@@ -401,7 +401,7 @@
       "name": "便秘",
       "english": "Constipation",
       "kind": "disease",
-      "description": "排便次数减少或排便困难的常见健康问题。 便秘可表现为排便次数减少、粪便干硬、排便费力或排便不尽感。",
+      "description": "排便次数减少或排便困难的常见健康问题。 便秘可表现为排便次数减少、粪便干硬、排便费力或排便不尽感。 便秘不仅指排便次数减少，也可能表现为粪便干硬、排便费力或排便不尽感。饮食结构、活动水平、饮水、药物和部分疾病都可能产生影响；持续或新出现的排便改变需要结合年龄及其他症状评估。",
       "source_id": "s20"
     },
     {
@@ -409,7 +409,7 @@
       "name": "胃食管反流病",
       "english": "Gastro-oesophageal Reflux Disease",
       "kind": "disease",
-      "description": "胃内容物反复向食管反流并引起不适的疾病。 胃食管反流病可出现反酸、烧心或反流感，部分患者还会有慢性咳嗽等食管外表现。",
+      "description": "胃内容物反复向食管反流并引起不适的疾病。 胃食管反流病可出现反酸、烧心或反流感，部分患者还会有慢性咳嗽等食管外表现。 胃食管反流病是胃内容物反流至食管并引起不适或相关并发症的情况，常见反酸和烧心。症状可能与进食量、进食时间、体位和个体诱因有关，反复发作或出现吞咽困难等情况应接受专业评估。",
       "source_id": "s21"
     },
     {
@@ -417,7 +417,7 @@
       "name": "冠心病",
       "english": "Coronary Heart Disease",
       "kind": "disease",
-      "description": "冠状动脉狭窄可影响心肌的血液供应。 冠心病与冠状动脉供血不足有关，可表现为活动相关胸部压迫感或胸闷，也可能症状不典型。",
+      "description": "冠状动脉狭窄可影响心肌的血液供应。 冠心病与冠状动脉供血不足有关，可表现为活动相关胸部压迫感或胸闷，也可能症状不典型。 冠心病通常与冠状动脉粥样硬化及心肌供血不足有关，表现可以典型，也可能不典型。规范管理血压、血脂、血糖和吸烟等风险因素，并按医嘱随访，有助于降低疾病进展和急性事件风险。",
       "source_id": "s22"
     },
     {
@@ -425,7 +425,7 @@
       "name": "心力衰竭",
       "english": "Heart Failure",
       "kind": "disease",
-      "description": "心脏泵血功能不足，难以满足身体需要的综合征。 心力衰竭可能出现活动后气促、平卧时呼吸困难、下肢水肿和体力下降。",
+      "description": "心脏泵血功能不足，难以满足身体需要的综合征。 心力衰竭可能出现活动后气促、平卧时呼吸困难、下肢水肿和体力下降。 心力衰竭是一组由心脏结构或功能异常造成的临床综合征，并不等同于心脏停止工作。患者的活动耐量、呼吸情况和水肿程度可能随病情变化，规律随访、按计划用药及记录变化有助于管理。",
       "source_id": "s23"
     },
     {
@@ -433,7 +433,7 @@
       "name": "心肌梗死",
       "english": "Heart Attack",
       "kind": "disease",
-      "description": "心肌供血突然中断而造成的医疗急症。 心肌梗死常与冠状动脉急性阻塞有关，可能出现胸部压迫感并向肩臂、背部或下颌放射。",
+      "description": "心肌供血突然中断而造成的医疗急症。 心肌梗死常与冠状动脉急性阻塞有关，可能出现胸部压迫感并向肩臂、背部或下颌放射。 心肌梗死属于需要尽快接受专业救治的急症，胸部压迫感或疼痛可能伴随气短、冷汗、恶心，也可能出现不典型表现。疑似发生时应立即拨打120，不要自行驾车或等待症状消失。",
       "source_id": "s24"
     },
     {
@@ -441,7 +441,7 @@
       "name": "癫痫",
       "english": "Epilepsy",
       "kind": "disease",
-      "description": "可引起反复癫痫发作的脑部疾病。 癫痫发作形式多样，可能出现意识、感觉、运动或行为短暂异常，诊断需结合专业评估。",
+      "description": "可引起反复癫痫发作的脑部疾病。 癫痫发作形式多样，可能出现意识、感觉、运动或行为短暂异常，诊断需结合专业评估。 癫痫是一类具有反复发作倾向的脑部疾病，发作表现并不都包括全身抽搐，也可能出现短暂意识、感觉或行为变化。诊断和治疗需要由专业医生评估，规律随访及按医嘱管理有助于减少发作影响。",
       "source_id": "s25"
     },
     {
@@ -449,7 +449,7 @@
       "name": "帕金森病",
       "english": "Parkinson's Disease",
       "kind": "disease",
-      "description": "影响运动及其他身体功能的进行性神经系统疾病。 帕金森病常见动作迟缓、静止性震颤、肌强直及姿势平衡变化，进展速度因人而异。",
+      "description": "影响运动及其他身体功能的进行性神经系统疾病。 帕金森病常见动作迟缓、静止性震颤、肌强直及姿势平衡变化，进展速度因人而异。 帕金森病会影响运动控制，也可能伴随睡眠、情绪、嗅觉或自主神经等方面的变化。不同患者的症状组合和进展速度并不相同，治疗与康复计划通常需要根据功能状态持续调整。",
       "source_id": "s26"
     },
     {
@@ -457,7 +457,7 @@
       "name": "麻疹",
       "english": "Measles",
       "kind": "disease",
-      "description": "传染性较强的病毒感染，可出现严重并发症。 麻疹是传染性较强的病毒性疾病，常见发热、咳嗽、流涕、结膜炎及随后出现的皮疹。",
+      "description": "传染性较强的病毒感染，可出现严重并发症。 麻疹是传染性较强的病毒性疾病，常见发热、咳嗽、流涕、结膜炎及随后出现的皮疹。 麻疹主要经呼吸道传播，传染性较强，可能引起肺部或其他系统并发症。疫苗接种是预防麻疹的重要措施；若怀疑感染，应提前联系医疗机构并说明相关接触情况，减少在候诊区域传播的风险。",
       "source_id": "s27"
     },
     {
@@ -465,7 +465,7 @@
       "name": "水痘",
       "english": "Chickenpox",
       "kind": "disease",
-      "description": "由水痘带状疱疹病毒引起的传染病。 水痘常出现分批发生的瘙痒性皮疹，皮疹可同时处于斑疹、丘疹和疱疹等不同阶段。",
+      "description": "由水痘带状疱疹病毒引起的传染病。 水痘常出现分批发生的瘙痒性皮疹，皮疹可同时处于斑疹、丘疹和疱疹等不同阶段。 水痘的皮疹常分批出现，可在同一时期看到不同阶段的皮损，通常伴有瘙痒。疾病具有传染性，家庭和集体环境中应关注接触防护；孕妇、新生儿及免疫功能低下者暴露后应及时咨询专业人员。",
       "source_id": "s28"
     },
     {
@@ -473,7 +473,7 @@
       "name": "严重过敏反应",
       "english": "Anaphylaxis",
       "kind": "disease",
-      "description": "可能迅速累及呼吸与循环的严重全身过敏反应。 严重过敏反应可在接触过敏原后较短时间内发生，可能累及皮肤、呼吸、消化或循环系统。",
+      "description": "可能迅速累及呼吸与循环的严重全身过敏反应。 严重过敏反应可在接触过敏原后较短时间内发生，可能累及皮肤、呼吸、消化或循环系统。 严重过敏反应可能在接触过敏原后迅速出现，并同时影响多个身体系统，进展速度有时很快。既往严重过敏者应与医生讨论个体化应急计划，并让家人或照护者了解求助方式；出现呼吸或循环异常时应立即拨打120。",
       "source_id": "s29"
     },
     {
@@ -481,7 +481,7 @@
       "name": "规律身体活动",
       "english": "Physical Activity",
       "kind": "topic",
-      "description": "适量身体活动有助于维护身体与心理健康。",
+      "description": "适量身体活动有助于维护身体与心理健康。 规律身体活动包括通勤步行、家务、休闲运动及有计划的锻炼，重点是减少久坐并逐步形成可持续习惯。活动量和强度应结合年龄、体能、慢性病情况及个人兴趣调整，不必追求短期高强度训练。",
       "source_id": "s30"
     },
     {
@@ -489,7 +489,7 @@
       "name": "疫苗接种常识",
       "english": "Vaccination",
       "kind": "topic",
-      "description": "疫苗帮助免疫系统识别特定病原体并降低相应疾病风险。",
+      "description": "疫苗帮助免疫系统识别特定病原体并降低相应疾病风险。 疫苗接种通过训练免疫系统识别特定病原体，帮助降低感染、重症或相关并发症风险。不同疫苗的接种年龄、剂次、间隔和适用人群可能不同，应以国家及当地接种安排和接种门诊评估为准。",
       "source_id": "s31"
     },
     {
@@ -497,7 +497,7 @@
       "name": "科学减盐",
       "english": "Sodium Reduction",
       "kind": "topic",
-      "description": "减少过多钠摄入有助于降低血压及心血管风险。",
+      "description": "减少过多钠摄入有助于降低血压及心血管风险。 钠是人体需要的矿物质，但长期摄入过多可能不利于血压管理。家庭减盐不仅要留意烹调盐，还应关注酱油、酱料、腌制食品和包装食品中的钠含量，可通过阅读营养标签逐步调整饮食习惯。",
       "source_id": "s32"
     },
     {
@@ -505,7 +505,7 @@
       "name": "减少游离糖摄入",
       "english": "Free Sugar Reduction",
       "kind": "topic",
-      "description": "控制游离糖是健康膳食的一部分。",
+      "description": "控制游离糖是健康膳食的一部分。 游离糖包括添加到食品和饮料中的糖，也包括蜂蜜、糖浆及果汁中的糖。减少含糖饮料和高糖零食、优先选择完整水果，有助于改善整体膳食结构；不需要通过完全不吃水果等极端方式控糖。",
       "source_id": "s13"
     },
     {
@@ -513,7 +513,7 @@
       "name": "膳食纤维",
       "english": "Dietary Fibre",
       "kind": "topic",
-      "description": "全谷物、豆类、蔬菜和水果等是天然膳食纤维的来源。",
+      "description": "全谷物、豆类、蔬菜和水果等是天然膳食纤维的来源。 膳食纤维存在于全谷物、豆类、蔬菜、水果和坚果等食物中，对维持正常肠道功能和膳食质量有帮助。增加摄入宜循序渐进，并根据个人消化耐受情况调整，同时保持适当饮水。",
       "source_id": "s13"
     },
     {
@@ -521,7 +521,7 @@
       "name": "卒中后康复",
       "english": "Stroke Rehabilitation",
       "kind": "topic",
-      "description": "根据卒中后的功能变化制定康复计划。",
+      "description": "根据卒中后的功能变化制定康复计划。 卒中后的康复应根据运动、语言、吞咽、认知和日常生活能力等评估结果制定。康复目标既包括改善身体功能，也包括提升自理能力和回归家庭、学习或工作环境的能力，训练安排需由专业团队持续评估。",
       "source_id": "s33"
     },
     {
@@ -529,7 +529,7 @@
       "name": "运动功能康复",
       "english": "Movement Rehabilitation",
       "kind": "topic",
-      "description": "通过专业物理治疗帮助改善活动能力。",
+      "description": "通过专业物理治疗帮助改善活动能力。 运动功能康复通常关注肌力、关节活动、步行、平衡和转移等能力。训练内容应从经过评估的安全水平开始，并随恢复进度逐步调整；出现明显疼痛、头晕、胸闷或异常气促时应停止活动并寻求专业意见。",
       "source_id": "s33"
     },
     {
@@ -537,7 +537,7 @@
       "name": "语言与沟通康复",
       "english": "Speech and Communication Rehabilitation",
       "kind": "topic",
-      "description": "针对疾病后语言及沟通困难提供专业训练。",
+      "description": "针对疾病后语言及沟通困难提供专业训练。 语言与沟通康复可能涉及理解、表达、发音、阅读、书写及日常交流等方面。训练应结合个人的沟通需求和能力制定，家属可通过耐心倾听、简短清晰的表达和适当等待提供支持；如伴随吞咽困难，应另行接受专业评估。",
       "source_id": "s33"
     },
     {
@@ -545,7 +545,7 @@
       "name": "严重外出血急救",
       "english": "Severe External Bleeding First Aid",
       "kind": "topic",
-      "description": "严重外出血需要及时启动急救响应并控制出血。",
+      "description": "严重外出血需要及时启动急救响应并控制出血。 严重外出血可能导致快速失血，需要尽快联系急救服务并遵循调度人员指导。施救者应先确认现场安全并做好必要的自我防护；止血方法和后续处理应根据伤情及培训情况实施，不能因自行处理而延误专业救治。",
       "source_id": "s34"
     }
   ],
@@ -1980,182 +1980,182 @@
       "knowledge_id": "influenza",
       "feature_id": "f001",
       "source_id": "s01",
-      "context": "",
+      "context": "体温升高可伴寒战、乏力等表现，需结合持续时间和其他症状综合观察。",
       "sort_order": 1
     },
     {
       "knowledge_id": "influenza",
       "feature_id": "f002",
       "source_id": "s01",
-      "context": "",
+      "context": "咳嗽是呼吸道对分泌物或刺激的反应，持续或加重时应留意伴随症状。",
       "sort_order": 2
     },
     {
       "knowledge_id": "influenza",
       "feature_id": "f003",
       "source_id": "s01",
-      "context": "",
+      "context": "乏力可能与感染、睡眠、代谢或其他健康因素有关，单独出现不能判断病因。",
       "sort_order": 3
     },
     {
       "knowledge_id": "influenza",
       "feature_id": "f004",
       "source_id": "s01",
-      "context": "",
+      "context": "咽部疼痛或不适可能伴随吞咽不适，应结合发热、咳嗽等表现判断。",
       "sort_order": 4
     },
     {
       "knowledge_id": "influenza",
       "feature_id": "f005",
       "source_id": "s01",
-      "context": "",
+      "context": "与感染者近距离接触可能增加暴露机会，防护应结合疾病传播途径。",
       "sort_order": 5
     },
     {
       "knowledge_id": "influenza",
       "feature_id": "f006",
       "source_id": "s01",
-      "context": "",
+      "context": "用肥皂和流动水清洁双手，注意手掌、手背、指缝和指尖等部位。",
       "sort_order": 6
     },
     {
       "knowledge_id": "influenza",
       "feature_id": "f007",
       "source_id": "s01",
-      "context": "",
+      "context": "接种安排因年龄和健康状况而异，可咨询正规接种门诊。",
       "sort_order": 7
     },
     {
       "knowledge_id": "influenza",
       "feature_id": "f008",
       "source_id": "s02",
-      "context": "",
+      "context": "呼吸困难或持续胸痛可能提示严重问题，应尽快启动急救评估。",
       "sort_order": 8
     },
     {
       "knowledge_id": "asthma",
       "feature_id": "f009",
       "source_id": "s03",
-      "context": "",
+      "context": "喘息可能表现为呼吸时出现哮鸣音，反复发生时需要评估气道状况。",
       "sort_order": 1
     },
     {
       "knowledge_id": "asthma",
       "feature_id": "f010",
       "source_id": "s03",
-      "context": "",
+      "context": "胸部发紧或压迫感原因较多，若突发、持续或伴气短应及时评估。",
       "sort_order": 2
     },
     {
       "knowledge_id": "asthma",
       "feature_id": "f002",
       "source_id": "s03",
-      "context": "",
+      "context": "咳嗽是呼吸道对分泌物或刺激的反应，持续或加重时应留意伴随症状。",
       "sort_order": 3
     },
     {
       "knowledge_id": "asthma",
       "feature_id": "f011",
       "source_id": "s03",
-      "context": "",
+      "context": "呼吸费力或气促可能提示较重要的健康问题，明显或突然加重时应立即求助。",
       "sort_order": 4
     },
     {
       "knowledge_id": "asthma",
       "feature_id": "f012",
       "source_id": "s03",
-      "context": "",
+      "context": "烟草烟雾、油烟或其他刺激性烟雾可能诱发气道不适，应尽量减少暴露。",
       "sort_order": 5
     },
     {
       "knowledge_id": "asthma",
       "feature_id": "f013",
       "source_id": "s03",
-      "context": "",
+      "context": "尘螨、花粉、动物皮屑等可能成为部分人的诱发因素，具体需结合个人情况识别。",
       "sort_order": 6
     },
     {
       "knowledge_id": "asthma",
       "feature_id": "f014",
       "source_id": "s03",
-      "context": "",
+      "context": "识别个人相关诱因并尽量减少暴露，具体管理方式可与医生讨论。",
       "sort_order": 7
     },
     {
       "knowledge_id": "asthma",
       "feature_id": "f015",
       "source_id": "s03",
-      "context": "",
+      "context": "这是日常预防或管理的重要环节，可与其他健康习惯配合，并根据个人情况持续落实。",
       "sort_order": 8
     },
     {
       "knowledge_id": "asthma",
       "feature_id": "f016",
       "source_id": "s03",
-      "context": "",
+      "context": "这是需要提高警惕的情况；若症状突然出现、持续加重或影响呼吸意识，应及时寻求专业医疗帮助。",
       "sort_order": 9
     },
     {
       "knowledge_id": "pneumonia",
       "feature_id": "f002",
       "source_id": "s04",
-      "context": "",
+      "context": "咳嗽是呼吸道对分泌物或刺激的反应，持续或加重时应留意伴随症状。",
       "sort_order": 1
     },
     {
       "knowledge_id": "pneumonia",
       "feature_id": "f001",
       "source_id": "s04",
-      "context": "",
+      "context": "体温升高可伴寒战、乏力等表现，需结合持续时间和其他症状综合观察。",
       "sort_order": 2
     },
     {
       "knowledge_id": "pneumonia",
       "feature_id": "f011",
       "source_id": "s04",
-      "context": "",
+      "context": "呼吸费力或气促可能提示较重要的健康问题，明显或突然加重时应立即求助。",
       "sort_order": 3
     },
     {
       "knowledge_id": "pneumonia",
       "feature_id": "f017",
       "source_id": "s04",
-      "context": "",
+      "context": "吸烟会增加多种呼吸及心血管健康风险，减少烟草暴露有助于保护健康。",
       "sort_order": 4
     },
     {
       "knowledge_id": "pneumonia",
       "feature_id": "f018",
       "source_id": "s04",
-      "context": "",
+      "context": "年龄增长可能伴随身体储备和免疫功能变化，出现症状时需关注是否非典型。",
       "sort_order": 5
     },
     {
       "knowledge_id": "pneumonia",
       "feature_id": "f019",
       "source_id": "s04",
-      "context": "",
+      "context": "已有慢性呼吸系统疾病可能增加感染后病情加重的风险，应按计划随访管理。",
       "sort_order": 6
     },
     {
       "knowledge_id": "pneumonia",
       "feature_id": "f020",
       "source_id": "s04",
-      "context": "",
+      "context": "停止吸烟并减少二手烟暴露，有助于降低呼吸系统及心血管健康风险。",
       "sort_order": 7
     },
     {
       "knowledge_id": "pneumonia",
       "feature_id": "f021",
       "source_id": "s04",
-      "context": "",
+      "context": "结合年龄、基础疾病及当地免疫规划，向接种门诊确认适用疫苗。",
       "sort_order": 8
     },
     {
       "knowledge_id": "pneumonia",
       "feature_id": "f022",
       "source_id": "s04",
-      "context": "",
+      "context": "这是需要提高警惕的情况；若症状突然出现、持续加重或影响呼吸意识，应及时寻求专业医疗帮助。",
       "sort_order": 9
     },
     {
@@ -2183,959 +2183,959 @@
       "knowledge_id": "hypertension",
       "feature_id": "f026",
       "source_id": "s05",
-      "context": "",
+      "context": "长期摄入较多钠可能影响血压，需同时留意烹调盐和加工食品中的钠。",
       "sort_order": 4
     },
     {
       "knowledge_id": "hypertension",
       "feature_id": "f027",
       "source_id": "s05",
-      "context": "",
+      "context": "活动不足与多种慢性健康风险有关，可从能力范围内的日常活动逐步改善。",
       "sort_order": 5
     },
     {
       "knowledge_id": "hypertension",
       "feature_id": "f028",
       "source_id": "s05",
-      "context": "",
+      "context": "体重过高可能增加部分代谢及心血管风险，管理方式应健康、渐进且个体化。",
       "sort_order": 6
     },
     {
       "knowledge_id": "hypertension",
       "feature_id": "f018",
       "source_id": "s05",
-      "context": "",
+      "context": "年龄增长可能伴随身体储备和免疫功能变化，出现症状时需关注是否非典型。",
       "sort_order": 7
     },
     {
       "knowledge_id": "hypertension",
       "feature_id": "f029",
       "source_id": "s05",
-      "context": "",
+      "context": "减少烹调盐和高钠调味品，逐步培养清淡饮食习惯。",
       "sort_order": 8
     },
     {
       "knowledge_id": "hypertension",
       "feature_id": "f030",
       "source_id": "s05",
-      "context": "",
+      "context": "选择适合个人能力的活动并循序渐进，重点是长期坚持而非短期强度。",
       "sort_order": 9
     },
     {
       "knowledge_id": "hypertension",
       "feature_id": "f031",
       "source_id": "s05",
-      "context": "",
+      "context": "采用规范姿势和适宜设备测量，记录结果便于复诊时查看趋势。",
       "sort_order": 10
     },
     {
       "knowledge_id": "hypertension",
       "feature_id": "f020",
       "source_id": "s05",
-      "context": "",
+      "context": "停止吸烟并减少二手烟暴露，有助于降低呼吸系统及心血管健康风险。",
       "sort_order": 11
     },
     {
       "knowledge_id": "hypertension",
       "feature_id": "f032",
       "source_id": "s05",
-      "context": "",
+      "context": "这是需要提高警惕的情况；若症状突然出现、持续加重或影响呼吸意识，应及时寻求专业医疗帮助。",
       "sort_order": 12
     },
     {
       "knowledge_id": "diabetes-2",
       "feature_id": "f033",
       "source_id": "s06",
-      "context": "",
+      "context": "持续口渴可能与体液变化或血糖异常等情况有关，需结合其他表现和检查判断。",
       "sort_order": 1
     },
     {
       "knowledge_id": "diabetes-2",
       "feature_id": "f034",
       "source_id": "s06",
-      "context": "",
+      "context": "排尿次数或尿量明显增加可能与血糖及其他身体状况相关，持续出现应检查原因。",
       "sort_order": 2
     },
     {
       "knowledge_id": "diabetes-2",
       "feature_id": "f003",
       "source_id": "s06",
-      "context": "",
+      "context": "乏力可能与感染、睡眠、代谢或其他健康因素有关，单独出现不能判断病因。",
       "sort_order": 3
     },
     {
       "knowledge_id": "diabetes-2",
       "feature_id": "f025",
       "source_id": "s06",
-      "context": "",
+      "context": "视物不清可能有多种原因，突然发生或持续加重时应及时接受眼科或急诊评估。",
       "sort_order": 4
     },
     {
       "knowledge_id": "diabetes-2",
       "feature_id": "f035",
       "source_id": "s06",
-      "context": "",
+      "context": "非主动的体重下降值得关注，可记录发生时间和变化幅度并咨询医生。",
       "sort_order": 5
     },
     {
       "knowledge_id": "diabetes-2",
       "feature_id": "f028",
       "source_id": "s06",
-      "context": "",
+      "context": "体重过高可能增加部分代谢及心血管风险，管理方式应健康、渐进且个体化。",
       "sort_order": 6
     },
     {
       "knowledge_id": "diabetes-2",
       "feature_id": "f027",
       "source_id": "s06",
-      "context": "",
+      "context": "活动不足与多种慢性健康风险有关，可从能力范围内的日常活动逐步改善。",
       "sort_order": 7
     },
     {
       "knowledge_id": "diabetes-2",
       "feature_id": "f036",
       "source_id": "s06",
-      "context": "",
+      "context": "家族史可能影响个体风险，但并不意味着一定患病，需结合生活方式和检查评估。",
       "sort_order": 8
     },
     {
       "knowledge_id": "diabetes-2",
       "feature_id": "f037",
       "source_id": "s06",
-      "context": "",
+      "context": "多样化选择不同食物，兼顾营养、总量和个体健康需要。",
       "sort_order": 9
     },
     {
       "knowledge_id": "diabetes-2",
       "feature_id": "f030",
       "source_id": "s06",
-      "context": "",
+      "context": "选择适合个人能力的活动并循序渐进，重点是长期坚持而非短期强度。",
       "sort_order": 10
     },
     {
       "knowledge_id": "diabetes-2",
       "feature_id": "f038",
       "source_id": "s06",
-      "context": "",
+      "context": "采用均衡饮食和适量活动等可持续方式管理体重，避免极端节食。",
       "sort_order": 11
     },
     {
       "knowledge_id": "diabetes-2",
       "feature_id": "f020",
       "source_id": "s06",
-      "context": "",
+      "context": "停止吸烟并减少二手烟暴露，有助于降低呼吸系统及心血管健康风险。",
       "sort_order": 12
     },
     {
       "knowledge_id": "diabetes-2",
       "feature_id": "f039",
       "source_id": "s06",
-      "context": "",
+      "context": "这是需要提高警惕的情况；若症状突然出现、持续加重或影响呼吸意识，应及时寻求专业医疗帮助。",
       "sort_order": 13
     },
     {
       "knowledge_id": "gastroenteritis",
       "feature_id": "f040",
       "source_id": "s07",
-      "context": "",
+      "context": "腹痛部位、程度和持续时间有助于医生判断原因，剧烈或持续加重时应及时就医。",
       "sort_order": 1
     },
     {
       "knowledge_id": "gastroenteritis",
       "feature_id": "f041",
       "source_id": "s07",
-      "context": "",
+      "context": "排便次数增多或粪便变稀时需关注水分流失及是否伴发热、血便等表现。",
       "sort_order": 2
     },
     {
       "knowledge_id": "gastroenteritis",
       "feature_id": "f042",
       "source_id": "s07",
-      "context": "",
+      "context": "反复呕吐可能影响水分和电解质平衡，无法进水或出现脱水表现时应就医。",
       "sort_order": 3
     },
     {
       "knowledge_id": "gastroenteritis",
       "feature_id": "f005",
       "source_id": "s07",
-      "context": "",
+      "context": "与感染者近距离接触可能增加暴露机会，防护应结合疾病传播途径。",
       "sort_order": 4
     },
     {
       "knowledge_id": "gastroenteritis",
       "feature_id": "f043",
       "source_id": "s07",
-      "context": "",
+      "context": "受到病原体污染的食物可能造成胃肠道感染，注意储存、加工和彻底加热。",
       "sort_order": 5
     },
     {
       "knowledge_id": "gastroenteritis",
       "feature_id": "f006",
       "source_id": "s07",
-      "context": "",
+      "context": "用肥皂和流动水清洁双手，注意手掌、手背、指缝和指尖等部位。",
       "sort_order": 6
     },
     {
       "knowledge_id": "gastroenteritis",
       "feature_id": "f044",
       "source_id": "s07",
-      "context": "",
+      "context": "按照公共卫生建议清洁可能被污染的物体表面，并注意清洁用品安全。",
       "sort_order": 7
     },
     {
       "knowledge_id": "gastroenteritis",
       "feature_id": "f045",
       "source_id": "s07",
-      "context": "",
+      "context": "这是需要提高警惕的情况；若症状突然出现、持续加重或影响呼吸意识，应及时寻求专业医疗帮助。",
       "sort_order": 8
     },
     {
       "knowledge_id": "gastroenteritis",
       "feature_id": "f046",
       "source_id": "s07",
-      "context": "",
+      "context": "这是需要提高警惕的情况；若症状突然出现、持续加重或影响呼吸意识，应及时寻求专业医疗帮助。",
       "sort_order": 9
     },
     {
       "knowledge_id": "migraine",
       "feature_id": "f023",
       "source_id": "s08",
-      "context": "",
+      "context": "头痛的部位、性质、持续时间及伴随表现因人而异，突发剧烈头痛需急诊评估。",
       "sort_order": 1
     },
     {
       "knowledge_id": "migraine",
       "feature_id": "f047",
       "source_id": "s08",
-      "context": "",
+      "context": "恶心可能伴随多种消化系统或其他健康问题，需结合呕吐、腹痛等表现观察。",
       "sort_order": 2
     },
     {
       "knowledge_id": "migraine",
       "feature_id": "f048",
       "source_id": "s08",
-      "context": "",
+      "context": "对光线或声音敏感可能伴随偏头痛发作，记录发作时的伴随表现有助于就诊沟通。",
       "sort_order": 3
     },
     {
       "knowledge_id": "migraine",
       "feature_id": "f049",
       "source_id": "s08",
-      "context": "",
+      "context": "持续压力可能影响睡眠、情绪和部分症状，识别压力来源并建立支持有助于管理。",
       "sort_order": 4
     },
     {
       "knowledge_id": "migraine",
       "feature_id": "f050",
       "source_id": "s08",
-      "context": "",
+      "context": "进餐时间不稳定或长期漏餐可能影响身体状态，规律安排更利于观察个人诱因。",
       "sort_order": 5
     },
     {
       "knowledge_id": "migraine",
       "feature_id": "f051",
       "source_id": "s08",
-      "context": "",
+      "context": "稳定进餐时间并关注食物种类，有助于观察症状与饮食之间的关系。",
       "sort_order": 6
     },
     {
       "knowledge_id": "migraine",
       "feature_id": "f030",
       "source_id": "s08",
-      "context": "",
+      "context": "选择适合个人能力的活动并循序渐进，重点是长期坚持而非短期强度。",
       "sort_order": 7
     },
     {
       "knowledge_id": "migraine",
       "feature_id": "f014",
       "source_id": "s08",
-      "context": "",
+      "context": "识别个人相关诱因并尽量减少暴露，具体管理方式可与医生讨论。",
       "sort_order": 8
     },
     {
       "knowledge_id": "migraine",
       "feature_id": "f052",
       "source_id": "s08",
-      "context": "",
+      "context": "维持相对稳定的作息，关注睡眠时长和质量对日间状态的影响。",
       "sort_order": 9
     },
     {
       "knowledge_id": "migraine",
       "feature_id": "f053",
       "source_id": "s08",
-      "context": "",
+      "context": "这是需要提高警惕的情况；若症状突然出现、持续加重或影响呼吸意识，应及时寻求专业医疗帮助。",
       "sort_order": 10
     },
     {
       "knowledge_id": "stroke",
       "feature_id": "f054",
       "source_id": "s09",
-      "context": "",
+      "context": "突然发生的单侧无力是脑卒中警示信号之一，应立即拨打120。",
       "sort_order": 1
     },
     {
       "knowledge_id": "stroke",
       "feature_id": "f055",
       "source_id": "s09",
-      "context": "",
+      "context": "突然表达困难或理解言语异常可能提示脑卒中，应立即启动急救。",
       "sort_order": 2
     },
     {
       "knowledge_id": "stroke",
       "feature_id": "f056",
       "source_id": "s09",
-      "context": "",
+      "context": "突然视物缺损或视力变化可能与神经系统或眼部急症有关，应及时评估。",
       "sort_order": 3
     },
     {
       "knowledge_id": "stroke",
       "feature_id": "f057",
       "source_id": "s09",
-      "context": "",
+      "context": "突然出现站立或行走不稳，尤其伴其他神经症状时，需要立即就医。",
       "sort_order": 4
     },
     {
       "knowledge_id": "stroke",
       "feature_id": "f058",
       "source_id": "s10",
-      "context": "",
+      "context": "高血压是脑卒中和心血管疾病的重要可干预风险因素，应规范测量和管理。",
       "sort_order": 5
     },
     {
       "knowledge_id": "stroke",
       "feature_id": "f017",
       "source_id": "s10",
-      "context": "",
+      "context": "吸烟会增加多种呼吸及心血管健康风险，减少烟草暴露有助于保护健康。",
       "sort_order": 6
     },
     {
       "knowledge_id": "stroke",
       "feature_id": "f059",
       "source_id": "s10",
-      "context": "",
+      "context": "糖尿病可能影响血管及多个器官，长期管理和定期筛查有助于及早发现变化。",
       "sort_order": 7
     },
     {
       "knowledge_id": "stroke",
       "feature_id": "f060",
       "source_id": "s11",
-      "context": "",
+      "context": "定期规范测量并按医嘱管理，避免仅依据一次读数调整治疗。",
       "sort_order": 8
     },
     {
       "knowledge_id": "stroke",
       "feature_id": "f020",
       "source_id": "s11",
-      "context": "",
+      "context": "停止吸烟并减少二手烟暴露，有助于降低呼吸系统及心血管健康风险。",
       "sort_order": 9
     },
     {
       "knowledge_id": "stroke",
       "feature_id": "f030",
       "source_id": "s11",
-      "context": "",
+      "context": "选择适合个人能力的活动并循序渐进，重点是长期坚持而非短期强度。",
       "sort_order": 10
     },
     {
       "knowledge_id": "stroke",
       "feature_id": "f061",
       "source_id": "s09",
-      "context": "",
+      "context": "短暂缓解也不能排除短暂性脑缺血发作或脑卒中，应立即接受专业评估。",
       "sort_order": 11
     },
     {
       "knowledge_id": "hand-hygiene",
       "feature_id": "f062",
       "source_id": "s12",
-      "context": "",
+      "context": "这是该主题需要掌握的核心要点，实施时应结合实际场景、年龄和个人健康状况。",
       "sort_order": 1
     },
     {
       "knowledge_id": "hand-hygiene",
       "feature_id": "f063",
       "source_id": "s12",
-      "context": "",
+      "context": "这是该主题需要掌握的核心要点，实施时应结合实际场景、年龄和个人健康状况。",
       "sort_order": 2
     },
     {
       "knowledge_id": "hand-hygiene",
       "feature_id": "f064",
       "source_id": "s12",
-      "context": "",
+      "context": "此项用于提醒个体差异或操作风险，具体安排应优先遵循专业人员指导和当地规范。",
       "sort_order": 3
     },
     {
       "knowledge_id": "balanced-diet",
       "feature_id": "f065",
       "source_id": "s13",
-      "context": "",
+      "context": "这是该主题需要掌握的核心要点，实施时应结合实际场景、年龄和个人健康状况。",
       "sort_order": 1
     },
     {
       "knowledge_id": "balanced-diet",
       "feature_id": "f066",
       "source_id": "s13",
-      "context": "",
+      "context": "减少烹调盐和高钠调味品，逐步培养清淡饮食习惯。",
       "sort_order": 2
     },
     {
       "knowledge_id": "balanced-diet",
       "feature_id": "f067",
       "source_id": "s13",
-      "context": "",
+      "context": "这是该主题需要掌握的核心要点，实施时应结合实际场景、年龄和个人健康状况。",
       "sort_order": 3
     },
     {
       "knowledge_id": "balanced-diet",
       "feature_id": "f068",
       "source_id": "s13",
-      "context": "",
+      "context": "此项用于提醒个体差异或操作风险，具体安排应优先遵循专业人员指导和当地规范。",
       "sort_order": 4
     },
     {
       "knowledge_id": "rehab-basics",
       "feature_id": "f069",
       "source_id": "s14",
-      "context": "",
+      "context": "这是该主题需要掌握的核心要点，实施时应结合实际场景、年龄和个人健康状况。",
       "sort_order": 1
     },
     {
       "knowledge_id": "rehab-basics",
       "feature_id": "f070",
       "source_id": "s14",
-      "context": "",
+      "context": "这是该主题需要掌握的核心要点，实施时应结合实际场景、年龄和个人健康状况。",
       "sort_order": 2
     },
     {
       "knowledge_id": "rehab-basics",
       "feature_id": "f071",
       "source_id": "s14",
-      "context": "",
+      "context": "此项用于提醒个体差异或操作风险，具体安排应优先遵循专业人员指导和当地规范。",
       "sort_order": 3
     },
     {
       "knowledge_id": "cpr",
       "feature_id": "f072",
       "source_id": "s15",
-      "context": "",
+      "context": "这是该主题需要掌握的核心要点，实施时应结合实际场景、年龄和个人健康状况。",
       "sort_order": 1
     },
     {
       "knowledge_id": "cpr",
       "feature_id": "f073",
       "source_id": "s15",
-      "context": "",
+      "context": "这是该主题需要掌握的核心要点，实施时应结合实际场景、年龄和个人健康状况。",
       "sort_order": 2
     },
     {
       "knowledge_id": "cpr",
       "feature_id": "f074",
       "source_id": "s15",
-      "context": "",
+      "context": "电话调度人员可根据现场情况提供指导，公众应尽可能参加正规急救培训。",
       "sort_order": 3
     },
     {
       "knowledge_id": "cpr",
       "feature_id": "f075",
       "source_id": "s15",
-      "context": "",
+      "context": "此项用于提醒个体差异或操作风险，具体安排应优先遵循专业人员指导和当地规范。",
       "sort_order": 4
     },
     {
       "knowledge_id": "aed",
       "feature_id": "f076",
       "source_id": "s16",
-      "context": "",
+      "context": "这是该主题需要掌握的核心要点，实施时应结合实际场景、年龄和个人健康状况。",
       "sort_order": 1
     },
     {
       "knowledge_id": "aed",
       "feature_id": "f077",
       "source_id": "s16",
-      "context": "",
+      "context": "这是该主题需要掌握的核心要点，实施时应结合实际场景、年龄和个人健康状况。",
       "sort_order": 2
     },
     {
       "knowledge_id": "aed",
       "feature_id": "f078",
       "source_id": "s16",
-      "context": "",
+      "context": "遵循AED语音提示，确保分析和电击期间无人接触患者。",
       "sort_order": 3
     },
     {
       "knowledge_id": "aed",
       "feature_id": "f079",
       "source_id": "s16",
-      "context": "",
+      "context": "此项用于提醒个体差异或操作风险，具体安排应优先遵循专业人员指导和当地规范。",
       "sort_order": 4
     },
     {
       "knowledge_id": "emergency-recognition",
       "feature_id": "f080",
       "source_id": "s17",
-      "context": "",
+      "context": "这是该主题需要掌握的核心要点，实施时应结合实际场景、年龄和个人健康状况。",
       "sort_order": 1
     },
     {
       "knowledge_id": "emergency-recognition",
       "feature_id": "f081",
       "source_id": "s17",
-      "context": "",
+      "context": "这是该主题需要掌握的核心要点，实施时应结合实际场景、年龄和个人健康状况。",
       "sort_order": 2
     },
     {
       "knowledge_id": "emergency-recognition",
       "feature_id": "f082",
       "source_id": "s17",
-      "context": "",
+      "context": "这是该主题需要掌握的核心要点，实施时应结合实际场景、年龄和个人健康状况。",
       "sort_order": 3
     },
     {
       "knowledge_id": "emergency-recognition",
       "feature_id": "f083",
       "source_id": "s17",
-      "context": "",
+      "context": "此项用于提醒个体差异或操作风险，具体安排应优先遵循专业人员指导和当地规范。",
       "sort_order": 4
     },
     {
       "knowledge_id": "common-cold",
       "feature_id": "f084",
       "source_id": "s18",
-      "context": "",
+      "context": "鼻腔通气受阻可影响睡眠和进食，常与感染或过敏等情况有关。",
       "sort_order": 1
     },
     {
       "knowledge_id": "common-cold",
       "feature_id": "f085",
       "source_id": "s18",
-      "context": "",
+      "context": "鼻分泌物增多可见于感染或过敏，需结合持续时间和其他表现观察。",
       "sort_order": 2
     },
     {
       "knowledge_id": "common-cold",
       "feature_id": "f004",
       "source_id": "s18",
-      "context": "",
+      "context": "咽部疼痛或不适可能伴随吞咽不适，应结合发热、咳嗽等表现判断。",
       "sort_order": 3
     },
     {
       "knowledge_id": "common-cold",
       "feature_id": "f002",
       "source_id": "s18",
-      "context": "",
+      "context": "咳嗽是呼吸道对分泌物或刺激的反应，持续或加重时应留意伴随症状。",
       "sort_order": 4
     },
     {
       "knowledge_id": "common-cold",
       "feature_id": "f005",
       "source_id": "s18",
-      "context": "",
+      "context": "与感染者近距离接触可能增加暴露机会，防护应结合疾病传播途径。",
       "sort_order": 5
     },
     {
       "knowledge_id": "common-cold",
       "feature_id": "f006",
       "source_id": "s18",
-      "context": "",
+      "context": "用肥皂和流动水清洁双手，注意手掌、手背、指缝和指尖等部位。",
       "sort_order": 6
     },
     {
       "knowledge_id": "common-cold",
       "feature_id": "f086",
       "source_id": "s18",
-      "context": "",
+      "context": "这是日常预防或管理的重要环节，可与其他健康习惯配合，并根据个人情况持续落实。",
       "sort_order": 7
     },
     {
       "knowledge_id": "common-cold",
       "feature_id": "f087",
       "source_id": "s18",
-      "context": "",
+      "context": "这是需要提高警惕的情况；若症状突然出现、持续加重或影响呼吸意识，应及时寻求专业医疗帮助。",
       "sort_order": 8
     },
     {
       "knowledge_id": "norovirus",
       "feature_id": "f042",
       "source_id": "s19",
-      "context": "",
+      "context": "反复呕吐可能影响水分和电解质平衡，无法进水或出现脱水表现时应就医。",
       "sort_order": 1
     },
     {
       "knowledge_id": "norovirus",
       "feature_id": "f041",
       "source_id": "s19",
-      "context": "",
+      "context": "排便次数增多或粪便变稀时需关注水分流失及是否伴发热、血便等表现。",
       "sort_order": 2
     },
     {
       "knowledge_id": "norovirus",
       "feature_id": "f047",
       "source_id": "s19",
-      "context": "",
+      "context": "恶心可能伴随多种消化系统或其他健康问题，需结合呕吐、腹痛等表现观察。",
       "sort_order": 3
     },
     {
       "knowledge_id": "norovirus",
       "feature_id": "f005",
       "source_id": "s19",
-      "context": "",
+      "context": "与感染者近距离接触可能增加暴露机会，防护应结合疾病传播途径。",
       "sort_order": 4
     },
     {
       "knowledge_id": "norovirus",
       "feature_id": "f043",
       "source_id": "s19",
-      "context": "",
+      "context": "受到病原体污染的食物可能造成胃肠道感染，注意储存、加工和彻底加热。",
       "sort_order": 5
     },
     {
       "knowledge_id": "norovirus",
       "feature_id": "f088",
       "source_id": "s19",
-      "context": "",
+      "context": "这是日常预防或管理的重要环节，可与其他健康习惯配合，并根据个人情况持续落实。",
       "sort_order": 6
     },
     {
       "knowledge_id": "norovirus",
       "feature_id": "f089",
       "source_id": "s19",
-      "context": "",
+      "context": "这是日常预防或管理的重要环节，可与其他健康习惯配合，并根据个人情况持续落实。",
       "sort_order": 7
     },
     {
       "knowledge_id": "norovirus",
       "feature_id": "f090",
       "source_id": "s19",
-      "context": "",
+      "context": "这是需要提高警惕的情况；若症状突然出现、持续加重或影响呼吸意识，应及时寻求专业医疗帮助。",
       "sort_order": 8
     },
     {
       "knowledge_id": "constipation",
       "feature_id": "f091",
       "source_id": "s20",
-      "context": "",
+      "context": "排便费力或排便不尽感可能与粪便性状、生活方式或其他疾病有关。",
       "sort_order": 1
     },
     {
       "knowledge_id": "constipation",
       "feature_id": "f092",
       "source_id": "s20",
-      "context": "",
+      "context": "粪便干硬常与肠道通过时间和水分等因素有关，可结合膳食和排便习惯观察。",
       "sort_order": 2
     },
     {
       "knowledge_id": "constipation",
       "feature_id": "f093",
       "source_id": "s20",
-      "context": "",
+      "context": "腹部胀满可能与肠道气体、饮食或消化功能有关，持续或明显加重应评估。",
       "sort_order": 3
     },
     {
       "knowledge_id": "constipation",
       "feature_id": "f094",
       "source_id": "s20",
-      "context": "",
+      "context": "这一因素可能影响疾病发生或加重的风险，但不代表一定会患病，需结合个人情况理解。",
       "sort_order": 4
     },
     {
       "knowledge_id": "constipation",
       "feature_id": "f095",
       "source_id": "s20",
-      "context": "",
+      "context": "这一因素可能影响疾病发生或加重的风险，但不代表一定会患病，需结合个人情况理解。",
       "sort_order": 5
     },
     {
       "knowledge_id": "constipation",
       "feature_id": "f027",
       "source_id": "s20",
-      "context": "",
+      "context": "活动不足与多种慢性健康风险有关，可从能力范围内的日常活动逐步改善。",
       "sort_order": 6
     },
     {
       "knowledge_id": "constipation",
       "feature_id": "f096",
       "source_id": "s20",
-      "context": "",
+      "context": "这是日常预防或管理的重要环节，可与其他健康习惯配合，并根据个人情况持续落实。",
       "sort_order": 7
     },
     {
       "knowledge_id": "constipation",
       "feature_id": "f097",
       "source_id": "s20",
-      "context": "",
+      "context": "根据活动量、天气及个人健康状况合理补水，特殊疾病患者遵循医嘱。",
       "sort_order": 8
     },
     {
       "knowledge_id": "constipation",
       "feature_id": "f030",
       "source_id": "s20",
-      "context": "",
+      "context": "选择适合个人能力的活动并循序渐进，重点是长期坚持而非短期强度。",
       "sort_order": 9
     },
     {
       "knowledge_id": "constipation",
       "feature_id": "f098",
       "source_id": "s20",
-      "context": "",
+      "context": "这是需要提高警惕的情况；若症状突然出现、持续加重或影响呼吸意识，应及时寻求专业医疗帮助。",
       "sort_order": 10
     },
     {
       "knowledge_id": "gerd",
       "feature_id": "f099",
       "source_id": "s21",
-      "context": "",
+      "context": "胸骨后灼热感常与胃食管反流有关，但胸部不适也可能有其他原因。",
       "sort_order": 1
     },
     {
       "knowledge_id": "gerd",
       "feature_id": "f100",
       "source_id": "s21",
-      "context": "",
+      "context": "胃内容物反流可造成酸味或液体上涌，频繁发生时应咨询医生。",
       "sort_order": 2
     },
     {
       "knowledge_id": "gerd",
       "feature_id": "f028",
       "source_id": "s21",
-      "context": "",
+      "context": "体重过高可能增加部分代谢及心血管风险，管理方式应健康、渐进且个体化。",
       "sort_order": 3
     },
     {
       "knowledge_id": "gerd",
       "feature_id": "f017",
       "source_id": "s21",
-      "context": "",
+      "context": "吸烟会增加多种呼吸及心血管健康风险，减少烟草暴露有助于保护健康。",
       "sort_order": 4
     },
     {
       "knowledge_id": "gerd",
       "feature_id": "f101",
       "source_id": "s21",
-      "context": "",
+      "context": "这是日常预防或管理的重要环节，可与其他健康习惯配合，并根据个人情况持续落实。",
       "sort_order": 5
     },
     {
       "knowledge_id": "gerd",
       "feature_id": "f102",
       "source_id": "s21",
-      "context": "",
+      "context": "这是日常预防或管理的重要环节，可与其他健康习惯配合，并根据个人情况持续落实。",
       "sort_order": 6
     },
     {
       "knowledge_id": "gerd",
       "feature_id": "f103",
       "source_id": "s21",
-      "context": "",
+      "context": "这是需要提高警惕的情况；若症状突然出现、持续加重或影响呼吸意识，应及时寻求专业医疗帮助。",
       "sort_order": 7
     },
     {
       "knowledge_id": "coronary-disease",
       "feature_id": "f024",
       "source_id": "s22",
-      "context": "",
+      "context": "胸痛原因复杂，持续或突发胸痛尤其伴气短、冷汗时应立即拨打120。",
       "sort_order": 1
     },
     {
       "knowledge_id": "coronary-disease",
       "feature_id": "f011",
       "source_id": "s22",
-      "context": "",
+      "context": "呼吸费力或气促可能提示较重要的健康问题，明显或突然加重时应立即求助。",
       "sort_order": 2
     },
     {
       "knowledge_id": "coronary-disease",
       "feature_id": "f058",
       "source_id": "s22",
-      "context": "",
+      "context": "高血压是脑卒中和心血管疾病的重要可干预风险因素，应规范测量和管理。",
       "sort_order": 3
     },
     {
       "knowledge_id": "coronary-disease",
       "feature_id": "f017",
       "source_id": "s22",
-      "context": "",
+      "context": "吸烟会增加多种呼吸及心血管健康风险，减少烟草暴露有助于保护健康。",
       "sort_order": 4
     },
     {
       "knowledge_id": "coronary-disease",
       "feature_id": "f059",
       "source_id": "s22",
-      "context": "",
+      "context": "糖尿病可能影响血管及多个器官，长期管理和定期筛查有助于及早发现变化。",
       "sort_order": 5
     },
     {
       "knowledge_id": "coronary-disease",
       "feature_id": "f020",
       "source_id": "s22",
-      "context": "",
+      "context": "停止吸烟并减少二手烟暴露，有助于降低呼吸系统及心血管健康风险。",
       "sort_order": 6
     },
     {
       "knowledge_id": "coronary-disease",
       "feature_id": "f030",
       "source_id": "s22",
-      "context": "",
+      "context": "选择适合个人能力的活动并循序渐进，重点是长期坚持而非短期强度。",
       "sort_order": 7
     },
     {
       "knowledge_id": "coronary-disease",
       "feature_id": "f104",
       "source_id": "s22",
-      "context": "",
+      "context": "这是日常预防或管理的重要环节，可与其他健康习惯配合，并根据个人情况持续落实。",
       "sort_order": 8
     },
     {
       "knowledge_id": "coronary-disease",
       "feature_id": "f105",
       "source_id": "s22",
-      "context": "",
+      "context": "这是需要提高警惕的情况；若症状突然出现、持续加重或影响呼吸意识，应及时寻求专业医疗帮助。",
       "sort_order": 9
     },
     {
       "knowledge_id": "heart-failure",
       "feature_id": "f011",
       "source_id": "s23",
-      "context": "",
+      "context": "呼吸费力或气促可能提示较重要的健康问题，明显或突然加重时应立即求助。",
       "sort_order": 1
     },
     {
       "knowledge_id": "heart-failure",
       "feature_id": "f003",
       "source_id": "s23",
-      "context": "",
+      "context": "乏力可能与感染、睡眠、代谢或其他健康因素有关，单独出现不能判断病因。",
       "sort_order": 2
     },
     {
       "knowledge_id": "heart-failure",
       "feature_id": "f106",
       "source_id": "s23",
-      "context": "",
+      "context": "下肢肿胀可与循环、心肾功能及其他因素有关，突然或单侧出现需及时评估。",
       "sort_order": 3
     },
     {
       "knowledge_id": "heart-failure",
       "feature_id": "f107",
       "source_id": "s23",
-      "context": "",
+      "context": "冠心病可能影响心肌供血，相关患者需按医嘱管理危险因素并及时评估胸部不适。",
       "sort_order": 4
     },
     {
       "knowledge_id": "heart-failure",
       "feature_id": "f058",
       "source_id": "s23",
-      "context": "",
+      "context": "高血压是脑卒中和心血管疾病的重要可干预风险因素，应规范测量和管理。",
       "sort_order": 5
     },
     {
       "knowledge_id": "heart-failure",
       "feature_id": "f108",
       "source_id": "s23",
-      "context": "",
+      "context": "这是日常预防或管理的重要环节，可与其他健康习惯配合，并根据个人情况持续落实。",
       "sort_order": 6
     },
     {
       "knowledge_id": "heart-failure",
       "feature_id": "f020",
       "source_id": "s23",
-      "context": "",
+      "context": "停止吸烟并减少二手烟暴露，有助于降低呼吸系统及心血管健康风险。",
       "sort_order": 7
     },
     {
       "knowledge_id": "heart-failure",
       "feature_id": "f109",
       "source_id": "s23",
-      "context": "",
+      "context": "这是需要提高警惕的情况；若症状突然出现、持续加重或影响呼吸意识，应及时寻求专业医疗帮助。",
       "sort_order": 8
     },
     {
       "knowledge_id": "heart-attack",
       "feature_id": "f024",
       "source_id": "s24",
-      "context": "",
+      "context": "胸痛原因复杂，持续或突发胸痛尤其伴气短、冷汗时应立即拨打120。",
       "sort_order": 1
     },
     {
       "knowledge_id": "heart-attack",
       "feature_id": "f011",
       "source_id": "s24",
-      "context": "",
+      "context": "呼吸费力或气促可能提示较重要的健康问题，明显或突然加重时应立即求助。",
       "sort_order": 2
     },
     {
       "knowledge_id": "heart-attack",
       "feature_id": "f047",
       "source_id": "s24",
-      "context": "",
+      "context": "恶心可能伴随多种消化系统或其他健康问题，需结合呕吐、腹痛等表现观察。",
       "sort_order": 3
     },
     {
       "knowledge_id": "heart-attack",
       "feature_id": "f110",
       "source_id": "s24",
-      "context": "",
+      "context": "突发冷汗若伴胸痛、气短、恶心或晕厥，应警惕急症并及时求助。",
       "sort_order": 4
     },
     {
       "knowledge_id": "heart-attack",
       "feature_id": "f017",
       "source_id": "s24",
-      "context": "",
+      "context": "吸烟会增加多种呼吸及心血管健康风险，减少烟草暴露有助于保护健康。",
       "sort_order": 5
     },
     {
       "knowledge_id": "heart-attack",
       "feature_id": "f058",
       "source_id": "s24",
-      "context": "",
+      "context": "高血压是脑卒中和心血管疾病的重要可干预风险因素，应规范测量和管理。",
       "sort_order": 6
     },
     {
       "knowledge_id": "heart-attack",
       "feature_id": "f059",
       "source_id": "s24",
-      "context": "",
+      "context": "糖尿病可能影响血管及多个器官，长期管理和定期筛查有助于及早发现变化。",
       "sort_order": 7
     },
     {
       "knowledge_id": "heart-attack",
       "feature_id": "f020",
       "source_id": "s24",
-      "context": "",
+      "context": "停止吸烟并减少二手烟暴露，有助于降低呼吸系统及心血管健康风险。",
       "sort_order": 8
     },
     {
       "knowledge_id": "heart-attack",
       "feature_id": "f037",
       "source_id": "s24",
-      "context": "",
+      "context": "多样化选择不同食物，兼顾营养、总量和个体健康需要。",
       "sort_order": 9
     },
     {
       "knowledge_id": "heart-attack",
       "feature_id": "f111",
       "source_id": "s24",
-      "context": "",
+      "context": "这是日常预防或管理的重要环节，可与其他健康习惯配合，并根据个人情况持续落实。",
       "sort_order": 10
     },
     {
       "knowledge_id": "heart-attack",
       "feature_id": "f112",
       "source_id": "s24",
-      "context": "",
+      "context": "这是需要提高警惕的情况；若症状突然出现、持续加重或影响呼吸意识，应及时寻求专业医疗帮助。",
       "sort_order": 11
     },
     {
       "knowledge_id": "epilepsy",
       "feature_id": "f113",
       "source_id": "s25",
-      "context": "",
+      "context": "抽搐可能有不同原因，首次发生、持续较久或反复发作时应及时联系急救。",
       "sort_order": 1
     },
     {
       "knowledge_id": "epilepsy",
       "feature_id": "f114",
       "source_id": "s25",
-      "context": "",
+      "context": "意识水平或反应突然改变属于重要警示表现，需要尽快获得专业帮助。",
       "sort_order": 2
     },
     {
@@ -3149,49 +3149,49 @@
       "knowledge_id": "epilepsy",
       "feature_id": "f116",
       "source_id": "s25",
-      "context": "",
+      "context": "这是日常预防或管理的重要环节，可与其他健康习惯配合，并根据个人情况持续落实。",
       "sort_order": 4
     },
     {
       "knowledge_id": "epilepsy",
       "feature_id": "f052",
       "source_id": "s25",
-      "context": "",
+      "context": "维持相对稳定的作息，关注睡眠时长和质量对日间状态的影响。",
       "sort_order": 5
     },
     {
       "knowledge_id": "epilepsy",
       "feature_id": "f117",
       "source_id": "s25",
-      "context": "",
+      "context": "首次出现癫痫样发作或持续时间较长时，应联系急救并保护现场安全。",
       "sort_order": 6
     },
     {
       "knowledge_id": "parkinsons",
       "feature_id": "f118",
       "source_id": "s26",
-      "context": "",
+      "context": "震颤表现为不自主抖动，出现频率和情境可记录后向专科医生描述。",
       "sort_order": 1
     },
     {
       "knowledge_id": "parkinsons",
       "feature_id": "f119",
       "source_id": "s26",
-      "context": "",
+      "context": "动作启动或完成速度下降可能影响穿衣、行走等日常活动，可接受专科评估。",
       "sort_order": 2
     },
     {
       "knowledge_id": "parkinsons",
       "feature_id": "f120",
       "source_id": "s26",
-      "context": "",
+      "context": "肌肉僵硬可能影响肢体活动和舒适度，持续存在时应由专业人员评估。",
       "sort_order": 3
     },
     {
       "knowledge_id": "parkinsons",
       "feature_id": "f018",
       "source_id": "s26",
-      "context": "",
+      "context": "年龄增长可能伴随身体储备和免疫功能变化，出现症状时需关注是否非典型。",
       "sort_order": 4
     },
     {
@@ -3205,343 +3205,343 @@
       "knowledge_id": "parkinsons",
       "feature_id": "f121",
       "source_id": "s26",
-      "context": "",
+      "context": "这是需要提高警惕的情况；若症状突然出现、持续加重或影响呼吸意识，应及时寻求专业医疗帮助。",
       "sort_order": 6
     },
     {
       "knowledge_id": "measles",
       "feature_id": "f001",
       "source_id": "s27",
-      "context": "",
+      "context": "体温升高可伴寒战、乏力等表现，需结合持续时间和其他症状综合观察。",
       "sort_order": 1
     },
     {
       "knowledge_id": "measles",
       "feature_id": "f002",
       "source_id": "s27",
-      "context": "",
+      "context": "咳嗽是呼吸道对分泌物或刺激的反应，持续或加重时应留意伴随症状。",
       "sort_order": 2
     },
     {
       "knowledge_id": "measles",
       "feature_id": "f085",
       "source_id": "s27",
-      "context": "",
+      "context": "鼻分泌物增多可见于感染或过敏，需结合持续时间和其他表现观察。",
       "sort_order": 3
     },
     {
       "knowledge_id": "measles",
       "feature_id": "f122",
       "source_id": "s27",
-      "context": "",
+      "context": "皮肤出现红斑、丘疹或疱疹时，可留意出现时间、分布及是否伴发热。",
       "sort_order": 4
     },
     {
       "knowledge_id": "measles",
       "feature_id": "f123",
       "source_id": "s27",
-      "context": "",
+      "context": "未按建议接种或免疫保护不足可能增加感染风险，可咨询接种门诊了解安排。",
       "sort_order": 5
     },
     {
       "knowledge_id": "measles",
       "feature_id": "f124",
       "source_id": "s27",
-      "context": "",
+      "context": "按国家免疫规划或当地接种建议完成相应剂次，有疑问可咨询接种门诊。",
       "sort_order": 6
     },
     {
       "knowledge_id": "measles",
       "feature_id": "f125",
       "source_id": "s27",
-      "context": "",
+      "context": "这是需要提高警惕的情况；若症状突然出现、持续加重或影响呼吸意识，应及时寻求专业医疗帮助。",
       "sort_order": 7
     },
     {
       "knowledge_id": "chickenpox",
       "feature_id": "f122",
       "source_id": "s28",
-      "context": "",
+      "context": "皮肤出现红斑、丘疹或疱疹时，可留意出现时间、分布及是否伴发热。",
       "sort_order": 1
     },
     {
       "knowledge_id": "chickenpox",
       "feature_id": "f126",
       "source_id": "s28",
-      "context": "",
+      "context": "瘙痒可能导致抓挠和皮肤损伤，持续或广泛出现时应查找原因。",
       "sort_order": 2
     },
     {
       "knowledge_id": "chickenpox",
       "feature_id": "f001",
       "source_id": "s28",
-      "context": "",
+      "context": "体温升高可伴寒战、乏力等表现，需结合持续时间和其他症状综合观察。",
       "sort_order": 3
     },
     {
       "knowledge_id": "chickenpox",
       "feature_id": "f005",
       "source_id": "s28",
-      "context": "",
+      "context": "与感染者近距离接触可能增加暴露机会，防护应结合疾病传播途径。",
       "sort_order": 4
     },
     {
       "knowledge_id": "chickenpox",
       "feature_id": "f127",
       "source_id": "s28",
-      "context": "",
+      "context": "接种适用性、剂次和时间应由接种门诊结合当地政策确认。",
       "sort_order": 5
     },
     {
       "knowledge_id": "chickenpox",
       "feature_id": "f128",
       "source_id": "s28",
-      "context": "",
+      "context": "这是日常预防或管理的重要环节，可与其他健康习惯配合，并根据个人情况持续落实。",
       "sort_order": 6
     },
     {
       "knowledge_id": "chickenpox",
       "feature_id": "f129",
       "source_id": "s28",
-      "context": "",
+      "context": "这是需要提高警惕的情况；若症状突然出现、持续加重或影响呼吸意识，应及时寻求专业医疗帮助。",
       "sort_order": 7
     },
     {
       "knowledge_id": "anaphylaxis",
       "feature_id": "f011",
       "source_id": "s29",
-      "context": "",
+      "context": "呼吸费力或气促可能提示较重要的健康问题，明显或突然加重时应立即求助。",
       "sort_order": 1
     },
     {
       "knowledge_id": "anaphylaxis",
       "feature_id": "f130",
       "source_id": "s29",
-      "context": "",
+      "context": "喉部或舌部肿胀可能影响呼吸道通畅，出现时应立即拨打120。",
       "sort_order": 2
     },
     {
       "knowledge_id": "anaphylaxis",
       "feature_id": "f131",
       "source_id": "s29",
-      "context": "",
+      "context": "这是该疾病可能出现的表现之一，具体频率、持续时间和严重程度因人而异，应结合其他表现综合判断。",
       "sort_order": 3
     },
     {
       "knowledge_id": "anaphylaxis",
       "feature_id": "f132",
       "source_id": "s29",
-      "context": "",
+      "context": "再次接触已知过敏原可能引起过敏反应，需按医生建议做好回避和应急准备。",
       "sort_order": 4
     },
     {
       "knowledge_id": "anaphylaxis",
       "feature_id": "f133",
       "source_id": "s29",
-      "context": "",
+      "context": "这是日常预防或管理的重要环节，可与其他健康习惯配合，并根据个人情况持续落实。",
       "sort_order": 5
     },
     {
       "knowledge_id": "anaphylaxis",
       "feature_id": "f134",
       "source_id": "s29",
-      "context": "",
+      "context": "这是日常预防或管理的重要环节，可与其他健康习惯配合，并根据个人情况持续落实。",
       "sort_order": 6
     },
     {
       "knowledge_id": "anaphylaxis",
       "feature_id": "f135",
       "source_id": "s29",
-      "context": "",
+      "context": "严重过敏可能迅速进展，呼吸或循环异常时需立即寻求急救。",
       "sort_order": 7
     },
     {
       "knowledge_id": "physical-activity",
       "feature_id": "f136",
       "source_id": "s30",
-      "context": "",
+      "context": "这是该主题需要掌握的核心要点，实施时应结合实际场景、年龄和个人健康状况。",
       "sort_order": 1
     },
     {
       "knowledge_id": "physical-activity",
       "feature_id": "f137",
       "source_id": "s30",
-      "context": "",
+      "context": "这是该主题需要掌握的核心要点，实施时应结合实际场景、年龄和个人健康状况。",
       "sort_order": 2
     },
     {
       "knowledge_id": "physical-activity",
       "feature_id": "f138",
       "source_id": "s30",
-      "context": "",
+      "context": "此项用于提醒个体差异或操作风险，具体安排应优先遵循专业人员指导和当地规范。",
       "sort_order": 3
     },
     {
       "knowledge_id": "vaccination",
       "feature_id": "f139",
       "source_id": "s31",
-      "context": "",
+      "context": "这是该主题需要掌握的核心要点，实施时应结合实际场景、年龄和个人健康状况。",
       "sort_order": 1
     },
     {
       "knowledge_id": "vaccination",
       "feature_id": "f140",
       "source_id": "s31",
-      "context": "",
+      "context": "这是该主题需要掌握的核心要点，实施时应结合实际场景、年龄和个人健康状况。",
       "sort_order": 2
     },
     {
       "knowledge_id": "vaccination",
       "feature_id": "f141",
       "source_id": "s31",
-      "context": "",
+      "context": "此项用于提醒个体差异或操作风险，具体安排应优先遵循专业人员指导和当地规范。",
       "sort_order": 3
     },
     {
       "knowledge_id": "salt-reduction",
       "feature_id": "f142",
       "source_id": "s32",
-      "context": "",
+      "context": "这是该主题需要掌握的核心要点，实施时应结合实际场景、年龄和个人健康状况。",
       "sort_order": 1
     },
     {
       "knowledge_id": "salt-reduction",
       "feature_id": "f143",
       "source_id": "s32",
-      "context": "",
+      "context": "这是该主题需要掌握的核心要点，实施时应结合实际场景、年龄和个人健康状况。",
       "sort_order": 2
     },
     {
       "knowledge_id": "salt-reduction",
       "feature_id": "f144",
       "source_id": "s32",
-      "context": "",
+      "context": "此项用于提醒个体差异或操作风险，具体安排应优先遵循专业人员指导和当地规范。",
       "sort_order": 3
     },
     {
       "knowledge_id": "free-sugar",
       "feature_id": "f145",
       "source_id": "s13",
-      "context": "",
+      "context": "这是该主题需要掌握的核心要点，实施时应结合实际场景、年龄和个人健康状况。",
       "sort_order": 1
     },
     {
       "knowledge_id": "free-sugar",
       "feature_id": "f146",
       "source_id": "s13",
-      "context": "",
+      "context": "这是该主题需要掌握的核心要点，实施时应结合实际场景、年龄和个人健康状况。",
       "sort_order": 2
     },
     {
       "knowledge_id": "free-sugar",
       "feature_id": "f147",
       "source_id": "s13",
-      "context": "",
+      "context": "此项用于提醒个体差异或操作风险，具体安排应优先遵循专业人员指导和当地规范。",
       "sort_order": 3
     },
     {
       "knowledge_id": "dietary-fibre",
       "feature_id": "f148",
       "source_id": "s13",
-      "context": "",
+      "context": "这是该主题需要掌握的核心要点，实施时应结合实际场景、年龄和个人健康状况。",
       "sort_order": 1
     },
     {
       "knowledge_id": "dietary-fibre",
       "feature_id": "f149",
       "source_id": "s13",
-      "context": "",
+      "context": "这是该主题需要掌握的核心要点，实施时应结合实际场景、年龄和个人健康状况。",
       "sort_order": 2
     },
     {
       "knowledge_id": "dietary-fibre",
       "feature_id": "f150",
       "source_id": "s13",
-      "context": "",
+      "context": "此项用于提醒个体差异或操作风险，具体安排应优先遵循专业人员指导和当地规范。",
       "sort_order": 3
     },
     {
       "knowledge_id": "stroke-rehab",
       "feature_id": "f151",
       "source_id": "s33",
-      "context": "",
+      "context": "这是该主题需要掌握的核心要点，实施时应结合实际场景、年龄和个人健康状况。",
       "sort_order": 1
     },
     {
       "knowledge_id": "stroke-rehab",
       "feature_id": "f152",
       "source_id": "s33",
-      "context": "",
+      "context": "这是该主题需要掌握的核心要点，实施时应结合实际场景、年龄和个人健康状况。",
       "sort_order": 2
     },
     {
       "knowledge_id": "stroke-rehab",
       "feature_id": "f153",
       "source_id": "s33",
-      "context": "",
+      "context": "此项用于提醒个体差异或操作风险，具体安排应优先遵循专业人员指导和当地规范。",
       "sort_order": 3
     },
     {
       "knowledge_id": "movement-rehab",
       "feature_id": "f154",
       "source_id": "s33",
-      "context": "",
+      "context": "这是该主题需要掌握的核心要点，实施时应结合实际场景、年龄和个人健康状况。",
       "sort_order": 1
     },
     {
       "knowledge_id": "movement-rehab",
       "feature_id": "f155",
       "source_id": "s33",
-      "context": "",
+      "context": "这是该主题需要掌握的核心要点，实施时应结合实际场景、年龄和个人健康状况。",
       "sort_order": 2
     },
     {
       "knowledge_id": "movement-rehab",
       "feature_id": "f156",
       "source_id": "s33",
-      "context": "",
+      "context": "训练环境和强度应与当前功能相匹配，避免跌倒或再次受伤。",
       "sort_order": 3
     },
     {
       "knowledge_id": "communication-rehab",
       "feature_id": "f157",
       "source_id": "s33",
-      "context": "",
+      "context": "这是该主题需要掌握的核心要点，实施时应结合实际场景、年龄和个人健康状况。",
       "sort_order": 1
     },
     {
       "knowledge_id": "communication-rehab",
       "feature_id": "f158",
       "source_id": "s33",
-      "context": "",
+      "context": "这是该主题需要掌握的核心要点，实施时应结合实际场景、年龄和个人健康状况。",
       "sort_order": 2
     },
     {
       "knowledge_id": "communication-rehab",
       "feature_id": "f159",
       "source_id": "s33",
-      "context": "",
+      "context": "吞咽问题可能影响营养和呼吸安全，不宜自行尝试未经指导的训练。",
       "sort_order": 3
     },
     {
       "knowledge_id": "bleeding-first-aid",
       "feature_id": "f160",
       "source_id": "s34",
-      "context": "",
+      "context": "先避免施救者和周围人员受到二次伤害，再尽快联系当地急救服务。",
       "sort_order": 1
     },
     {
       "knowledge_id": "bleeding-first-aid",
       "feature_id": "f161",
       "source_id": "s34",
-      "context": "",
+      "context": "这是该主题需要掌握的核心要点，实施时应结合实际场景、年龄和个人健康状况。",
       "sort_order": 2
     },
     {
       "knowledge_id": "bleeding-first-aid",
       "feature_id": "f162",
       "source_id": "s34",
-      "context": "",
+      "context": "此项用于提醒个体差异或操作风险，具体安排应优先遵循专业人员指导和当地规范。",
       "sort_order": 3
     },
     {
