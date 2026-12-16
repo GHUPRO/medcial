@@ -7,7 +7,7 @@ const sourceMap = new Map(db.source.map(row => [row.id, row]))
 
 export async function getKnowledgeList(categoryId) {
   const ids = new Set(db.knowledge_category.filter(row => row.category_id === categoryId).map(row => row.knowledge_id))
-  return db.knowledge.filter(row => ids.has(row.id)).map(({ id, name, english, kind, description }) => ({ id, name, english, kind, description }))
+  return db.knowledge.filter(row => ids.has(row.id)).map(({ id, name, english, kind, summary }) => ({ id, name, english, kind, summary }))
 }
 
 export async function getKnowledgeDetail(id) {
@@ -31,7 +31,7 @@ export async function searchKnowledge({ categoryId = '', featureIds = [] } = {})
   return db.knowledge.filter(row =>
     (!categories || categories.has(row.id)) &&
     featureIds.every(fid => db.knowledge_feature.some(link => link.knowledge_id === row.id && link.feature_id === fid))
-  ).map(({ id, name, english, kind, description }) => ({ id, name, english, kind, description }))
+  ).map(({ id, name, english, kind, summary }) => ({ id, name, english, kind, summary }))
 }
 
 // Global keyword lookup across knowledge names and linked symptom labels.
@@ -48,6 +48,6 @@ export async function searchKnowledgeByKeyword(keyword) {
     if (!nameMatch && !symptoms.length) return []
     const categories = db.knowledge_category.filter(link => link.knowledge_id === row.id)
       .map(link => db.category.find(category => category.id === link.category_id)?.name).filter(Boolean)
-    return [{ id: row.id, name: row.name, english: row.english, kind: row.kind, description: row.description, matchedSymptoms: symptoms, categories, nameMatch }]
+    return [{ id: row.id, name: row.name, english: row.english, kind: row.kind, summary: row.summary, matchedSymptoms: symptoms, categories, nameMatch }]
   }).sort((a, b) => Number(b.nameMatch) - Number(a.nameMatch))
 }
