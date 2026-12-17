@@ -170,7 +170,7 @@ Object.assign(itemResources, {
     { type: 'article', title: '家庭减盐行为指南', description: '介绍家庭采购、烹饪和就餐中的减盐原则。', publisher: '中国疾病预防控制中心', url: 'https://www.chinacdc.cn/jkyj/mxfcrxjb2/jswj13947/202410/P020241010502020673225.pdf' }
   ],
   'free-sugar': [
-    { type: 'article', title: '中国居民膳食指南：合理控制添加糖摄入', description: '中国营养学会提供平衡膳食和糖摄入管理相关科普资料。', publisher: '中国营养学会', url: 'https://dg.cnsoc.org/' },
+    { type: 'article', title: '中国居民膳食指南（2022）', description: '中国营养学会提供平衡膳食、食物选择和糖摄入管理相关科普资料。', publisher: '中国营养学会', url: 'https://dg.cnsoc.org/' },
     { type: 'article', title: '中国公民健康素养基本知识与技能', description: '国家卫生健康相关部门发布的健康素养资料，涵盖合理膳食与健康生活方式。', publisher: '中国政府网', url: 'https://www.gov.cn/lianbo/bumen/202405/P020240530783730074981.pdf' }
   ],
   'dietary-fibre': [
