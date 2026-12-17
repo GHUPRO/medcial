@@ -82,9 +82,9 @@ watch([() => props.knowledgeId, retryCount], async ([id], _, onCleanup) => {
         <h2>图文与视频科普</h2>
         <p class="resource-intro">点击下方科普卡片，可在新页面查看对应的中文图文资料或视频内容。</p>
         <div class="resource-list">
-          <a v-for="(resource, index) in detailMediaResources" :key="resource.url + index" class="resource-item" :class="{ 'resource-item-text': !resource.image }" :href="resource.url" target="_blank" rel="noopener noreferrer">
+          <a v-for="(resource, index) in detailMediaResources" :key="resource.url + index" class="resource-item" :style="{ color: 'inherit', textDecoration: 'none' }" :href="resource.url" target="_blank" rel="noopener noreferrer">
             <img v-if="resource.image" :src="resource.image" :alt="resource.title" class="resource-image" loading="lazy" />
-            <div class="resource-copy">
+            <div class="resource-copy" :style="{ gridColumn: resource.image ? 'auto' : '1 / -1' }">
               <span class="resource-type">{{ resource.type === 'video' ? '视频科普' : '图文科普' }}</span>
               <h3>{{ resource.title }}</h3>
               <p>{{ resource.description }}</p>
@@ -130,8 +130,7 @@ section p { line-height: 1.8; margin: 0; color: #657783; }
 .notice { font-size: 13px; line-height: 1.7; }
 .resource-intro { margin: 0 0 14px; color: #71828e; font-size: 13px; line-height: 1.7; }
 .resource-list { display: grid; gap: 14px; }
-.resource-item { display: grid; grid-template-columns: minmax(0, 250px) minmax(0, 1fr); gap: 16px; align-items: start; padding: 14px; border: 1px solid #e1e9ed; border-radius: 10px; background: #ffffff; color: inherit; text-decoration: none; }
-.resource-item-text { grid-template-columns: minmax(0, 1fr); }
+.resource-item { display: grid; grid-template-columns: minmax(0, 250px) minmax(0, 1fr); gap: 16px; align-items: start; padding: 14px; border: 1px solid #e1e9ed; border-radius: 10px; background: #ffffff; }
 .resource-image { display: block; width: 100%; height: auto; border-radius: 8px; border: 1px solid #edf1f3; }
 .resource-copy { min-width: 0; }
 .resource-type { color: #d94343; font-size: 12px; font-weight: bold; }
