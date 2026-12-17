@@ -134,6 +134,67 @@ const itemResources = {
   ]
 }
 
+
+Object.assign(itemResources, {
+  'hand-hygiene': [{ type: 'article', title: '行动守护生命：手卫生是最简单、最有效的健康防线', description: '中国疾控中心介绍洗手与手消毒的基本知识及日常防护意义。', publisher: '中国疾病预防控制中心', url: 'https://www.chinacdc.cn/jkkp/hjjk/xdgr/202609/t20260904_1839829.html' }],
+  'balanced-diet': [
+    { type: 'article', title: '中国居民膳食指南2022：食物多样，合理搭配', description: '中国营养学会介绍平衡膳食的基本原则与日常实践。', publisher: '中国营养学会', url: 'https://dg.cnsoc.org/article/04/K7tlcs-UQh67DBC5XY1Jqw.html' },
+    { type: 'article', title: '中国居民平衡膳食餐盘图示', description: '通过官方膳食餐盘图示了解不同食物类别的合理搭配。', publisher: '中国疾病预防控制中心', url: 'https://www.chinacdc.cn/jkyj/mxfcrxjb2/jswj13947/202410/P020241010505258647825.pdf' }
+  ],
+  'rehab-basics': [
+    { type: 'article', title: '科普：带你了解脑出血及康复', description: '中国康复医学会介绍康复介入时机、功能训练和日常生活能力恢复。', publisher: '中国康复医学会', url: 'https://www.carm.org.cn/kpgy/kpxc/art/2025/art_09ee13b3a4e14b70a4650fffb093f72f.html' },
+    { type: 'article', title: '中国脑卒中康复指导规范', description: '国家卫生健康委员会发布的康复指导资料，涵盖运动、语言及日常生活能力康复。', publisher: '国家卫生健康委员会', url: 'https://www.nhc.gov.cn/wjw/c100175/202108/df1789a9ba174678b1979bc14117b58f/files/1645425839055_46009.pdf' }
+  ],
+  cpr: [
+    { type: 'video', title: '新华网科普：心肺复苏与AED急救知识', description: '通过急救科普视频了解心脏骤停识别、心肺复苏和AED相关知识。', publisher: '新华网', url: 'https://www.xinhuanet.com/20260616/3e512b438035461e8758ce7b5164cd4d/c.html' },
+    { type: 'article', title: '对患者实施有效的心肺复苏术并正确操作AED', description: '中国红十字基金会介绍心肺复苏与AED的科普知识。', publisher: '中国红十字基金会', url: 'https://www.crcf.org.cn/web/article.thtml?cid=18164' }
+  ],
+  aed: [
+    { type: 'video', title: '新华网科普：敢用会用，AED才是真“神器”', description: '包含AED相关短视频，介绍设备使用认知与急救知识。', publisher: '新华网', url: 'https://www.xinhuanet.com/20260616/3e512b438035461e8758ce7b5164cd4d/c.html' },
+    { type: 'article', title: '对患者实施有效的心肺复苏术并正确操作AED', description: '中国红十字基金会介绍AED的基本作用及相关科普知识。', publisher: '中国红十字基金会', url: 'https://www.crcf.org.cn/web/article.thtml?cid=18164' }
+  ],
+  'emergency-recognition': [
+    { type: 'article', title: '防灾减灾救灾知识宣讲（急救）', description: '中国红十字志愿者平台介绍急救意识、常见急症识别和应急救护知识。', publisher: '中国红十字会', url: 'https://volunteer.redcross.org.cn/app/opp/view.php?id=ELI6BehoBs45J' },
+    { type: 'article', title: '急救去哪学？专业途径教您掌握', description: '人民网介绍公众学习应急救护知识的正规途径。', publisher: '人民网', url: 'https://society.people.com.cn/n1/2025/0508/c1008-40475842.html' }
+  ],
+  'physical-activity': [
+    { type: 'article', title: '中国公民健康素养：科学健身，贵在坚持', description: '政府发布的健康素养资料，介绍身体活动与科学健身的基本知识。', publisher: '中国政府网', url: 'https://www.gov.cn/lianbo/bumen/202405/P020240530783730074981.pdf' },
+    { type: 'article', title: '中国居民膳食指南：身体活动与健康', description: '中国营养学会提供膳食、运动与健康相关科普资料。', publisher: '中国营养学会', url: 'https://dg.cnsoc.org/' }
+  ],
+  vaccination: [
+    { type: 'article', title: '孩子的疫苗，可以晚几天打吗？权威解答', description: '中国疾控中心介绍免疫程序和预防接种相关常见问题。', publisher: '中国疾病预防控制中心', url: 'https://www.chinacdc.cn/jkkp/mygh/ymyf/202612/t20261210_1843527.html' },
+    { type: 'article', title: '2026年全国儿童预防接种日宣传活动通知', description: '国家疾控局介绍预防接种科普宣传重点和疫苗知识。', publisher: '国家疾病预防控制局', url: 'https://www.ndcpa.gov.cn/jbkzzx/c100014/common/content/content_2042496566495186944.html' }
+  ],
+  'salt-reduction': [
+    { type: 'article', title: '减盐核心信息', description: '中国疾控中心营养与健康所提供减盐科普资料。', publisher: '中国疾病预防控制中心营养与健康所', url: 'https://www.chinanutri.cn/xxzy/xxzycbcl/202209/P020220915485745849476.pdf' },
+    { type: 'article', title: '家庭减盐行为指南', description: '介绍家庭采购、烹饪和就餐中的减盐原则。', publisher: '中国疾病预防控制中心', url: 'https://www.chinacdc.cn/jkyj/mxfcrxjb2/jswj13947/202410/P020241010502020673225.pdf' }
+  ],
+  'free-sugar': [
+    { type: 'article', title: '中国居民膳食指南（2022）', description: '中国营养学会提供平衡膳食、食物选择和糖摄入管理相关科普资料。', publisher: '中国营养学会', url: 'https://dg.cnsoc.org/' },
+    { type: 'article', title: '中国公民健康素养基本知识与技能', description: '国家卫生健康相关部门发布的健康素养资料，涵盖合理膳食与健康生活方式。', publisher: '中国政府网', url: 'https://www.gov.cn/lianbo/bumen/202405/P020240530783730074981.pdf' }
+  ],
+  'dietary-fibre': [
+    { type: 'article', title: '如何摄入膳食纤维', description: '中华医学会介绍膳食纤维的食物来源、作用及合理摄入注意事项。', publisher: '中华医学会', url: 'https://www.cma.org.cn/art/2023/7/14/art_4584_51829.html' },
+    { type: 'article', title: '膳食纤维——“特立独行”的营养素', description: '中华医学会科普介绍膳食纤维的基本知识。', publisher: '中华医学会', url: 'https://www.cma.org.cn/art/2023/7/14/art_4584_51828.html' }
+  ],
+  'stroke-rehab': [
+    { type: 'article', title: '识别早一秒，康复效果好：脑卒中系列科普', description: '中国康复医学会介绍脑卒中识别及后续康复的重要性。', publisher: '中国康复医学会', url: 'https://www.thepaper.cn/newsDetail_forward_23546854' },
+    { type: 'article', title: '中国脑卒中康复指导规范', description: '国家卫生健康委员会发布的脑卒中康复指导资料。', publisher: '国家卫生健康委员会', url: 'https://www.nhc.gov.cn/wjw/c100175/202108/df1789a9ba174678b1979bc14117b58f/files/1645425839055_46009.pdf' }
+  ],
+  'movement-rehab': [
+    { type: 'article', title: '脑卒中患者居家康复训练', description: '中国康复医学会科普介绍居家运动功能康复的基本知识。', publisher: '中国康复医学会', url: 'https://m.thepaper.cn/newsDetail_forward_16439180' },
+    { type: 'article', title: '中国脑卒中康复指导规范：运动功能康复', description: '国家卫生健康委员会提供运动功能康复相关指导资料。', publisher: '国家卫生健康委员会', url: 'https://www.nhc.gov.cn/wjw/c100175/202108/df1789a9ba174678b1979bc14117b58f/files/1645425839055_46009.pdf' }
+  ],
+  'communication-rehab': [
+    { type: 'article', title: '中国脑卒中康复指导规范：失语症与构音障碍康复', description: '国家卫生健康委员会资料涵盖语言、沟通及吞咽等功能康复内容。', publisher: '国家卫生健康委员会', url: 'https://www.nhc.gov.cn/wjw/c100175/202108/df1789a9ba174678b1979bc14117b58f/files/1645425839055_46009.pdf' },
+    { type: 'article', title: '科普：带你了解脑出血及康复', description: '中国康复医学会介绍脑血管疾病后的康复管理。', publisher: '中国康复医学会', url: 'https://www.carm.org.cn/kpgy/kpxc/art/2025/art_09ee13b3a4e14b70a4650fffb093f72f.html' }
+  ],
+  'bleeding-first-aid': [
+    { type: 'video', title: '提升公众急救能力：超实用止血方法', description: '重庆市红十字会发布止血科普视频，介绍常见止血知识。', publisher: '重庆市红十字会', url: 'https://www.cqnews.net/app/content_1450874523990695936.html' },
+    { type: 'article', title: '急救科普：如何正确止血？', description: '中国红十字会总会训练中心介绍创伤出血的基本科普知识。', publisher: '中国红十字会', url: 'https://m.thepaper.cn/newsDetail_forward_28192686' }
+  ]
+});
+
 function dedupe(resources) {
   const seen = new Set()
   return resources.filter(item => {
@@ -145,7 +206,7 @@ function dedupe(resources) {
 }
 
 export function getKnowledgeMedia(knowledgeId) {
-  return (itemResources[knowledgeId] || []).filter(item => item.type === 'image' || item.type === 'video').slice(0, 2)
+  return (itemResources[knowledgeId] || []).filter(item => item.url).slice(0, 4)
 }
 
 export function getKnowledgeResources(knowledgeId, categoryIds = []) {

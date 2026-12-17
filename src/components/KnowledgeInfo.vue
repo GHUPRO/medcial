@@ -80,17 +80,17 @@ watch([() => props.knowledgeId, retryCount], async ([id], _, onCleanup) => {
 
       <section v-if="detailMediaResources.length" class="resource-section">
         <h2>图文与视频科普</h2>
-        <p class="resource-intro">以下资源用于延伸学习，优先选取国内卫生健康部门、疾控机构、医疗机构和专业组织公开发布的内容。</p>
+        <p class="resource-intro">点击下方科普卡片，可在新页面查看对应的中文图文资料或视频内容。</p>
         <div class="resource-list">
-          <article v-for="(resource, index) in detailMediaResources" :key="resource.url + index" class="resource-item">
+          <a v-for="(resource, index) in detailMediaResources" :key="resource.url + index" class="resource-item" :style="{ color: 'inherit', textDecoration: 'none' }" :href="resource.url" target="_blank" rel="noopener noreferrer">
             <img v-if="resource.image" :src="resource.image" :alt="resource.title" class="resource-image" loading="lazy" />
-            <div class="resource-copy">
-              <span class="resource-type">{{ resource.type === 'image' ? '图文示意' : resource.type === 'video' ? '视频科普' : '延伸阅读' }}</span>
+            <div class="resource-copy" :style="{ gridColumn: resource.image ? 'auto' : '1 / -1' }">
+              <span class="resource-type">{{ resource.type === 'video' ? '视频科普' : '图文科普' }}</span>
               <h3>{{ resource.title }}</h3>
               <p>{{ resource.description }}</p>
-              <p v-if="resource.type === 'video'" class="resource-link-note">相关视频链接统一收录在下方“参考资料”中。</p>
+              <p class="resource-link-note">点击查看原文或视频内容。</p>
             </div>
-          </article>
+          </a>
         </div>
       </section>
       <section>
